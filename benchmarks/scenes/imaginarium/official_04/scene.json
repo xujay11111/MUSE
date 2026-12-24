@@ -1,0 +1,1333 @@
+{
+  "room_type": "office",
+  "room_id": "imaginarium_official_04",
+  "layout_mode": "single_room",
+  "source": "imaginarium",
+  "room_envelope": {
+    "bounds_bottom": [
+      [
+        -1.8233,
+        0.0,
+        3.5903
+      ],
+      [
+        3.8509,
+        0.0,
+        3.5903
+      ],
+      [
+        3.8509,
+        0.0,
+        -4.2583
+      ],
+      [
+        -1.8233,
+        0.0,
+        -4.2583
+      ]
+    ],
+    "bounds_top": [
+      [
+        -1.8233,
+        3.95,
+        3.5903
+      ],
+      [
+        3.8509,
+        3.95,
+        3.5903
+      ],
+      [
+        3.8509,
+        3.95,
+        -4.2583
+      ],
+      [
+        -1.8233,
+        3.95,
+        -4.2583
+      ]
+    ]
+  },
+  "floor": {
+    "id": "floor",
+    "polygon": [
+      [
+        -1.8233,
+        0.0,
+        3.5903
+      ],
+      [
+        3.8509,
+        0.0,
+        3.5903
+      ],
+      [
+        3.8509,
+        0.0,
+        -4.2583
+      ],
+      [
+        -1.8233,
+        0.0,
+        -4.2583
+      ]
+    ]
+  },
+  "walls": [
+    {
+      "id": "imaginarium_official_04_north",
+      "room_id": "imaginarium_official_04",
+      "direction": "north",
+      "segment": [
+        [
+          -1.8233,
+          3.5903
+        ],
+        [
+          3.8509,
+          3.5903
+        ]
+      ],
+      "polygon": [
+        [
+          -1.8233,
+          0.0,
+          3.5903
+        ],
+        [
+          -1.8233,
+          3.95,
+          3.5903
+        ],
+        [
+          3.8509,
+          3.95,
+          3.5903
+        ],
+        [
+          3.8509,
+          0.0,
+          3.5903
+        ]
+      ],
+      "width": 5.6742,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_official_04_east",
+      "room_id": "imaginarium_official_04",
+      "direction": "east",
+      "segment": [
+        [
+          3.8509,
+          3.5903
+        ],
+        [
+          3.8509,
+          -4.2583
+        ]
+      ],
+      "polygon": [
+        [
+          3.8509,
+          0.0,
+          3.5903
+        ],
+        [
+          3.8509,
+          3.95,
+          3.5903
+        ],
+        [
+          3.8509,
+          3.95,
+          -4.2583
+        ],
+        [
+          3.8509,
+          0.0,
+          -4.2583
+        ]
+      ],
+      "width": 7.8486,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_official_04_south",
+      "room_id": "imaginarium_official_04",
+      "direction": "south",
+      "segment": [
+        [
+          3.8509,
+          -4.2583
+        ],
+        [
+          -1.8233,
+          -4.2583
+        ]
+      ],
+      "polygon": [
+        [
+          3.8509,
+          0.0,
+          -4.2583
+        ],
+        [
+          3.8509,
+          3.95,
+          -4.2583
+        ],
+        [
+          -1.8233,
+          3.95,
+          -4.2583
+        ],
+        [
+          -1.8233,
+          0.0,
+          -4.2583
+        ]
+      ],
+      "width": 5.6742,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        -1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_official_04_west",
+      "room_id": "imaginarium_official_04",
+      "direction": "west",
+      "segment": [
+        [
+          -1.8233,
+          -4.2583
+        ],
+        [
+          -1.8233,
+          3.5903
+        ]
+      ],
+      "polygon": [
+        [
+          -1.8233,
+          0.0,
+          -4.2583
+        ],
+        [
+          -1.8233,
+          3.95,
+          -4.2583
+        ],
+        [
+          -1.8233,
+          3.95,
+          3.5903
+        ],
+        [
+          -1.8233,
+          0.0,
+          3.5903
+        ]
+      ],
+      "width": 7.8486,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        -1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    }
+  ],
+  "objects": [
+    {
+      "uid": "obj_1",
+      "category": "backrest chair",
+      "label": "backrest chair",
+      "desc": "A navy blue plastic school chair with ventilation slots and metal legs",
+      "pos": [
+        3.2741,
+        0.0,
+        -0.4336
+      ],
+      "size": [
+        0.5659,
+        1.006,
+        0.6753
+      ],
+      "rot": [
+        -0.0,
+        -0.646406,
+        -0.0,
+        0.762993
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_2",
+      "category": "backrest chair",
+      "label": "backrest chair",
+      "desc": "A navy blue plastic school chair with ventilation slots and metal legs",
+      "pos": [
+        3.2741,
+        0.0,
+        0.4512
+      ],
+      "size": [
+        0.5659,
+        1.006,
+        0.6753
+      ],
+      "rot": [
+        -0.0,
+        -0.718255,
+        -0.0,
+        0.69578
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_3",
+      "category": "backrest chair",
+      "label": "backrest chair",
+      "desc": "A navy blue plastic school chair with ventilation slots and metal legs",
+      "pos": [
+        3.2741,
+        0.0,
+        1.4337
+      ],
+      "size": [
+        0.5659,
+        1.006,
+        0.6753
+      ],
+      "rot": [
+        -0.0,
+        -0.704684,
+        -0.0,
+        0.709522
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_4",
+      "category": "book",
+      "label": "book",
+      "desc": "A white modern architecture book with minimalist geometric cover design",
+      "pos": [
+        1.1828,
+        0.9918,
+        -0.0674
+      ],
+      "size": [
+        0.2103,
+        0.0253,
+        0.3012
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_40"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_5",
+      "category": "book",
+      "label": "book",
+      "desc": "A white-framed art book with vintage sepia-toned photography cover",
+      "pos": [
+        0.0462,
+        0.9918,
+        0.6549
+      ],
+      "size": [
+        0.229,
+        0.0342,
+        0.3134
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_40"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_6",
+      "category": "large potted plant",
+      "label": "large potted plant",
+      "desc": "A golden-brown palm plant with feathery fronds in white ribbed pot",
+      "pos": [
+        -0.7837,
+        0.0,
+        -3.5481
+      ],
+      "size": [
+        1.1791,
+        1.4006,
+        1.2604
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_7",
+      "category": "magazine",
+      "label": "magazine",
+      "desc": "A rolled white magazine with architectural yacht designs and technical diagrams",
+      "pos": [
+        1.2048,
+        0.9918,
+        1.7915
+      ],
+      "size": [
+        0.2471,
+        0.0543,
+        0.297
+      ],
+      "rot": [
+        -0.0,
+        0.682496,
+        0.0,
+        0.73089
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_40"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_8",
+      "category": "magazine",
+      "label": "magazine",
+      "desc": "Stack of white glossy magazines with interior design cover photo",
+      "pos": [
+        1.2453,
+        0.9918,
+        0.8
+      ],
+      "size": [
+        0.2502,
+        0.0386,
+        0.3238
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_40"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_9",
+      "category": "book",
+      "label": "book",
+      "desc": "Open fashion magazine with photography spreads and cream-colored pages",
+      "pos": [
+        0.7337,
+        0.9918,
+        -0.8469
+      ],
+      "size": [
+        0.3882,
+        0.0518,
+        0.2394
+      ],
+      "rot": [
+        -0.0,
+        0.999933,
+        0.0,
+        0.011562
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_40"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_10",
+      "category": "carpet",
+      "label": "carpet",
+      "desc": "A beige rectangular carpet with geometric zigzag diamond pattern",
+      "pos": [
+        0.6668,
+        0.0,
+        0.6718
+      ],
+      "size": [
+        4.937,
+        0.0449,
+        3.3661
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_11",
+      "category": "wall mounted lamp holder",
+      "label": "wall mounted lamp holder",
+      "desc": "Four suspended white frosted glass globe pendants with adjustable brass rods",
+      "pos": [
+        0.5114,
+        3.0055,
+        -0.6045
+      ],
+      "size": [
+        1.2822,
+        1.1312,
+        0.2336
+      ],
+      "rot": [
+        0.0,
+        0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_12",
+      "category": "book",
+      "label": "book",
+      "desc": "A thick burgundy hardcover book with gold embossed text on cover and spine",
+      "pos": [
+        0.543,
+        0.9918,
+        2.0309
+      ],
+      "size": [
+        0.2114,
+        0.0344,
+        0.2782
+      ],
+      "rot": [
+        -0.0,
+        0.008762,
+        0.0,
+        0.999962
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_40"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_13",
+      "category": "laptop computer",
+      "label": "laptop computer",
+      "desc": "A sleek silver-gray laptop computer with minimalist design and thin profile",
+      "pos": [
+        0.0853,
+        0.9918,
+        1.5759
+      ],
+      "size": [
+        0.3739,
+        0.0332,
+        0.2463
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_40"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_14",
+      "category": "display board",
+      "label": "display board",
+      "desc": "Gray metal standing display board with blue architectural floor plan and photos",
+      "pos": [
+        2.6616,
+        0.0,
+        -2.4777
+      ],
+      "size": [
+        2.1367,
+        2.3005,
+        0.4953
+      ],
+      "rot": [
+        -0.0,
+        -0.281569,
+        -0.0,
+        0.959541
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_15",
+      "category": "cup",
+      "label": "cup",
+      "desc": "Black matte ceramic cup and saucer set",
+      "pos": [
+        -0.1071,
+        0.9918,
+        0.1149
+      ],
+      "size": [
+        0.1569,
+        0.0617,
+        0.1569
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_40"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_16",
+      "category": "cup",
+      "label": "cup",
+      "desc": "Black matte ceramic cup and saucer set",
+      "pos": [
+        -0.0557,
+        0.9918,
+        1.0482
+      ],
+      "size": [
+        0.1569,
+        0.0617,
+        0.1569
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_40"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_17",
+      "category": "cup",
+      "label": "cup",
+      "desc": "Black matte ceramic cup and saucer set",
+      "pos": [
+        -0.0214,
+        0.9918,
+        1.9204
+      ],
+      "size": [
+        0.1569,
+        0.0617,
+        0.1569
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_40"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_18",
+      "category": "cup",
+      "label": "cup",
+      "desc": "Black matte ceramic cup and saucer set",
+      "pos": [
+        1.2716,
+        0.9918,
+        1.419
+      ],
+      "size": [
+        0.1569,
+        0.0617,
+        0.1569
+      ],
+      "rot": [
+        -0.0,
+        0.839021,
+        0.0,
+        0.5441
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_40"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_19",
+      "category": "cup",
+      "label": "cup",
+      "desc": "Black matte ceramic cup and saucer set",
+      "pos": [
+        1.2718,
+        0.9918,
+        0.405
+      ],
+      "size": [
+        0.1569,
+        0.0617,
+        0.1569
+      ],
+      "rot": [
+        -0.0,
+        0.727569,
+        0.0,
+        0.686034
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_40"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_20",
+      "category": "cup",
+      "label": "cup",
+      "desc": "Black matte ceramic cup and saucer set",
+      "pos": [
+        1.225,
+        0.9918,
+        -0.6148
+      ],
+      "size": [
+        0.1569,
+        0.0617,
+        0.1569
+      ],
+      "rot": [
+        -0.0,
+        0.857728,
+        0.0,
+        0.514103
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_40"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_21",
+      "category": "cup",
+      "label": "cup",
+      "desc": "Black matte ceramic cup and saucer set",
+      "pos": [
+        0.9965,
+        0.9918,
+        2.0325
+      ],
+      "size": [
+        0.1569,
+        0.0617,
+        0.1569
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_40"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_22",
+      "category": "cup",
+      "label": "cup",
+      "desc": "Black matte ceramic cup and saucer set",
+      "pos": [
+        0.2946,
+        0.9918,
+        -0.8504
+      ],
+      "size": [
+        0.1569,
+        0.0617,
+        0.1569
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_40"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_23",
+      "category": "small potted plant",
+      "label": "small potted plant",
+      "desc": "Beige ribbed spherical planter with lush green foliage plant",
+      "pos": [
+        0.5712,
+        0.9918,
+        0.0484
+      ],
+      "size": [
+        0.3638,
+        0.3603,
+        0.2855
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_40"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_24",
+      "category": "small potted plant",
+      "label": "small potted plant",
+      "desc": "Beige ribbed spherical planter with lush green foliage plant",
+      "pos": [
+        0.5712,
+        0.9918,
+        0.5725
+      ],
+      "size": [
+        0.3638,
+        0.3603,
+        0.2855
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_40"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_25",
+      "category": "small potted plant",
+      "label": "small potted plant",
+      "desc": "Beige ribbed spherical planter with lush green foliage plant",
+      "pos": [
+        0.5712,
+        0.9918,
+        1.1753
+      ],
+      "size": [
+        0.3638,
+        0.3603,
+        0.2855
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_40"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_26",
+      "category": "wall mounted picture frame",
+      "label": "wall mounted picture frame",
+      "desc": "Tall narrow gray-framed black and white photograph of shipwreck on rocky shore",
+      "pos": [
+        3.8257,
+        1.3155,
+        -1.4483
+      ],
+      "size": [
+        0.5594,
+        1.3114,
+        0.0196
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_27",
+      "category": "picture frame",
+      "label": "picture frame",
+      "desc": "a frame b",
+      "pos": [
+        3.8276,
+        1.3155,
+        -0.4372
+      ],
+      "size": [
+        0.6042,
+        1.3114,
+        0.0196
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_28",
+      "category": "picture frame",
+      "label": "picture frame",
+      "desc": "a frame b",
+      "pos": [
+        3.829,
+        1.3155,
+        0.592
+      ],
+      "size": [
+        0.6042,
+        1.3114,
+        0.0196
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_29",
+      "category": "laptop computer",
+      "label": "laptop computer",
+      "desc": "A slim dark gray laptop computer, closed, with minimalist design",
+      "pos": [
+        0.0318,
+        0.9918,
+        -0.4406
+      ],
+      "size": [
+        0.4664,
+        0.0317,
+        0.3002
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_40"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_30",
+      "category": "office chair",
+      "label": "office chair",
+      "desc": "A black high-back office chair with padded armrests and five-star wheeled base",
+      "pos": [
+        0.5826,
+        0.0,
+        -1.2495
+      ],
+      "size": [
+        0.8247,
+        1.2689,
+        0.7843
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_31",
+      "category": "office chair",
+      "label": "office chair",
+      "desc": "A black high-back office chair with padded armrests and five-star wheeled base",
+      "pos": [
+        -0.4886,
+        0.0374,
+        -0.3949
+      ],
+      "size": [
+        0.8247,
+        1.2689,
+        0.7843
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_10"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_32",
+      "category": "office chair",
+      "label": "office chair",
+      "desc": "A black high-back office chair with padded armrests and five-star wheeled base",
+      "pos": [
+        1.7564,
+        0.0374,
+        -0.4206
+      ],
+      "size": [
+        0.8247,
+        1.2689,
+        0.7843
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_10"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_33",
+      "category": "office chair",
+      "label": "office chair",
+      "desc": "A black high-back office chair with padded armrests and five-star wheeled base",
+      "pos": [
+        1.7564,
+        0.0374,
+        0.6392
+      ],
+      "size": [
+        0.8247,
+        1.2689,
+        0.7843
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_10"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_34",
+      "category": "office chair",
+      "label": "office chair",
+      "desc": "A black high-back office chair with padded armrests and five-star wheeled base",
+      "pos": [
+        -0.4886,
+        0.0374,
+        0.7543
+      ],
+      "size": [
+        0.8247,
+        1.2689,
+        0.7843
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_10"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_35",
+      "category": "office chair",
+      "label": "office chair",
+      "desc": "A black high-back office chair with padded armrests and five-star wheeled base",
+      "pos": [
+        -0.4886,
+        0.0374,
+        1.9141
+      ],
+      "size": [
+        0.8247,
+        1.2689,
+        0.7843
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_10"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_36",
+      "category": "office chair",
+      "label": "office chair",
+      "desc": "A black high-back office chair with padded armrests and five-star wheeled base",
+      "pos": [
+        1.7564,
+        0.0374,
+        1.799
+      ],
+      "size": [
+        0.8247,
+        1.2689,
+        0.7843
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_10"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_37",
+      "category": "office chair",
+      "label": "office chair",
+      "desc": "A black high-back office chair with padded armrests and five-star wheeled base",
+      "pos": [
+        0.5826,
+        0.0374,
+        2.6202
+      ],
+      "size": [
+        0.8247,
+        1.2689,
+        0.7843
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_10"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_38",
+      "category": "wall mounted air conditioner indoor unit",
+      "label": "wall mounted air conditioner indoor unit",
+      "desc": "A sleek gray wall-mounted air conditioner unit with Air cool branding and energy label",
+      "pos": [
+        2.9902,
+        2.9033,
+        -3.8227
+      ],
+      "size": [
+        0.8087,
+        0.283,
+        0.2096
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_39",
+      "category": "wall mounted lcd tv",
+      "label": "wall mounted lcd tv",
+      "desc": "A large flat-screen black LCD TV with slim profile",
+      "pos": [
+        0.7403,
+        1.3421,
+        -3.8941
+      ],
+      "size": [
+        2.4083,
+        1.394,
+        0.2117
+      ],
+      "rot": [
+        3.9e-05,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_40",
+      "category": "conference table",
+      "label": "conference table",
+      "desc": "Dark walnut tabletop with black fluted metal pedestal legs",
+      "pos": [
+        0.6168,
+        0.0411,
+        0.5866
+      ],
+      "size": [
+        3.3416,
+        0.9507,
+        1.8073
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_10"
+      },
+      "editable": true
+    }
+  ],
+  "scene_complexity": "S2_medium"
+}

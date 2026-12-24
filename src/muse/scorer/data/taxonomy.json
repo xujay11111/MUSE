@@ -1,0 +1,124 @@
+{
+  "entries": {
+    "accent chair": {
+      "semantic_type": "accent_chair",
+      "canonical_type": "chair",
+      "aliases": ["accent chair", "armchair", "reading chair"]
+    },
+    "armchair": {
+      "semantic_type": "accent_chair",
+      "canonical_type": "chair",
+      "aliases": ["armchair", "accent chair", "reading chair"]
+    },
+    "bar cart": {
+      "semantic_type": "bar_cart",
+      "canonical_type": "cart",
+      "aliases": ["bar cart"]
+    },
+    "coffee table": {
+      "semantic_type": "coffee_table",
+      "canonical_type": "table",
+      "aliases": ["coffee table"]
+    },
+    "console table": {
+      "semantic_type": "console_table",
+      "canonical_type": "table",
+      "aliases": ["console table"]
+    },
+    "desk lamp": {
+      "semantic_type": "desk_lamp",
+      "canonical_type": "lamp",
+      "aliases": ["desk lamp"]
+    },
+    "dining chair": {
+      "semantic_type": "dining_chair",
+      "canonical_type": "chair",
+      "aliases": ["dining chair", "side chair"]
+    },
+    "dining table": {
+      "semantic_type": "dining_table",
+      "canonical_type": "table",
+      "aliases": ["dining table"]
+    },
+    "floor lamp": {
+      "semantic_type": "floor_lamp",
+      "canonical_type": "lamp",
+      "aliases": ["floor lamp"]
+    },
+    "lounge chair": {
+      "semantic_type": "lounge_chair",
+      "canonical_type": "chair",
+      "aliases": ["lounge chair"]
+    },
+    "loveseat": {
+      "canonical_type": "loveseat",
+      "aliases": ["loveseat"]
+    },
+    "nightstand": {
+      "semantic_type": "nightstand",
+      "canonical_type": "nightstand",
+      "aliases": ["nightstand", "bedside table"]
+    },
+    "office chair": {
+      "semantic_type": "office_chair",
+      "canonical_type": "chair",
+      "aliases": ["office chair", "desk chair"]
+    },
+    "printer stand": {
+      "canonical_type": "stand",
+      "aliases": ["printer stand"]
+    },
+    "serving station": {
+      "aliases": ["serving station"]
+    },
+    "serving tray": {
+      "canonical_type": "tray",
+      "aliases": ["serving tray", "tray"]
+    },
+    "side chair": {
+      "semantic_type": "dining_chair",
+      "canonical_type": "chair",
+      "aliases": ["side chair", "dining chair"]
+    },
+    "side table": {
+      "semantic_type": "side_table",
+      "canonical_type": "table",
+      "aliases": ["side table", "end table"]
+    },
+    "standing mirror": {
+      "semantic_type": "standing_mirror",
+      "canonical_type": "mirror",
+      "aliases": ["standing mirror"]
+    },
+    "table lamp": {
+      "semantic_type": "table_lamp",
+      "canonical_type": "lamp",
+      "aliases": ["table lamp"]
+    },
+    "tv stand": {
+      "semantic_type": "tv_stand",
+      "canonical_type": "tv_stand",
+      "aliases": ["tv stand", "television stand"]
+    },
+    "wall art": {
+      "canonical_type": "art",
+      "aliases": ["wall art", "wall art panel"]
+    },
+    "wall board": {
+      "aliases": ["wall board", "board"]
+    },
+    "wall lamp": {
+      "semantic_type": "wall_lamp",
+      "canonical_type": "lamp",
+      "aliases": ["wall lamp"]
+    },
+    "wall mirror": {
+      "semantic_type": "wall_mirror",
+      "canonical_type": "mirror",
+      "aliases": ["wall mirror"]
+    },
+    "wall shelf": {
+      "aliases": ["wall shelf", "shelf"]
+    }
+  }
+}

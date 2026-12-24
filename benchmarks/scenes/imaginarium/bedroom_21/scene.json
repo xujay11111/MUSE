@@ -1,0 +1,2331 @@
+{
+  "room_type": "bedroom",
+  "room_id": "imaginarium_bedroom_21",
+  "layout_mode": "single_room",
+  "source": "imaginarium",
+  "room_envelope": {
+    "bounds_bottom": [
+      [
+        -4.025,
+        0.0,
+        0.6379
+      ],
+      [
+        2.9718,
+        0.0,
+        0.6379
+      ],
+      [
+        2.9718,
+        0.0,
+        -4.118
+      ],
+      [
+        -4.025,
+        0.0,
+        -4.118
+      ]
+    ],
+    "bounds_top": [
+      [
+        -4.025,
+        3.95,
+        0.6379
+      ],
+      [
+        2.9718,
+        3.95,
+        0.6379
+      ],
+      [
+        2.9718,
+        3.95,
+        -4.118
+      ],
+      [
+        -4.025,
+        3.95,
+        -4.118
+      ]
+    ]
+  },
+  "floor": {
+    "id": "floor",
+    "polygon": [
+      [
+        -4.025,
+        0.0,
+        0.6379
+      ],
+      [
+        2.9718,
+        0.0,
+        0.6379
+      ],
+      [
+        2.9718,
+        0.0,
+        -4.118
+      ],
+      [
+        -4.025,
+        0.0,
+        -4.118
+      ]
+    ]
+  },
+  "walls": [
+    {
+      "id": "imaginarium_bedroom_21_north",
+      "room_id": "imaginarium_bedroom_21",
+      "direction": "north",
+      "segment": [
+        [
+          -4.025,
+          0.6379
+        ],
+        [
+          2.9718,
+          0.6379
+        ]
+      ],
+      "polygon": [
+        [
+          -4.025,
+          0.0,
+          0.6379
+        ],
+        [
+          -4.025,
+          3.95,
+          0.6379
+        ],
+        [
+          2.9718,
+          3.95,
+          0.6379
+        ],
+        [
+          2.9718,
+          0.0,
+          0.6379
+        ]
+      ],
+      "width": 6.9968,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_bedroom_21_east",
+      "room_id": "imaginarium_bedroom_21",
+      "direction": "east",
+      "segment": [
+        [
+          2.9718,
+          0.6379
+        ],
+        [
+          2.9718,
+          -4.118
+        ]
+      ],
+      "polygon": [
+        [
+          2.9718,
+          0.0,
+          0.6379
+        ],
+        [
+          2.9718,
+          3.95,
+          0.6379
+        ],
+        [
+          2.9718,
+          3.95,
+          -4.118
+        ],
+        [
+          2.9718,
+          0.0,
+          -4.118
+        ]
+      ],
+      "width": 4.7559,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_bedroom_21_south",
+      "room_id": "imaginarium_bedroom_21",
+      "direction": "south",
+      "segment": [
+        [
+          2.9718,
+          -4.118
+        ],
+        [
+          -4.025,
+          -4.118
+        ]
+      ],
+      "polygon": [
+        [
+          2.9718,
+          0.0,
+          -4.118
+        ],
+        [
+          2.9718,
+          3.95,
+          -4.118
+        ],
+        [
+          -4.025,
+          3.95,
+          -4.118
+        ],
+        [
+          -4.025,
+          0.0,
+          -4.118
+        ]
+      ],
+      "width": 6.9968,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        -1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_bedroom_21_west",
+      "room_id": "imaginarium_bedroom_21",
+      "direction": "west",
+      "segment": [
+        [
+          -4.025,
+          -4.118
+        ],
+        [
+          -4.025,
+          0.6379
+        ]
+      ],
+      "polygon": [
+        [
+          -4.025,
+          0.0,
+          -4.118
+        ],
+        [
+          -4.025,
+          3.95,
+          -4.118
+        ],
+        [
+          -4.025,
+          3.95,
+          0.6379
+        ],
+        [
+          -4.025,
+          0.0,
+          0.6379
+        ]
+      ],
+      "width": 4.7559,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        -1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    }
+  ],
+  "objects": [
+    {
+      "uid": "obj_1",
+      "category": "chessboard",
+      "label": "chessboard",
+      "desc": "A checkered marble chessboard with black and white pieces in starting position",
+      "pos": [
+        0.1724,
+        0.6612,
+        -0.8346
+      ],
+      "size": [
+        0.5532,
+        0.1124,
+        0.5532
+      ],
+      "rot": [
+        -0.0,
+        0.222289,
+        0.0,
+        0.974981
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_74"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_2",
+      "category": "toy car",
+      "label": "toy car",
+      "desc": "A weathered wooden pirate ship model with tattered sails and rigging",
+      "pos": [
+        -1.3077,
+        1.2352,
+        -3.7459
+      ],
+      "size": [
+        0.4238,
+        0.4341,
+        0.1199
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_76"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_3",
+      "category": "wall mounted picture frame",
+      "label": "wall mounted picture frame",
+      "desc": "An oval wooden frame with ornate carved floral borders displaying a traditional Asian pagoda scene",
+      "pos": [
+        0.1134,
+        1.4356,
+        -3.847
+      ],
+      "size": [
+        0.9176,
+        1.1974,
+        0.0757
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_4",
+      "category": "speaker",
+      "label": "speaker",
+      "desc": "A gray and red megaphone with coiled handle and control buttons",
+      "pos": [
+        -3.7432,
+        1.3293,
+        -1.1458
+      ],
+      "size": [
+        0.388,
+        0.2301,
+        0.3001
+      ],
+      "rot": [
+        -1e-06,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_36"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_5",
+      "category": "kettle",
+      "label": "kettle",
+      "desc": "A white minimalist electric kettle with wooden handle and lid knob on square base",
+      "pos": [
+        -3.1191,
+        0.5007,
+        -1.9371
+      ],
+      "size": [
+        0.231,
+        0.1617,
+        0.1401
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_66"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_6",
+      "category": "desktop table lamp",
+      "label": "desktop table lamp",
+      "desc": "A modern green tiered table lamp with chrome base and pull chain",
+      "pos": [
+        1.5991,
+        0.5414,
+        -3.7403
+      ],
+      "size": [
+        0.2617,
+        0.3665,
+        0.2678
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_77"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_7",
+      "category": "sitting stool",
+      "label": "sitting stool",
+      "desc": "A round gray upholstered ottoman with curved backrest",
+      "pos": [
+        -2.6073,
+        0.0,
+        -1.0872
+      ],
+      "size": [
+        0.4733,
+        0.4126,
+        0.4786
+      ],
+      "rot": [
+        -0.0,
+        0.752537,
+        0.0,
+        0.65855
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_8",
+      "category": "desktop photo frame",
+      "label": "desktop photo frame",
+      "desc": "Dark gray framed photo with white matting and wooden easel stand",
+      "pos": [
+        -1.4446,
+        0.4911,
+        -3.6705
+      ],
+      "size": [
+        0.2008,
+        0.2497,
+        0.1003
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_76"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_9",
+      "category": "portable radio",
+      "label": "portable radio",
+      "desc": "A vintage brown wooden radio with cream front panel and two round knobs",
+      "pos": [
+        -1.3238,
+        0.8662,
+        -3.715
+      ],
+      "size": [
+        0.4041,
+        0.2704,
+        0.1998
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_76"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_10",
+      "category": "portable radio",
+      "label": "portable radio",
+      "desc": "A vintage brown wooden radio with cream front panel and two round knobs",
+      "pos": [
+        -3.666,
+        1.3293,
+        -0.7091
+      ],
+      "size": [
+        0.4041,
+        0.2704,
+        0.1998
+      ],
+      "rot": [
+        -1e-06,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_36"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_11",
+      "category": "beverage",
+      "label": "beverage",
+      "desc": "Green translucent plastic soda bottle with blue cap and label",
+      "pos": [
+        -3.7417,
+        0.7136,
+        -0.5882
+      ],
+      "size": [
+        0.082,
+        0.2588,
+        0.0811
+      ],
+      "rot": [
+        -1e-06,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_36"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_12",
+      "category": "beverage",
+      "label": "beverage",
+      "desc": "Green translucent plastic soda bottle with blue cap and label",
+      "pos": [
+        -3.621,
+        0.7136,
+        -0.5882
+      ],
+      "size": [
+        0.082,
+        0.2588,
+        0.0811
+      ],
+      "rot": [
+        -1e-06,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_36"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_13",
+      "category": "beverage",
+      "label": "beverage",
+      "desc": "Green translucent plastic soda bottle with blue cap and label",
+      "pos": [
+        -3.621,
+        0.7136,
+        -0.6984
+      ],
+      "size": [
+        0.082,
+        0.2588,
+        0.0811
+      ],
+      "rot": [
+        -1e-06,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_36"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_14",
+      "category": "beverage",
+      "label": "beverage",
+      "desc": "Green translucent plastic soda bottle with blue cap and label",
+      "pos": [
+        -3.7417,
+        0.7136,
+        -0.6984
+      ],
+      "size": [
+        0.082,
+        0.2588,
+        0.0811
+      ],
+      "rot": [
+        -1e-06,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_36"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_15",
+      "category": "beverage",
+      "label": "beverage",
+      "desc": "Green translucent plastic soda bottle with blue cap and label",
+      "pos": [
+        -3.7417,
+        0.7136,
+        -0.802
+      ],
+      "size": [
+        0.082,
+        0.2588,
+        0.0811
+      ],
+      "rot": [
+        -1e-06,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_36"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_16",
+      "category": "beverage",
+      "label": "beverage",
+      "desc": "Green translucent plastic soda bottle with blue cap and label",
+      "pos": [
+        -3.621,
+        0.7136,
+        -0.802
+      ],
+      "size": [
+        0.082,
+        0.2588,
+        0.0811
+      ],
+      "rot": [
+        -1e-06,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_36"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_17",
+      "category": "beverage",
+      "label": "beverage",
+      "desc": "Green translucent plastic soda bottle with blue cap and label",
+      "pos": [
+        -3.621,
+        0.7136,
+        -0.9053
+      ],
+      "size": [
+        0.082,
+        0.2588,
+        0.0811
+      ],
+      "rot": [
+        -1e-06,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_36"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_18",
+      "category": "beverage",
+      "label": "beverage",
+      "desc": "Green translucent plastic soda bottle with blue cap and label",
+      "pos": [
+        -3.7417,
+        0.7136,
+        -0.9053
+      ],
+      "size": [
+        0.082,
+        0.2588,
+        0.0811
+      ],
+      "rot": [
+        -1e-06,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_36"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_19",
+      "category": "sculpture",
+      "label": "sculpture",
+      "desc": "A sleek silver metallic spiral sculpture on dark gray base",
+      "pos": [
+        -3.6975,
+        1.6545,
+        -0.7029
+      ],
+      "size": [
+        0.2165,
+        0.2648,
+        0.2165
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_36"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_20",
+      "category": "book",
+      "label": "book",
+      "desc": "A gray metal bookend holding multiple books and magazines upright",
+      "pos": [
+        -2.152,
+        0.5007,
+        -2.2048
+      ],
+      "size": [
+        0.1283,
+        0.1797,
+        0.2553
+      ],
+      "rot": [
+        -0.0,
+        -0.375586,
+        -0.0,
+        0.926788
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_66"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_21",
+      "category": "snack",
+      "label": "snack",
+      "desc": "A rolled-top brown paper bag with textured kraft surface",
+      "pos": [
+        -3.6906,
+        0.7187,
+        -1.0292
+      ],
+      "size": [
+        0.0923,
+        0.2205,
+        0.2173
+      ],
+      "rot": [
+        -1e-06,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_36"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_22",
+      "category": "snack",
+      "label": "snack",
+      "desc": "A rolled-top brown paper bag with textured kraft surface",
+      "pos": [
+        -3.6935,
+        0.7136,
+        -1.1568
+      ],
+      "size": [
+        0.0923,
+        0.2205,
+        0.2173
+      ],
+      "rot": [
+        -1e-06,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_36"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_23",
+      "category": "snack",
+      "label": "snack",
+      "desc": "A rolled-top brown paper bag with textured kraft surface",
+      "pos": [
+        -3.709,
+        0.7136,
+        -1.2995
+      ],
+      "size": [
+        0.0923,
+        0.2205,
+        0.2173
+      ],
+      "rot": [
+        -1e-06,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_36"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_24",
+      "category": "magazine",
+      "label": "magazine",
+      "desc": "Stack of white glossy magazines with interior design cover photo",
+      "pos": [
+        -0.4204,
+        0.4621,
+        -0.8416
+      ],
+      "size": [
+        0.2502,
+        0.0386,
+        0.3238
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_74"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_25",
+      "category": "large potted plant",
+      "label": "large potted plant",
+      "desc": "A fiddle leaf fig tree in a terracotta ribbed pot",
+      "pos": [
+        2.1231,
+        0.0,
+        -3.6669
+      ],
+      "size": [
+        0.7973,
+        1.5803,
+        0.7421
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_26",
+      "category": "vase",
+      "label": "vase",
+      "desc": "A white textured vase with smooth upper bulb and grid-patterned lower spherical body",
+      "pos": [
+        -3.6457,
+        1.6478,
+        -0.9616
+      ],
+      "size": [
+        0.1163,
+        0.2686,
+        0.1163
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_36"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_27",
+      "category": "teapot",
+      "label": "teapot",
+      "desc": "A white porcelain teapot with flame-shaped finial and dual handles",
+      "pos": [
+        -3.6717,
+        1.6545,
+        -1.2369
+      ],
+      "size": [
+        0.1809,
+        0.1736,
+        0.1375
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_36"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_28",
+      "category": "calendar",
+      "label": "calendar",
+      "desc": "A spiral-bound wall calendar showing May 1976 with pink orchid floral decoration",
+      "pos": [
+        -3.8579,
+        0.9232,
+        -2.2004
+      ],
+      "size": [
+        0.3998,
+        0.7102,
+        0.0659
+      ],
+      "rot": [
+        0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_29",
+      "category": "teacup",
+      "label": "teacup",
+      "desc": "White porcelain teacup and saucer with gray floral pattern and gold trim",
+      "pos": [
+        -2.6431,
+        0.5109,
+        -1.704
+      ],
+      "size": [
+        0.149,
+        0.0704,
+        0.1554
+      ],
+      "rot": [
+        -0.024778,
+        -0.0,
+        -1e-06,
+        0.999693
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_66"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_30",
+      "category": "tea set",
+      "label": "tea set",
+      "desc": "White porcelain tea set with grey floral pattern on wooden tray",
+      "pos": [
+        -2.6596,
+        0.5007,
+        -2.0578
+      ],
+      "size": [
+        0.4676,
+        0.179,
+        0.2718
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_66"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_31",
+      "category": "packet of tissues",
+      "label": "packet of tissues",
+      "desc": "Wooden bear-shaped tissue box with light wood accents and carved face details",
+      "pos": [
+        -1.3272,
+        0.3654,
+        -1.9328
+      ],
+      "size": [
+        0.1235,
+        0.1246,
+        0.1069
+      ],
+      "rot": [
+        4e-05,
+        -0.707107,
+        2.3e-05,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_75"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_32",
+      "category": "carpet",
+      "label": "carpet",
+      "desc": "Traditional Persian-style carpet with geometric medallion pattern in beige and brown tones with fringed edges",
+      "pos": [
+        0.1515,
+        0.0,
+        -0.7969
+      ],
+      "size": [
+        2.9834,
+        0.01,
+        1.9696
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_33",
+      "category": "carpet",
+      "label": "carpet",
+      "desc": "A rectangular woven carpet in natural brown tones with textured fabric surface",
+      "pos": [
+        -2.6499,
+        0.0,
+        -2.1626
+      ],
+      "size": [
+        2.4917,
+        0.0564,
+        1.6702
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_34",
+      "category": "tea set",
+      "label": "tea set",
+      "desc": "White porcelain tea set with ornate blue floral patterns and gold rim",
+      "pos": [
+        -3.156,
+        0.4679,
+        -2.4289
+      ],
+      "size": [
+        0.136,
+        0.0658,
+        0.1392
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_66"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_35",
+      "category": "book",
+      "label": "book",
+      "desc": "A thick dark brown leather-bound book with ornate gold globe emblem and corner decorations",
+      "pos": [
+        0.2781,
+        0.4621,
+        -0.7759
+      ],
+      "size": [
+        0.1897,
+        0.0372,
+        0.2555
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_74"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_36",
+      "category": "wine cabinet",
+      "label": "wine cabinet",
+      "desc": "A tall beige bookshelf cabinet with open shelves and lower closed doors",
+      "pos": [
+        -3.6718,
+        0.0,
+        -0.9238
+      ],
+      "size": [
+        0.9324,
+        1.9539,
+        0.2938
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_37",
+      "category": "industrial oil can",
+      "label": "industrial oil can",
+      "desc": "Dark gray rectangular metal canister with white cap and hazard warning labels",
+      "pos": [
+        -1.2135,
+        0.4911,
+        -3.6823
+      ],
+      "size": [
+        0.1462,
+        0.1996,
+        0.0663
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_76"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_38",
+      "category": "clock",
+      "label": "clock",
+      "desc": "A minimalist white wall clock with gray numerals and no hands",
+      "pos": [
+        -3.8552,
+        2.291,
+        -2.1333
+      ],
+      "size": [
+        0.473,
+        0.4745,
+        0.0396
+      ],
+      "rot": [
+        0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_39",
+      "category": "snack",
+      "label": "snack",
+      "desc": "Brown paper coffee bag with gray label reading 'Coffee Pod Hot Chocolate'",
+      "pos": [
+        -1.4291,
+        0.1157,
+        -3.5713
+      ],
+      "size": [
+        0.2361,
+        0.347,
+        0.1095
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_76"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_40",
+      "category": "snack",
+      "label": "snack",
+      "desc": "Brown paper coffee bag with gray label reading 'Coffee Pod Hot Chocolate'",
+      "pos": [
+        -1.1526,
+        0.1157,
+        -3.618
+      ],
+      "size": [
+        0.2361,
+        0.347,
+        0.1095
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_76"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_41",
+      "category": "wall mounted picture frame",
+      "label": "wall mounted picture frame",
+      "desc": "Black framed picture displaying ornate temple architecture with dramatic sky",
+      "pos": [
+        -2.6136,
+        1.4164,
+        -3.8757
+      ],
+      "size": [
+        1.1284,
+        0.6083,
+        0.0409
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_42",
+      "category": "wine bottle",
+      "label": "wine bottle",
+      "desc": "A green frosted beer bottle with white label design",
+      "pos": [
+        -3.7732,
+        1.0417,
+        -0.5591
+      ],
+      "size": [
+        0.0528,
+        0.1795,
+        0.053
+      ],
+      "rot": [
+        -1e-06,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_36"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_43",
+      "category": "wine bottle",
+      "label": "wine bottle",
+      "desc": "A green frosted beer bottle with white label design",
+      "pos": [
+        -3.6646,
+        1.0417,
+        -0.5591
+      ],
+      "size": [
+        0.0528,
+        0.1795,
+        0.053
+      ],
+      "rot": [
+        -1e-06,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_36"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_44",
+      "category": "wine bottle",
+      "label": "wine bottle",
+      "desc": "A green frosted beer bottle with white label design",
+      "pos": [
+        -3.6646,
+        1.0417,
+        -0.6378
+      ],
+      "size": [
+        0.0528,
+        0.1795,
+        0.053
+      ],
+      "rot": [
+        -1e-06,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_36"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_45",
+      "category": "wine bottle",
+      "label": "wine bottle",
+      "desc": "A green frosted beer bottle with white label design",
+      "pos": [
+        -3.7732,
+        1.0417,
+        -0.6378
+      ],
+      "size": [
+        0.0528,
+        0.1795,
+        0.053
+      ],
+      "rot": [
+        -1e-06,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_36"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_46",
+      "category": "wine bottle",
+      "label": "wine bottle",
+      "desc": "A green frosted beer bottle with white label design",
+      "pos": [
+        -3.7732,
+        1.0417,
+        -0.7192
+      ],
+      "size": [
+        0.0528,
+        0.1795,
+        0.053
+      ],
+      "rot": [
+        -1e-06,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_36"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_47",
+      "category": "wine bottle",
+      "label": "wine bottle",
+      "desc": "A green frosted beer bottle with white label design",
+      "pos": [
+        -3.6646,
+        1.0417,
+        -0.7192
+      ],
+      "size": [
+        0.0528,
+        0.1795,
+        0.053
+      ],
+      "rot": [
+        -1e-06,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_36"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_48",
+      "category": "wine bottle",
+      "label": "wine bottle",
+      "desc": "A green frosted beer bottle with white label design",
+      "pos": [
+        -3.6646,
+        1.0417,
+        -0.8006
+      ],
+      "size": [
+        0.0528,
+        0.1795,
+        0.053
+      ],
+      "rot": [
+        -1e-06,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_36"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_49",
+      "category": "wine bottle",
+      "label": "wine bottle",
+      "desc": "A green frosted beer bottle with white label design",
+      "pos": [
+        -3.7732,
+        1.0417,
+        -0.8006
+      ],
+      "size": [
+        0.0528,
+        0.1795,
+        0.053
+      ],
+      "rot": [
+        -1e-06,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_36"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_50",
+      "category": "packaging waste",
+      "label": "packaging waste",
+      "desc": "A coral red aluminum soda can with white vertical text",
+      "pos": [
+        -3.7718,
+        1.0417,
+        -1.197
+      ],
+      "size": [
+        0.0491,
+        0.0872,
+        0.0491
+      ],
+      "rot": [
+        -1e-06,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_36"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_51",
+      "category": "packaging waste",
+      "label": "packaging waste",
+      "desc": "A coral red aluminum soda can with white vertical text",
+      "pos": [
+        -3.6752,
+        1.0417,
+        -1.197
+      ],
+      "size": [
+        0.0491,
+        0.0872,
+        0.0491
+      ],
+      "rot": [
+        -1e-06,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_36"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_52",
+      "category": "packaging waste",
+      "label": "packaging waste",
+      "desc": "A coral red aluminum soda can with white vertical text",
+      "pos": [
+        -3.6752,
+        1.0417,
+        -1.262
+      ],
+      "size": [
+        0.0491,
+        0.0872,
+        0.0491
+      ],
+      "rot": [
+        -1e-06,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_36"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_53",
+      "category": "packaging waste",
+      "label": "packaging waste",
+      "desc": "A coral red aluminum soda can with white vertical text",
+      "pos": [
+        -3.7718,
+        1.0417,
+        -1.262
+      ],
+      "size": [
+        0.0491,
+        0.0872,
+        0.0491
+      ],
+      "rot": [
+        -1e-06,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_36"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_54",
+      "category": "packaging waste",
+      "label": "packaging waste",
+      "desc": "A coral red aluminum soda can with white vertical text",
+      "pos": [
+        -3.7718,
+        1.0417,
+        -1.3251
+      ],
+      "size": [
+        0.0491,
+        0.0872,
+        0.0491
+      ],
+      "rot": [
+        -1e-06,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_36"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_55",
+      "category": "packaging waste",
+      "label": "packaging waste",
+      "desc": "A coral red aluminum soda can with white vertical text",
+      "pos": [
+        -3.6752,
+        1.0417,
+        -1.3251
+      ],
+      "size": [
+        0.0491,
+        0.0872,
+        0.0491
+      ],
+      "rot": [
+        -1e-06,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_36"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_56",
+      "category": "packaging waste",
+      "label": "packaging waste",
+      "desc": "A white aluminum beer can with text",
+      "pos": [
+        -3.773,
+        1.0417,
+        -0.9035
+      ],
+      "size": [
+        0.0491,
+        0.1266,
+        0.0491
+      ],
+      "rot": [
+        -1e-06,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_36"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_57",
+      "category": "packaging waste",
+      "label": "packaging waste",
+      "desc": "A white aluminum beer can with text",
+      "pos": [
+        -3.6685,
+        1.0417,
+        -0.9035
+      ],
+      "size": [
+        0.0491,
+        0.1266,
+        0.0491
+      ],
+      "rot": [
+        -1e-06,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_36"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_58",
+      "category": "packaging waste",
+      "label": "packaging waste",
+      "desc": "A white aluminum beer can with text",
+      "pos": [
+        -3.6685,
+        1.0417,
+        -0.9821
+      ],
+      "size": [
+        0.0491,
+        0.1266,
+        0.0491
+      ],
+      "rot": [
+        -1e-06,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_36"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_59",
+      "category": "packaging waste",
+      "label": "packaging waste",
+      "desc": "A white aluminum beer can with text",
+      "pos": [
+        -3.773,
+        1.0417,
+        -0.9821
+      ],
+      "size": [
+        0.0491,
+        0.1266,
+        0.0491
+      ],
+      "rot": [
+        -1e-06,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_36"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_60",
+      "category": "packaging waste",
+      "label": "packaging waste",
+      "desc": "A white aluminum beer can with text",
+      "pos": [
+        -3.773,
+        1.0417,
+        -1.0344
+      ],
+      "size": [
+        0.0491,
+        0.1266,
+        0.0491
+      ],
+      "rot": [
+        -1e-06,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_36"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_61",
+      "category": "packaging waste",
+      "label": "packaging waste",
+      "desc": "A white aluminum beer can with text",
+      "pos": [
+        -3.6685,
+        1.0417,
+        -1.0344
+      ],
+      "size": [
+        0.0491,
+        0.1266,
+        0.0491
+      ],
+      "rot": [
+        -1e-06,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_36"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_62",
+      "category": "packaging waste",
+      "label": "packaging waste",
+      "desc": "A white aluminum beer can with text",
+      "pos": [
+        -3.6685,
+        1.0417,
+        -1.1093
+      ],
+      "size": [
+        0.0491,
+        0.1266,
+        0.0491
+      ],
+      "rot": [
+        -1e-06,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_36"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_63",
+      "category": "packaging waste",
+      "label": "packaging waste",
+      "desc": "A white aluminum beer can with text",
+      "pos": [
+        -3.773,
+        1.0417,
+        -1.1093
+      ],
+      "size": [
+        0.0491,
+        0.1266,
+        0.0491
+      ],
+      "rot": [
+        -1e-06,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_36"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_64",
+      "category": "small storage box",
+      "label": "small storage box",
+      "desc": "A gray cubic storage box with semicircular front cutout handle",
+      "pos": [
+        -1.0667,
+        0.4911,
+        -3.6844
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.0922
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_76"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_65",
+      "category": "double bed",
+      "label": "double bed",
+      "desc": "A modern gray upholstered double bed with layered bedding and multiple pillows",
+      "pos": [
+        0.1425,
+        0.0,
+        -2.6716
+      ],
+      "size": [
+        2.2476,
+        0.9881,
+        2.3776
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_66",
+      "category": "coffee table",
+      "label": "coffee table",
+      "desc": "A low rectangular dark brown wooden coffee table with simple frame design",
+      "pos": [
+        -2.7087,
+        0.0223,
+        -2.1029
+      ],
+      "size": [
+        1.689,
+        0.4942,
+        1.0341
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_33"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_67",
+      "category": "vase plant",
+      "label": "vase plant",
+      "desc": "Beige ceramic vase with green eucalyptus branches",
+      "pos": [
+        -0.414,
+        0.662,
+        -0.7525
+      ],
+      "size": [
+        0.3272,
+        0.4936,
+        0.2152
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_74"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_68",
+      "category": "book",
+      "label": "book",
+      "desc": "A thick book with worn dark brown leather cover",
+      "pos": [
+        0.5907,
+        0.4621,
+        -0.8082
+      ],
+      "size": [
+        0.2258,
+        0.0803,
+        0.3234
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_74"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_69",
+      "category": "book",
+      "label": "book",
+      "desc": "A thick dark gray hardcover book with worn plastic cover wrapping",
+      "pos": [
+        -0.0813,
+        0.4621,
+        -0.7863
+      ],
+      "size": [
+        0.1624,
+        0.0353,
+        0.2665
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_74"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_70",
+      "category": "small storage box",
+      "label": "small storage box",
+      "desc": "Dark brown wooden storage box with lid and handwritten label",
+      "pos": [
+        1.1872,
+        0.008,
+        -0.6134
+      ],
+      "size": [
+        0.3723,
+        0.5306,
+        0.3693
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_32"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_71",
+      "category": "wine bottle",
+      "label": "wine bottle",
+      "desc": "A tall dark brown frosted glass wine bottle with cork stopper",
+      "pos": [
+        0.6688,
+        0.6612,
+        -0.8697
+      ],
+      "size": [
+        0.1252,
+        0.4819,
+        0.1252
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_74"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_72",
+      "category": "floor lamp",
+      "label": "floor lamp",
+      "desc": "A vintage bronze floor lamp with curved gooseneck arm and bell-shaped shade",
+      "pos": [
+        -3.631,
+        0.0,
+        -2.7019
+      ],
+      "size": [
+        0.5492,
+        1.9355,
+        0.4099
+      ],
+      "rot": [
+        -0.0,
+        0.864644,
+        0.0,
+        0.502386
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_33"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_73",
+      "category": "multi person sofa",
+      "label": "multi person sofa",
+      "desc": "Dark gray velvet sofa with tufted cushions and throw pillows",
+      "pos": [
+        -2.7033,
+        0.0,
+        -3.3943
+      ],
+      "size": [
+        2.2192,
+        0.8696,
+        0.8846
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_74",
+      "category": "tv cabinet",
+      "label": "tv cabinet",
+      "desc": "A light gray wooden TV cabinet with two open shelves and two drawers with round knobs on tapered legs",
+      "pos": [
+        0.1416,
+        0.008,
+        -0.8292
+      ],
+      "size": [
+        1.4946,
+        0.6533,
+        0.6063
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_32"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_75",
+      "category": "bookshelf",
+      "label": "bookshelf",
+      "desc": "A compact gray rounded bookshelf with retro TV-shaped frame and colorful books",
+      "pos": [
+        -1.3251,
+        0.0,
+        -1.9886
+      ],
+      "size": [
+        0.5647,
+        0.3898,
+        0.2818
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_76",
+      "category": "bookshelf",
+      "label": "bookshelf",
+      "desc": "A rustic brown wooden ladder-style bookshelf with four tiers",
+      "pos": [
+        -1.2842,
+        0.0,
+        -3.6647
+      ],
+      "size": [
+        0.632,
+        1.421,
+        0.3835
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_77",
+      "category": "bedside table",
+      "label": "bedside table",
+      "desc": "Dark walnut wooden nightstand with single drawer and open shelf compartment",
+      "pos": [
+        1.576,
+        0.0,
+        -3.6296
+      ],
+      "size": [
+        0.6305,
+        0.5414,
+        0.4872
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    }
+  ],
+  "scene_complexity": "S3_dense"
+}

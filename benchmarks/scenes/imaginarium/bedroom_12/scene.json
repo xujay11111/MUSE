@@ -1,0 +1,899 @@
+{
+  "room_type": "bedroom",
+  "room_id": "imaginarium_bedroom_12",
+  "layout_mode": "single_room",
+  "source": "imaginarium",
+  "room_envelope": {
+    "bounds_bottom": [
+      [
+        -1.2491,
+        0.0,
+        0.8827
+      ],
+      [
+        3.9847,
+        0.0,
+        0.8827
+      ],
+      [
+        3.9847,
+        0.0,
+        -3.9
+      ],
+      [
+        -1.2491,
+        0.0,
+        -3.9
+      ]
+    ],
+    "bounds_top": [
+      [
+        -1.2491,
+        3.95,
+        0.8827
+      ],
+      [
+        3.9847,
+        3.95,
+        0.8827
+      ],
+      [
+        3.9847,
+        3.95,
+        -3.9
+      ],
+      [
+        -1.2491,
+        3.95,
+        -3.9
+      ]
+    ]
+  },
+  "floor": {
+    "id": "floor",
+    "polygon": [
+      [
+        -1.2491,
+        0.0,
+        0.8827
+      ],
+      [
+        3.9847,
+        0.0,
+        0.8827
+      ],
+      [
+        3.9847,
+        0.0,
+        -3.9
+      ],
+      [
+        -1.2491,
+        0.0,
+        -3.9
+      ]
+    ]
+  },
+  "walls": [
+    {
+      "id": "imaginarium_bedroom_12_north",
+      "room_id": "imaginarium_bedroom_12",
+      "direction": "north",
+      "segment": [
+        [
+          -1.2491,
+          0.8827
+        ],
+        [
+          3.9847,
+          0.8827
+        ]
+      ],
+      "polygon": [
+        [
+          -1.2491,
+          0.0,
+          0.8827
+        ],
+        [
+          -1.2491,
+          3.95,
+          0.8827
+        ],
+        [
+          3.9847,
+          3.95,
+          0.8827
+        ],
+        [
+          3.9847,
+          0.0,
+          0.8827
+        ]
+      ],
+      "width": 5.2339,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_bedroom_12_east",
+      "room_id": "imaginarium_bedroom_12",
+      "direction": "east",
+      "segment": [
+        [
+          3.9847,
+          0.8827
+        ],
+        [
+          3.9847,
+          -3.9
+        ]
+      ],
+      "polygon": [
+        [
+          3.9847,
+          0.0,
+          0.8827
+        ],
+        [
+          3.9847,
+          3.95,
+          0.8827
+        ],
+        [
+          3.9847,
+          3.95,
+          -3.9
+        ],
+        [
+          3.9847,
+          0.0,
+          -3.9
+        ]
+      ],
+      "width": 4.7827,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_bedroom_12_south",
+      "room_id": "imaginarium_bedroom_12",
+      "direction": "south",
+      "segment": [
+        [
+          3.9847,
+          -3.9
+        ],
+        [
+          -1.2491,
+          -3.9
+        ]
+      ],
+      "polygon": [
+        [
+          3.9847,
+          0.0,
+          -3.9
+        ],
+        [
+          3.9847,
+          3.95,
+          -3.9
+        ],
+        [
+          -1.2491,
+          3.95,
+          -3.9
+        ],
+        [
+          -1.2491,
+          0.0,
+          -3.9
+        ]
+      ],
+      "width": 5.2339,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        -1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_bedroom_12_west",
+      "room_id": "imaginarium_bedroom_12",
+      "direction": "west",
+      "segment": [
+        [
+          -1.2491,
+          -3.9
+        ],
+        [
+          -1.2491,
+          0.8827
+        ]
+      ],
+      "polygon": [
+        [
+          -1.2491,
+          0.0,
+          -3.9
+        ],
+        [
+          -1.2491,
+          3.95,
+          -3.9
+        ],
+        [
+          -1.2491,
+          3.95,
+          0.8827
+        ],
+        [
+          -1.2491,
+          0.0,
+          0.8827
+        ]
+      ],
+      "width": 4.7827,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        -1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    }
+  ],
+  "objects": [
+    {
+      "uid": "obj_1",
+      "category": "laptop computer",
+      "label": "laptop computer",
+      "desc": "A light gray laptop with white keyboard and NEXT branding",
+      "pos": [
+        3.5347,
+        0.8451,
+        -2.2443
+      ],
+      "size": [
+        0.383,
+        0.2571,
+        0.2824
+      ],
+      "rot": [
+        -2.8e-05,
+        -0.70698,
+        -8.8e-05,
+        0.707233
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_11"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_2",
+      "category": "office chair",
+      "label": "office chair",
+      "desc": "Brown fabric office chair with gray armrests and white wheeled base",
+      "pos": [
+        2.701,
+        0.0,
+        -2.3039
+      ],
+      "size": [
+        0.6205,
+        1.0218,
+        0.6443
+      ],
+      "rot": [
+        -0.0,
+        0.291681,
+        0.0,
+        0.956516
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_3",
+      "category": "window blind",
+      "label": "window blind",
+      "desc": "Beige pleated cellular shade with white mounting rail and side pull cords",
+      "pos": [
+        2.9226,
+        1.0441,
+        -3.8006
+      ],
+      "size": [
+        1.7802,
+        2.1846,
+        0.1078
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_4",
+      "category": "book",
+      "label": "book",
+      "desc": "Open fashion magazine with photography spreads and cream-colored pages",
+      "pos": [
+        3.4655,
+        0.8451,
+        -1.2721
+      ],
+      "size": [
+        0.3882,
+        0.0518,
+        0.2394
+      ],
+      "rot": [
+        -2.8e-05,
+        -0.70698,
+        -8.8e-05,
+        0.707233
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_11"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_5",
+      "category": "desktop mouse",
+      "label": "desktop mouse",
+      "desc": "A sleek gray wireless mouse with ergonomic curved design",
+      "pos": [
+        3.3129,
+        0.8451,
+        -1.8212
+      ],
+      "size": [
+        0.07,
+        0.036,
+        0.115
+      ],
+      "rot": [
+        -2.8e-05,
+        -0.70698,
+        -8.8e-05,
+        0.707233
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_10"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_6",
+      "category": "keyboard",
+      "label": "keyboard",
+      "desc": "A gray full-size keyboard with standard QWERTY layout",
+      "pos": [
+        3.2197,
+        0.8452,
+        -2.2423
+      ],
+      "size": [
+        0.5067,
+        0.0343,
+        0.1681
+      ],
+      "rot": [
+        -2.8e-05,
+        -0.70698,
+        -8.8e-05,
+        0.707233
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_11"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_7",
+      "category": "wall mounted picture frame",
+      "label": "wall mounted picture frame",
+      "desc": "Black framed picture displaying ornate temple architecture with dramatic sky",
+      "pos": [
+        0.7991,
+        1.5205,
+        -3.861
+      ],
+      "size": [
+        1.8968,
+        1.0225,
+        0.0688
+      ],
+      "rot": [
+        3.9e-05,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_8",
+      "category": "double bed",
+      "label": "double bed",
+      "desc": "Modern dark wood double bed with gray floral patterned bedding and upholstered headboard",
+      "pos": [
+        0.7628,
+        0.0,
+        -2.185
+      ],
+      "size": [
+        1.8756,
+        1.079,
+        2.6874
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_9",
+      "category": "carpet",
+      "label": "carpet",
+      "desc": "Gray rectangular carpet with subtle textured pattern",
+      "pos": [
+        0.8208,
+        0.0,
+        -0.5483
+      ],
+      "size": [
+        2.9969,
+        0.0266,
+        1.962
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_10",
+      "category": "desktop mouse pad",
+      "label": "desktop mouse pad",
+      "desc": "A long rectangular dark gray textured mouse pad with slim profile",
+      "pos": [
+        3.2919,
+        0.8458,
+        -1.7972
+      ],
+      "size": [
+        0.2497,
+        0.01,
+        0.2049
+      ],
+      "rot": [
+        -2.8e-05,
+        -0.70698,
+        -8.8e-05,
+        0.707233
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_11"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_11",
+      "category": "office desk",
+      "label": "office desk",
+      "desc": "Long brown wooden executive desk with dual drawer pedestals",
+      "pos": [
+        3.4792,
+        0.0002,
+        -2.2347
+      ],
+      "size": [
+        2.5,
+        0.845,
+        0.85
+      ],
+      "rot": [
+        -2.8e-05,
+        -0.70698,
+        -8.8e-05,
+        0.707233
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_12",
+      "category": "wall mounted picture frame",
+      "label": "wall mounted picture frame",
+      "desc": "Black framed artwork featuring ornate female silhouette profile on gray background",
+      "pos": [
+        3.8805,
+        2.2596,
+        -0.0656
+      ],
+      "size": [
+        0.7521,
+        0.9963,
+        0.0642
+      ],
+      "rot": [
+        -0.0,
+        -0.719555,
+        -0.0,
+        0.694436
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_13",
+      "category": "wall mounted picture frame",
+      "label": "wall mounted picture frame",
+      "desc": "Tall narrow gray-framed black and white photograph of shipwreck on rocky shore",
+      "pos": [
+        3.8776,
+        1.7104,
+        -2.2667
+      ],
+      "size": [
+        0.3998,
+        0.9371,
+        0.014
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_14",
+      "category": "picture frame",
+      "label": "picture frame",
+      "desc": "a frame b",
+      "pos": [
+        3.8908,
+        1.7066,
+        -1.7085
+      ],
+      "size": [
+        0.4318,
+        0.9371,
+        0.014
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_15",
+      "category": "globe",
+      "label": "globe",
+      "desc": "Vintage-style decorative globe with sepia-toned map on black wrought iron stand",
+      "pos": [
+        3.3544,
+        0.8448,
+        -3.0954
+      ],
+      "size": [
+        0.2652,
+        0.4122,
+        0.2794
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_11"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_16",
+      "category": "guitar",
+      "label": "guitar",
+      "desc": "A brown classical acoustic guitar with nylon strings and round sound hole",
+      "pos": [
+        2.9719,
+        0.0,
+        -1.2495
+      ],
+      "size": [
+        0.3827,
+        1.0572,
+        0.0934
+      ],
+      "rot": [
+        -0.119886,
+        -0.68591,
+        -0.123581,
+        0.707024
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_17",
+      "category": "storage locker",
+      "label": "storage locker",
+      "desc": "A dark charcoal two-drawer nightstand with brass cup pulls and splayed legs",
+      "pos": [
+        2.0526,
+        0.0,
+        -3.4103
+      ],
+      "size": [
+        0.6853,
+        0.7213,
+        0.4486
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_18",
+      "category": "storage locker",
+      "label": "storage locker",
+      "desc": "A dark charcoal two-drawer nightstand with brass cup pulls and splayed legs",
+      "pos": [
+        -0.4565,
+        0.0,
+        -3.4103
+      ],
+      "size": [
+        0.6853,
+        0.7213,
+        0.4486
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_19",
+      "category": "wall mounted picture frame",
+      "label": "wall mounted picture frame",
+      "desc": "Black rectangular picture frame with white mat displaying green tree branches photo",
+      "pos": [
+        3.8607,
+        2.258,
+        -2.7969
+      ],
+      "size": [
+        0.3421,
+        0.4175,
+        0.022
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_20",
+      "category": "wall mounted picture frame",
+      "label": "wall mounted picture frame",
+      "desc": "A dark gray framed picture with abstract geometric mandala artwork",
+      "pos": [
+        3.8954,
+        1.6612,
+        -2.8324
+      ],
+      "size": [
+        0.3597,
+        0.4316,
+        0.0126
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_21",
+      "category": "desktop table lamp",
+      "label": "desktop table lamp",
+      "desc": "Elegant cream marble table lamp with curved vase-shaped base and beige drum shade",
+      "pos": [
+        2.0284,
+        0.7213,
+        -3.4431
+      ],
+      "size": [
+        0.316,
+        0.4734,
+        0.316
+      ],
+      "rot": [
+        3e-06,
+        -0.574684,
+        -0.0,
+        0.818375
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_17"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_22",
+      "category": "desktop table lamp",
+      "label": "desktop table lamp",
+      "desc": "Elegant cream marble table lamp with curved vase-shaped base and beige drum shade",
+      "pos": [
+        -0.4808,
+        0.7213,
+        -3.4431
+      ],
+      "size": [
+        0.316,
+        0.4734,
+        0.316
+      ],
+      "rot": [
+        3e-06,
+        -0.574684,
+        -0.0,
+        0.818375
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_18"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_23",
+      "category": "desktop table lamp",
+      "label": "desktop table lamp",
+      "desc": "A classic table lamp with gray tapered shade and natural wood base",
+      "pos": [
+        3.6392,
+        0.8447,
+        -2.635
+      ],
+      "size": [
+        0.1982,
+        0.3844,
+        0.1982
+      ],
+      "rot": [
+        -2.8e-05,
+        -0.70698,
+        -8.8e-05,
+        0.707233
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_11"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_24",
+      "category": "wardrobe",
+      "label": "wardrobe",
+      "desc": "A tall dark brown wooden armoire with double doors and bottom drawer",
+      "pos": [
+        3.6107,
+        0.0,
+        -0.2185
+      ],
+      "size": [
+        1.2684,
+        2.1226,
+        0.6371
+      ],
+      "rot": [
+        -0.0,
+        -0.703747,
+        -0.0,
+        0.710451
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    }
+  ],
+  "scene_complexity": "S1_simple"
+}

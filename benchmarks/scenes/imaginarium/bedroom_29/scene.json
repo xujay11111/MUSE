@@ -1,0 +1,1517 @@
+{
+  "room_type": "bedroom",
+  "room_id": "imaginarium_bedroom_29",
+  "layout_mode": "single_room",
+  "source": "imaginarium",
+  "room_envelope": {
+    "bounds_bottom": [
+      [
+        -3.9988,
+        0.0,
+        1.8058
+      ],
+      [
+        3.1105,
+        0.0,
+        1.8058
+      ],
+      [
+        3.1105,
+        0.0,
+        -4.0471
+      ],
+      [
+        -3.9988,
+        0.0,
+        -4.0471
+      ]
+    ],
+    "bounds_top": [
+      [
+        -3.9988,
+        3.95,
+        1.8058
+      ],
+      [
+        3.1105,
+        3.95,
+        1.8058
+      ],
+      [
+        3.1105,
+        3.95,
+        -4.0471
+      ],
+      [
+        -3.9988,
+        3.95,
+        -4.0471
+      ]
+    ]
+  },
+  "floor": {
+    "id": "floor",
+    "polygon": [
+      [
+        -3.9988,
+        0.0,
+        1.8058
+      ],
+      [
+        3.1105,
+        0.0,
+        1.8058
+      ],
+      [
+        3.1105,
+        0.0,
+        -4.0471
+      ],
+      [
+        -3.9988,
+        0.0,
+        -4.0471
+      ]
+    ]
+  },
+  "walls": [
+    {
+      "id": "imaginarium_bedroom_29_north",
+      "room_id": "imaginarium_bedroom_29",
+      "direction": "north",
+      "segment": [
+        [
+          -3.9988,
+          1.8058
+        ],
+        [
+          3.1105,
+          1.8058
+        ]
+      ],
+      "polygon": [
+        [
+          -3.9988,
+          0.0,
+          1.8058
+        ],
+        [
+          -3.9988,
+          3.95,
+          1.8058
+        ],
+        [
+          3.1105,
+          3.95,
+          1.8058
+        ],
+        [
+          3.1105,
+          0.0,
+          1.8058
+        ]
+      ],
+      "width": 7.1093,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_bedroom_29_east",
+      "room_id": "imaginarium_bedroom_29",
+      "direction": "east",
+      "segment": [
+        [
+          3.1105,
+          1.8058
+        ],
+        [
+          3.1105,
+          -4.0471
+        ]
+      ],
+      "polygon": [
+        [
+          3.1105,
+          0.0,
+          1.8058
+        ],
+        [
+          3.1105,
+          3.95,
+          1.8058
+        ],
+        [
+          3.1105,
+          3.95,
+          -4.0471
+        ],
+        [
+          3.1105,
+          0.0,
+          -4.0471
+        ]
+      ],
+      "width": 5.853,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_bedroom_29_south",
+      "room_id": "imaginarium_bedroom_29",
+      "direction": "south",
+      "segment": [
+        [
+          3.1105,
+          -4.0471
+        ],
+        [
+          -3.9988,
+          -4.0471
+        ]
+      ],
+      "polygon": [
+        [
+          3.1105,
+          0.0,
+          -4.0471
+        ],
+        [
+          3.1105,
+          3.95,
+          -4.0471
+        ],
+        [
+          -3.9988,
+          3.95,
+          -4.0471
+        ],
+        [
+          -3.9988,
+          0.0,
+          -4.0471
+        ]
+      ],
+      "width": 7.1093,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        -1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_bedroom_29_west",
+      "room_id": "imaginarium_bedroom_29",
+      "direction": "west",
+      "segment": [
+        [
+          -3.9988,
+          -4.0471
+        ],
+        [
+          -3.9988,
+          1.8058
+        ]
+      ],
+      "polygon": [
+        [
+          -3.9988,
+          0.0,
+          -4.0471
+        ],
+        [
+          -3.9988,
+          3.95,
+          -4.0471
+        ],
+        [
+          -3.9988,
+          3.95,
+          1.8058
+        ],
+        [
+          -3.9988,
+          0.0,
+          1.8058
+        ]
+      ],
+      "width": 5.853,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        -1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    }
+  ],
+  "objects": [
+    {
+      "uid": "obj_1",
+      "category": "desktop ornament",
+      "label": "desktop ornament",
+      "desc": "White rearing horse sculpture on wooden base",
+      "pos": [
+        2.1899,
+        1.5706,
+        -3.3747
+      ],
+      "size": [
+        0.1638,
+        0.22,
+        0.1078
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_31"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_2",
+      "category": "book",
+      "label": "book",
+      "desc": "A white modern architecture book with minimalist geometric cover design",
+      "pos": [
+        2.3992,
+        0.885,
+        -3.4123
+      ],
+      "size": [
+        0.2103,
+        0.0253,
+        0.3012
+      ],
+      "rot": [
+        -1e-06,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_31"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_3",
+      "category": "book",
+      "label": "book",
+      "desc": "A white-framed art book with vintage sepia-toned photography cover",
+      "pos": [
+        2.3879,
+        0.8508,
+        -3.4209
+      ],
+      "size": [
+        0.229,
+        0.0342,
+        0.3134
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_31"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_4",
+      "category": "small potted plant",
+      "label": "small potted plant",
+      "desc": "Abundant white daisies with yellow centers in a rustic beige fabric pot",
+      "pos": [
+        -1.3241,
+        0.7067,
+        -3.5316
+      ],
+      "size": [
+        0.3219,
+        0.3465,
+        0.2938
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        7.6e-05,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_46"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_5",
+      "category": "small potted plant",
+      "label": "small potted plant",
+      "desc": "Cream calla lilies in a clear glass cylinder vase with green stems",
+      "pos": [
+        -0.49,
+        0.6421,
+        -1.1119
+      ],
+      "size": [
+        0.1845,
+        0.432,
+        0.181
+      ],
+      "rot": [
+        0.0,
+        -0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_44"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_6",
+      "category": "small potted plant",
+      "label": "small potted plant",
+      "desc": "A grey-green succulent aloe plant in white glossy ceramic bowl",
+      "pos": [
+        -0.1044,
+        0.4248,
+        -3.4355
+      ],
+      "size": [
+        0.197,
+        0.2388,
+        0.1755
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_46"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_7",
+      "category": "desktop photo frame",
+      "label": "desktop photo frame",
+      "desc": "Dark gray framed photo with white matting and wooden easel stand",
+      "pos": [
+        -0.9897,
+        0.7068,
+        -3.4388
+      ],
+      "size": [
+        0.2008,
+        0.2497,
+        0.1003
+      ],
+      "rot": [
+        -0.0,
+        0.138004,
+        0.0,
+        0.990432
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_46"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_8",
+      "category": "curtain",
+      "label": "curtain",
+      "desc": "Layered curtain with brown side panels and translucent white center drapes",
+      "pos": [
+        2.9339,
+        0.0,
+        -1.7745
+      ],
+      "size": [
+        3.5754,
+        2.8018,
+        0.1241
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_9",
+      "category": "book",
+      "label": "book",
+      "desc": "A gray metal bookend holding multiple books and magazines upright",
+      "pos": [
+        -0.8219,
+        0.1609,
+        -3.4118
+      ],
+      "size": [
+        0.1497,
+        0.2096,
+        0.2977
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_46"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_10",
+      "category": "book",
+      "label": "book",
+      "desc": "A paperback book titled 'Love The Subway' with motion-blurred subway platform cover",
+      "pos": [
+        2.5747,
+        1.5706,
+        -3.3852
+      ],
+      "size": [
+        0.0328,
+        0.3447,
+        0.2875
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.035769,
+        0.99936
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_31"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_11",
+      "category": "book",
+      "label": "book",
+      "desc": "A dark hardcover book titled '200 Greatest Songs of All Time' with headphones imagery",
+      "pos": [
+        2.6164,
+        1.5706,
+        -3.3834
+      ],
+      "size": [
+        0.0335,
+        0.2904,
+        0.2478
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_31"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_12",
+      "category": "book",
+      "label": "book",
+      "desc": "A hardcover book titled 'The Red Planet' with olive green and orange Mars surface cover",
+      "pos": [
+        2.655,
+        1.5706,
+        -3.4005
+      ],
+      "size": [
+        0.0351,
+        0.3041,
+        0.3041
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_31"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_13",
+      "category": "book",
+      "label": "book",
+      "desc": "A dark gray freelancer guide book with laptop and coffee cup cover image",
+      "pos": [
+        -0.7985,
+        0.4292,
+        -3.3663
+      ],
+      "size": [
+        0.018,
+        0.2243,
+        0.169
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        0.130701,
+        0.991422
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_46"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_14",
+      "category": "book",
+      "label": "book",
+      "desc": "A dark hardcover book titled 'Horror Night' with red text and forest imagery",
+      "pos": [
+        1.7734,
+        1.2109,
+        -3.4071
+      ],
+      "size": [
+        0.0382,
+        0.2735,
+        0.2741
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_31"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_15",
+      "category": "book",
+      "label": "book",
+      "desc": "A gray and coral self-help book titled 'Unblock Your Mind' with typewriter imagery",
+      "pos": [
+        1.7983,
+        1.204,
+        -3.4034
+      ],
+      "size": [
+        0.0153,
+        0.2947,
+        0.2519
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_31"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_16",
+      "category": "small potted plant",
+      "label": "small potted plant",
+      "desc": "Green succulent in white textured ceramic pot",
+      "pos": [
+        2.5573,
+        2.0,
+        -3.4567
+      ],
+      "size": [
+        0.2294,
+        0.2241,
+        0.1774
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_31"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_17",
+      "category": "wall mounted picture frame",
+      "label": "wall mounted picture frame",
+      "desc": "A wooden picture frame with black and white coastal cityscape photograph",
+      "pos": [
+        -3.8715,
+        2.2099,
+        -1.8095
+      ],
+      "size": [
+        1.3016,
+        0.9509,
+        0.0569
+      ],
+      "rot": [
+        0.0,
+        0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_18",
+      "category": "sculpture",
+      "label": "sculpture",
+      "desc": "A terracotta angel figurine with wings and flowing robe in praying pose",
+      "pos": [
+        1.8762,
+        1.5706,
+        -3.3618
+      ],
+      "size": [
+        0.201,
+        0.3911,
+        0.2172
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_31"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_19",
+      "category": "large potted plant",
+      "label": "large potted plant",
+      "desc": "Tropical monstera plant in white ribbed cylindrical ceramic planter",
+      "pos": [
+        1.4616,
+        0.0,
+        -3.5626
+      ],
+      "size": [
+        0.6834,
+        1.0194,
+        0.5345
+      ],
+      "rot": [
+        -0.0,
+        -0.595779,
+        -0.0,
+        0.803148
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_20",
+      "category": "bunk bed",
+      "label": "bunk bed",
+      "desc": "Light wood bunk bed with vertical slat panels and aqua quilted bedding",
+      "pos": [
+        -3.0372,
+        0.0,
+        -2.557
+      ],
+      "size": [
+        2.1187,
+        2.1112,
+        1.7607
+      ],
+      "rot": [
+        -0.0,
+        0.707536,
+        0.0,
+        0.706677
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_21",
+      "category": "carpet",
+      "label": "carpet",
+      "desc": "Traditional Persian-style carpet with central medallion in cream and blue tones",
+      "pos": [
+        -0.0225,
+        0.0,
+        -0.6383
+      ],
+      "size": [
+        3.4872,
+        0.0206,
+        2.591
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_22",
+      "category": "book",
+      "label": "book",
+      "desc": "A thick burgundy hardcover book with gold embossed text on cover and spine",
+      "pos": [
+        -0.1187,
+        0.6421,
+        -0.8711
+      ],
+      "size": [
+        0.2114,
+        0.0344,
+        0.2782
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_44"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_23",
+      "category": "book",
+      "label": "book",
+      "desc": "A thick dark brown leather-bound book with ornate gold globe emblem and corner decorations",
+      "pos": [
+        -0.1058,
+        0.6764,
+        -0.8442
+      ],
+      "size": [
+        0.1897,
+        0.0372,
+        0.2555
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_44"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_24",
+      "category": "computer tower or desktop computer",
+      "label": "computer tower or desktop computer",
+      "desc": "A beige retro computer tower with front disk drive and red power switch",
+      "pos": [
+        -0.3373,
+        0.1609,
+        -3.4871
+      ],
+      "size": [
+        0.5012,
+        0.11,
+        0.4321
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_46"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_25",
+      "category": "clock",
+      "label": "clock",
+      "desc": "A minimalist white wall clock with gray numerals and no hands",
+      "pos": [
+        0.5718,
+        2.3028,
+        -3.8823
+      ],
+      "size": [
+        0.4233,
+        0.4247,
+        0.0354
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_26",
+      "category": "vertically placed book",
+      "label": "vertically placed book",
+      "desc": "Black hardcover book with embossed royal crest and 'The Life of DEAN' title",
+      "pos": [
+        1.8664,
+        1.2023,
+        -3.394
+      ],
+      "size": [
+        0.0279,
+        0.2183,
+        0.1963
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        0.036725,
+        0.999325
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_31"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_27",
+      "category": "vertically placed book",
+      "label": "vertically placed book",
+      "desc": "A thick yellow hardcover book titled 'SMART BOOK 2018'",
+      "pos": [
+        1.8283,
+        1.2109,
+        -3.3326
+      ],
+      "size": [
+        0.04,
+        0.2222,
+        0.1596
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_31"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_28",
+      "category": "vertically placed book",
+      "label": "vertically placed book",
+      "desc": "A thick yellow hardcover book titled 'SMART BOOK 2018'",
+      "pos": [
+        -0.8794,
+        0.4311,
+        -3.3906
+      ],
+      "size": [
+        0.04,
+        0.2222,
+        0.1596
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_46"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_29",
+      "category": "vertically placed book",
+      "label": "vertically placed book",
+      "desc": "A red-orange gradient book titled 'MINI SM BOOK' with 2018 edition marking",
+      "pos": [
+        -0.8528,
+        0.4338,
+        -3.3697
+      ],
+      "size": [
+        0.0142,
+        0.1509,
+        0.1596
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_46"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_30",
+      "category": "open book",
+      "label": "open book",
+      "desc": "A blue hardcover design book titled 'SMART BOOK' standing upright",
+      "pos": [
+        -0.8364,
+        0.4338,
+        -3.3773
+      ],
+      "size": [
+        0.0142,
+        0.2005,
+        0.1596
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_46"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_31",
+      "category": "tall bookshelf",
+      "label": "tall bookshelf",
+      "desc": "A tall dark brown wooden bookshelf with five open shelves",
+      "pos": [
+        2.2154,
+        0.0,
+        -3.4022
+      ],
+      "size": [
+        1.0,
+        2.0,
+        0.4
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_32",
+      "category": "wardrobe",
+      "label": "wardrobe",
+      "desc": "A tall gray two-door wardrobe with two bottom drawers and bronze knobs",
+      "pos": [
+        -3.5305,
+        0.0,
+        -1.0073
+      ],
+      "size": [
+        1.0022,
+        2.1009,
+        0.6209
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_33",
+      "category": "floor lamp",
+      "label": "floor lamp",
+      "desc": "A tall brown metal floor lamp with bell-shaped shade and adjustable arm",
+      "pos": [
+        2.5833,
+        0.0,
+        -1.6032
+      ],
+      "size": [
+        0.3297,
+        1.4232,
+        0.7134
+      ],
+      "rot": [
+        -0.0,
+        -0.281576,
+        -0.0,
+        0.959539
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_34",
+      "category": "wall mounted picture frame",
+      "label": "wall mounted picture frame",
+      "desc": "Tall narrow gray-framed black and white photograph of shipwreck on rocky shore",
+      "pos": [
+        -2.2356,
+        1.4633,
+        -3.893
+      ],
+      "size": [
+        0.3998,
+        0.9371,
+        0.014
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_35",
+      "category": "book",
+      "label": "book",
+      "desc": "A thick book with worn dark brown leather cover",
+      "pos": [
+        1.8665,
+        0.8508,
+        -3.3831
+      ],
+      "size": [
+        0.2258,
+        0.0803,
+        0.3234
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_31"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_36",
+      "category": "book",
+      "label": "book",
+      "desc": "A thick book with worn dark brown leather cover",
+      "pos": [
+        -0.3901,
+        0.6421,
+        -0.7844
+      ],
+      "size": [
+        0.1711,
+        0.0608,
+        0.245
+      ],
+      "rot": [
+        0.0,
+        -0.162558,
+        0.0,
+        0.986699
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_44"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_37",
+      "category": "book",
+      "label": "book",
+      "desc": "A thick dark gray hardcover book with worn plastic cover wrapping",
+      "pos": [
+        1.8785,
+        0.9249,
+        -3.3699
+      ],
+      "size": [
+        0.1624,
+        0.0353,
+        0.2665
+      ],
+      "rot": [
+        -0.003397,
+        -0.143903,
+        -0.018619,
+        0.989411
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_31"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_38",
+      "category": "magazine",
+      "label": "magazine",
+      "desc": "Open interior design magazine with furniture and architecture photos",
+      "pos": [
+        2.2282,
+        1.2109,
+        -3.3889
+      ],
+      "size": [
+        0.2471,
+        0.0543,
+        0.297
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_31"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_39",
+      "category": "multi person sofa",
+      "label": "multi person sofa",
+      "desc": "A dark brown three-seater sofa with rolled arms and tapered legs",
+      "pos": [
+        -0.0035,
+        0.0,
+        0.897
+      ],
+      "size": [
+        2.3561,
+        1.0523,
+        0.9177
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_40",
+      "category": "single sofa chair",
+      "label": "single sofa chair",
+      "desc": "A dark brown leather armchair with rolled arms and wooden legs",
+      "pos": [
+        2.0435,
+        0.0,
+        -1.9153
+      ],
+      "size": [
+        1.0195,
+        1.0347,
+        0.973
+      ],
+      "rot": [
+        -0.0,
+        -0.231734,
+        -0.0,
+        0.972779
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_41",
+      "category": "single sofa chair",
+      "label": "single sofa chair",
+      "desc": "A dark brown leather armchair with rolled arms and wooden legs",
+      "pos": [
+        -1.738,
+        0.0,
+        -0.5057
+      ],
+      "size": [
+        1.0195,
+        1.0347,
+        0.973
+      ],
+      "rot": [
+        -0.0,
+        0.836279,
+        0.0,
+        0.548304
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_42",
+      "category": "speaker",
+      "label": "speaker",
+      "desc": "Tall floor-standing speaker with walnut wood sides and three black drivers",
+      "pos": [
+        1.0719,
+        0.0,
+        -3.5605
+      ],
+      "size": [
+        0.2886,
+        1.128,
+        0.361
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_43",
+      "category": "speaker",
+      "label": "speaker",
+      "desc": "Tall floor-standing speaker with walnut wood sides and three black drivers",
+      "pos": [
+        -1.7291,
+        0.0,
+        -3.5605
+      ],
+      "size": [
+        0.2886,
+        1.128,
+        0.361
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_44",
+      "category": "coffee table",
+      "label": "coffee table",
+      "desc": "Round dark marble top coffee table with black metal legs",
+      "pos": [
+        -0.2549,
+        0.0,
+        -1.0045
+      ],
+      "size": [
+        1.0409,
+        0.6421,
+        1.0409
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_45",
+      "category": "wall mounted lcd tv",
+      "label": "wall mounted lcd tv",
+      "desc": "A large curved screen LCD TV with V-shaped stand",
+      "pos": [
+        0.0149,
+        0.6961,
+        -3.495
+      ],
+      "size": [
+        1.3621,
+        0.8818,
+        0.3098
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_46"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_46",
+      "category": "tv cabinet",
+      "label": "tv cabinet",
+      "desc": "Mid-century modern walnut TV cabinet with gray chevron-patterned side doors and open shelving",
+      "pos": [
+        -0.2975,
+        0.0,
+        -3.4943
+      ],
+      "size": [
+        2.4263,
+        0.7068,
+        0.5681
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_47",
+      "category": "chandelier",
+      "label": "chandelier",
+      "desc": "Cylindrical woven rattan pendant lamp with ribbed texture",
+      "pos": [
+        -0.3218,
+        2.82,
+        -0.7203
+      ],
+      "size": [
+        0.4296,
+        1.03,
+        0.4285
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    }
+  ],
+  "scene_complexity": "S2_medium"
+}

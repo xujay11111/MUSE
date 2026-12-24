@@ -1,0 +1,1324 @@
+{
+  "room_type": "bedroom",
+  "room_id": "imaginarium_bedroom_42",
+  "layout_mode": "single_room",
+  "source": "imaginarium",
+  "room_envelope": {
+    "bounds_bottom": [
+      [
+        -3.989,
+        0.0,
+        1.5162
+      ],
+      [
+        1.1364,
+        0.0,
+        1.5162
+      ],
+      [
+        1.1364,
+        0.0,
+        -3.9829
+      ],
+      [
+        -3.989,
+        0.0,
+        -3.9829
+      ]
+    ],
+    "bounds_top": [
+      [
+        -3.989,
+        3.95,
+        1.5162
+      ],
+      [
+        1.1364,
+        3.95,
+        1.5162
+      ],
+      [
+        1.1364,
+        3.95,
+        -3.9829
+      ],
+      [
+        -3.989,
+        3.95,
+        -3.9829
+      ]
+    ]
+  },
+  "floor": {
+    "id": "floor",
+    "polygon": [
+      [
+        -3.989,
+        0.0,
+        1.5162
+      ],
+      [
+        1.1364,
+        0.0,
+        1.5162
+      ],
+      [
+        1.1364,
+        0.0,
+        -3.9829
+      ],
+      [
+        -3.989,
+        0.0,
+        -3.9829
+      ]
+    ]
+  },
+  "walls": [
+    {
+      "id": "imaginarium_bedroom_42_north",
+      "room_id": "imaginarium_bedroom_42",
+      "direction": "north",
+      "segment": [
+        [
+          -3.989,
+          1.5162
+        ],
+        [
+          1.1364,
+          1.5162
+        ]
+      ],
+      "polygon": [
+        [
+          -3.989,
+          0.0,
+          1.5162
+        ],
+        [
+          -3.989,
+          3.95,
+          1.5162
+        ],
+        [
+          1.1364,
+          3.95,
+          1.5162
+        ],
+        [
+          1.1364,
+          0.0,
+          1.5162
+        ]
+      ],
+      "width": 5.1254,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_bedroom_42_east",
+      "room_id": "imaginarium_bedroom_42",
+      "direction": "east",
+      "segment": [
+        [
+          1.1364,
+          1.5162
+        ],
+        [
+          1.1364,
+          -3.9829
+        ]
+      ],
+      "polygon": [
+        [
+          1.1364,
+          0.0,
+          1.5162
+        ],
+        [
+          1.1364,
+          3.95,
+          1.5162
+        ],
+        [
+          1.1364,
+          3.95,
+          -3.9829
+        ],
+        [
+          1.1364,
+          0.0,
+          -3.9829
+        ]
+      ],
+      "width": 5.4991,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_bedroom_42_south",
+      "room_id": "imaginarium_bedroom_42",
+      "direction": "south",
+      "segment": [
+        [
+          1.1364,
+          -3.9829
+        ],
+        [
+          -3.989,
+          -3.9829
+        ]
+      ],
+      "polygon": [
+        [
+          1.1364,
+          0.0,
+          -3.9829
+        ],
+        [
+          1.1364,
+          3.95,
+          -3.9829
+        ],
+        [
+          -3.989,
+          3.95,
+          -3.9829
+        ],
+        [
+          -3.989,
+          0.0,
+          -3.9829
+        ]
+      ],
+      "width": 5.1254,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        -1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_bedroom_42_west",
+      "room_id": "imaginarium_bedroom_42",
+      "direction": "west",
+      "segment": [
+        [
+          -3.989,
+          -3.9829
+        ],
+        [
+          -3.989,
+          1.5162
+        ]
+      ],
+      "polygon": [
+        [
+          -3.989,
+          0.0,
+          -3.9829
+        ],
+        [
+          -3.989,
+          3.95,
+          -3.9829
+        ],
+        [
+          -3.989,
+          3.95,
+          1.5162
+        ],
+        [
+          -3.989,
+          0.0,
+          1.5162
+        ]
+      ],
+      "width": 5.4991,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        -1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    }
+  ],
+  "objects": [
+    {
+      "uid": "obj_1",
+      "category": "baseball",
+      "label": "baseball",
+      "desc": "A white baseball with red stitching seams",
+      "pos": [
+        -3.6935,
+        1.2136,
+        -1.265
+      ],
+      "size": [
+        0.0735,
+        0.0753,
+        0.0752
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_34"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_2",
+      "category": "baseball bat",
+      "label": "baseball bat",
+      "desc": "A wooden baseball bat with black grip tape wrapped around the handle",
+      "pos": [
+        -3.5548,
+        1.2136,
+        -1.2611
+      ],
+      "size": [
+        0.7193,
+        0.05,
+        0.05
+      ],
+      "rot": [
+        -0.0,
+        0.827318,
+        0.0,
+        0.561734
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_34"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_3",
+      "category": "chessboard",
+      "label": "chessboard",
+      "desc": "A checkered marble chessboard with black and white pieces in starting position",
+      "pos": [
+        -3.6269,
+        1.2136,
+        -1.9481
+      ],
+      "size": [
+        0.429,
+        0.0871,
+        0.429
+      ],
+      "rot": [
+        -0.0,
+        0.065411,
+        0.0,
+        0.997858
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_33"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_4",
+      "category": "book",
+      "label": "book",
+      "desc": "A finance book with gray and white cover featuring road landscape imagery",
+      "pos": [
+        -3.614,
+        1.2136,
+        -3.1252
+      ],
+      "size": [
+        0.1958,
+        0.0256,
+        0.2979
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_36"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_5",
+      "category": "book",
+      "label": "book",
+      "desc": "A white magazine titled 'MARK' with black and white architectural photography cover",
+      "pos": [
+        -3.6216,
+        1.2136,
+        -3.4165
+      ],
+      "size": [
+        0.1834,
+        0.0257,
+        0.2807
+      ],
+      "rot": [
+        -0.0,
+        0.601466,
+        0.0,
+        0.798898
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_36"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_6",
+      "category": "book",
+      "label": "book",
+      "desc": "A white-framed art book with vintage sepia-toned photography cover",
+      "pos": [
+        -3.6654,
+        1.2393,
+        -3.4122
+      ],
+      "size": [
+        0.229,
+        0.0342,
+        0.3134
+      ],
+      "rot": [
+        -1e-06,
+        0.601466,
+        1e-06,
+        0.798898
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_36"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_7",
+      "category": "photograph",
+      "label": "photograph",
+      "desc": "Rose gold metal frame displaying delicate pink pressed flower artwork",
+      "pos": [
+        -0.3008,
+        1.2152,
+        -3.5388
+      ],
+      "size": [
+        0.1147,
+        0.1477,
+        0.1003
+      ],
+      "rot": [
+        -0.0,
+        -0.331619,
+        -0.0,
+        0.943413
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_37"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_8",
+      "category": "small potted plant",
+      "label": "small potted plant",
+      "desc": "Vibrant green rosemary plant in white ceramic pot with saucer",
+      "pos": [
+        -1.2147,
+        0.3764,
+        -0.9262
+      ],
+      "size": [
+        0.2573,
+        0.4399,
+        0.256
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_30"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_9",
+      "category": "window blind",
+      "label": "window blind",
+      "desc": "Beige pleated cellular shade with white mounting rail and side pull cords",
+      "pos": [
+        -3.8589,
+        1.2566,
+        -0.7909
+      ],
+      "size": [
+        1.3576,
+        1.666,
+        0.0822
+      ],
+      "rot": [
+        0.0,
+        0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_10",
+      "category": "wall mounted lamp holder",
+      "label": "wall mounted lamp holder",
+      "desc": "Four suspended white frosted glass globe pendants with adjustable brass rods",
+      "pos": [
+        -1.3562,
+        2.6576,
+        -1.063
+      ],
+      "size": [
+        1.3826,
+        1.2197,
+        0.2519
+      ],
+      "rot": [
+        -0.0,
+        0.033728,
+        -0.0,
+        0.999431
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_11",
+      "category": "children toy",
+      "label": "children toy",
+      "desc": "A traditional nutcracker soldier figurine with blue uniform, yellow pants, and gray helmet",
+      "pos": [
+        -3.6572,
+        1.2136,
+        -0.8068
+      ],
+      "size": [
+        0.1576,
+        0.4602,
+        0.1508
+      ],
+      "rot": [
+        -0.0,
+        0.868837,
+        0.0,
+        0.495099
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_34"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_12",
+      "category": "children toy",
+      "label": "children toy",
+      "desc": "A wooden nutcracker figurine wearing gray hat, red jacket, and blue pants holding rope",
+      "pos": [
+        -3.6684,
+        1.2136,
+        -0.9915
+      ],
+      "size": [
+        0.1549,
+        0.4426,
+        0.1768
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_34"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_13",
+      "category": "wreath",
+      "label": "wreath",
+      "desc": "Green evergreen wreath with red bow, pinecones and berry ornaments",
+      "pos": [
+        -2.0554,
+        1.8252,
+        -3.7838
+      ],
+      "size": [
+        0.7563,
+        0.7638,
+        0.31
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_14",
+      "category": "gift box",
+      "label": "gift box",
+      "desc": "Cylindrical green gift box with Santa pattern and red ribbon bow",
+      "pos": [
+        -3.6122,
+        1.2136,
+        -2.6466
+      ],
+      "size": [
+        0.3088,
+        0.3606,
+        0.311
+      ],
+      "rot": [
+        -0.0,
+        0.836035,
+        0.0,
+        0.548676
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_32"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_15",
+      "category": "gift box",
+      "label": "gift box",
+      "desc": "Round red gift box with green plaid pattern and satin bow",
+      "pos": [
+        -1.8726,
+        0.0,
+        -0.1382
+      ],
+      "size": [
+        0.472,
+        0.2769,
+        0.4709
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_16",
+      "category": "large potted plant",
+      "label": "large potted plant",
+      "desc": "Tropical monstera plant in white ribbed cylindrical ceramic planter",
+      "pos": [
+        -3.4909,
+        0.0,
+        0.4597
+      ],
+      "size": [
+        0.6697,
+        0.999,
+        0.5238
+      ],
+      "rot": [
+        -0.0,
+        -0.08154,
+        -0.0,
+        0.99667
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_17",
+      "category": "children toy",
+      "label": "children toy",
+      "desc": "Natural wood building blocks in various geometric shapes stacked together",
+      "pos": [
+        -1.0238,
+        0.3764,
+        -0.5987
+      ],
+      "size": [
+        0.2245,
+        0.2421,
+        0.2174
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_30"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_18",
+      "category": "children toy",
+      "label": "children toy",
+      "desc": "Rainbow colored wooden xylophone with seven pastel bars",
+      "pos": [
+        -3.6594,
+        1.2136,
+        -0.0989
+      ],
+      "size": [
+        0.3819,
+        0.0175,
+        0.1038
+      ],
+      "rot": [
+        -0.0,
+        0.832708,
+        0.0,
+        0.553713
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_35"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_19",
+      "category": "children tricycle",
+      "label": "children tricycle",
+      "desc": "A dark gray balance bike with brown leather seat and pneumatic tires",
+      "pos": [
+        -3.0762,
+        0.0495,
+        -0.1643
+      ],
+      "size": [
+        1.1497,
+        0.6796,
+        0.4894
+      ],
+      "rot": [
+        -0.090972,
+        0.661866,
+        0.080866,
+        0.739675
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_20",
+      "category": "children toy",
+      "label": "children toy",
+      "desc": "Natural wooden block tower stacking game with rectangular pieces",
+      "pos": [
+        -1.3784,
+        0.0,
+        0.2567
+      ],
+      "size": [
+        0.5672,
+        0.3034,
+        0.3115
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_21",
+      "category": "children toy",
+      "label": "children toy",
+      "desc": "Natural wooden block tower stacking game with rectangular pieces",
+      "pos": [
+        -3.7498,
+        1.2136,
+        -0.0222
+      ],
+      "size": [
+        0.2108,
+        0.1128,
+        0.1158
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_35"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_22",
+      "category": "children toy",
+      "label": "children toy",
+      "desc": "Natural wood building blocks stacked in creative arrangement",
+      "pos": [
+        -0.7554,
+        0.0,
+        -0.0128
+      ],
+      "size": [
+        0.4606,
+        0.3017,
+        0.066
+      ],
+      "rot": [
+        -0.0,
+        -0.852916,
+        -0.0,
+        0.522048
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_23",
+      "category": "toy car",
+      "label": "toy car",
+      "desc": "A wooden toy race car with black rubber wheels and open cockpit",
+      "pos": [
+        -3.6185,
+        1.2136,
+        -0.4754
+      ],
+      "size": [
+        0.3354,
+        0.1061,
+        0.1401
+      ],
+      "rot": [
+        -0.0,
+        0.373681,
+        0.0,
+        0.927557
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_35"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_24",
+      "category": "carpet",
+      "label": "carpet",
+      "desc": "Traditional Persian-style carpet with black and beige medallion pattern",
+      "pos": [
+        -1.5461,
+        0.0,
+        -1.4856
+      ],
+      "size": [
+        2.9499,
+        0.01,
+        2.1289
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_25",
+      "category": "wall mounted picture frame",
+      "label": "wall mounted picture frame",
+      "desc": "Black framed picture displaying ornate temple architecture with dramatic sky",
+      "pos": [
+        -3.8728,
+        2.0208,
+        -2.5635
+      ],
+      "size": [
+        1.4976,
+        0.8074,
+        0.0543
+      ],
+      "rot": [
+        0.0,
+        0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_26",
+      "category": "beverage bottle",
+      "label": "beverage bottle",
+      "desc": "Orange-flavored soda bottle with colorful label and dark cap",
+      "pos": [
+        -0.9182,
+        0.3764,
+        -0.8863
+      ],
+      "size": [
+        0.0694,
+        0.2739,
+        0.0694
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_30"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_27",
+      "category": "construction site kerosene lamp",
+      "label": "construction site kerosene lamp",
+      "desc": "A rusty red metal hurricane lantern with glass chimney and wire handle",
+      "pos": [
+        -0.2145,
+        0.0035,
+        -0.932
+      ],
+      "size": [
+        0.166,
+        0.4246,
+        0.1388
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_40"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_28",
+      "category": "floor lamp",
+      "label": "floor lamp",
+      "desc": "A tall brown metal floor lamp with bell-shaped shade and adjustable arm",
+      "pos": [
+        -2.7516,
+        0.0,
+        -3.2537
+      ],
+      "size": [
+        0.4303,
+        1.8574,
+        0.931
+      ],
+      "rot": [
+        -0.0,
+        0.416053,
+        0.0,
+        0.90934
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_29",
+      "category": "book",
+      "label": "book",
+      "desc": "A thick dark gray hardcover book with worn plastic cover wrapping",
+      "pos": [
+        -0.602,
+        1.2152,
+        -3.536
+      ],
+      "size": [
+        0.1624,
+        0.0353,
+        0.2665
+      ],
+      "rot": [
+        -0.0,
+        -0.022643,
+        -0.0,
+        0.999744
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_37"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_30",
+      "category": "coffee table",
+      "label": "coffee table",
+      "desc": "Round wooden coffee table with angled tapered legs",
+      "pos": [
+        -1.0699,
+        0.0,
+        -0.7808
+      ],
+      "size": [
+        0.7719,
+        0.3942,
+        0.7719
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_31",
+      "category": "double bed",
+      "label": "double bed",
+      "desc": "Beige tufted double bed with Union Jack pillows and blue floral runner",
+      "pos": [
+        -1.739,
+        0.0,
+        -2.7524
+      ],
+      "size": [
+        2.0377,
+        1.1146,
+        2.1996
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_32",
+      "category": "storage locker",
+      "label": "storage locker",
+      "desc": "A tall gray-green dresser with five drawers and round knobs on angled legs",
+      "pos": [
+        -3.6369,
+        0.0,
+        -2.6906
+      ],
+      "size": [
+        0.8107,
+        1.2136,
+        0.5442
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_33",
+      "category": "storage locker",
+      "label": "storage locker",
+      "desc": "A tall gray-green dresser with five drawers and round knobs on angled legs",
+      "pos": [
+        -3.6369,
+        0.0,
+        -1.8761
+      ],
+      "size": [
+        0.8107,
+        1.2136,
+        0.5442
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_34",
+      "category": "storage locker",
+      "label": "storage locker",
+      "desc": "A tall gray-green dresser with five drawers and round knobs on angled legs",
+      "pos": [
+        -3.6369,
+        0.0,
+        -1.0587
+      ],
+      "size": [
+        0.8107,
+        1.2136,
+        0.5442
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_35",
+      "category": "storage locker",
+      "label": "storage locker",
+      "desc": "A tall gray-green dresser with five drawers and round knobs on angled legs",
+      "pos": [
+        -3.6369,
+        0.0,
+        -0.2472
+      ],
+      "size": [
+        0.8107,
+        1.2136,
+        0.5442
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_36",
+      "category": "storage locker",
+      "label": "storage locker",
+      "desc": "A tall gray-green dresser with five drawers and round knobs on angled legs",
+      "pos": [
+        -3.6369,
+        0.0,
+        -3.4975
+      ],
+      "size": [
+        0.8107,
+        1.2136,
+        0.5442
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_37",
+      "category": "file cabinet",
+      "label": "file cabinet",
+      "desc": "A tall dark gray six-drawer dresser with bronze trim and oval handles",
+      "pos": [
+        -0.4109,
+        0.0,
+        -3.5702
+      ],
+      "size": [
+        0.6457,
+        1.2152,
+        0.5092
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_38",
+      "category": "single sofa chair",
+      "label": "single sofa chair",
+      "desc": "A beige woven bean bag chair with mustard yellow cushion",
+      "pos": [
+        -2.1517,
+        0.0,
+        -0.9021
+      ],
+      "size": [
+        0.7144,
+        0.5828,
+        0.8159
+      ],
+      "rot": [
+        0.0,
+        0.653676,
+        0.0,
+        0.756775
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_39",
+      "category": "beach ball",
+      "label": "beach ball",
+      "desc": "A blue and gray striped beach ball with vertical panels",
+      "pos": [
+        -1.6808,
+        0.0985,
+        0.7514
+      ],
+      "size": [
+        0.5775,
+        0.5996,
+        0.5775
+      ],
+      "rot": [
+        -0.682807,
+        -0.149625,
+        -0.707282,
+        0.105538
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_40",
+      "category": "children tent",
+      "label": "children tent",
+      "desc": "Blue teepee tent with white tree pattern and wooden poles",
+      "pos": [
+        0.0791,
+        0.0,
+        -1.0855
+      ],
+      "size": [
+        0.8514,
+        1.2363,
+        0.8665
+      ],
+      "rot": [
+        -0.0,
+        -0.380009,
+        0.0,
+        0.924983
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    }
+  ],
+  "scene_complexity": "S2_medium"
+}

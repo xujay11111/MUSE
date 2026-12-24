@@ -1,0 +1,24 @@
+# Full install for heavier model serving, retrieval, and paper-scale workflows.
+
+-r requirements-lite.txt
+
+# Model and serving stack
+transformers>=4.46.0,<4.60.0
+modelscope>=1.23
+peft>0.11,<0.18
+qwen_vl_utils==0.0.11
+ms-swift>=3.2.0
+torch>=2.1.0,<2.8.0
+vllm>=0.6.0
+accelerate>=0.30.0
+deepspeed>=0.16.0
+flash-attn>=2.7.0
+
+# Retrieval and vision-language utilities
+open-clip-torch>=2.0.0
+
+# Experiment tracking
+swanlab>=0.5.0
+wandb>=0.17.0
+pybind11>=2.12.0
+

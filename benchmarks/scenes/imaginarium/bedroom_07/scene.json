@@ -1,0 +1,1332 @@
+{
+  "room_type": "bedroom",
+  "room_id": "imaginarium_bedroom_07",
+  "layout_mode": "single_room",
+  "source": "imaginarium",
+  "room_envelope": {
+    "bounds_bottom": [
+      [
+        -4.1071,
+        0.0,
+        2.5205
+      ],
+      [
+        0.6111,
+        0.0,
+        2.5205
+      ],
+      [
+        0.6111,
+        0.0,
+        -2.0648
+      ],
+      [
+        -4.1071,
+        0.0,
+        -2.0648
+      ]
+    ],
+    "bounds_top": [
+      [
+        -4.1071,
+        3.3742,
+        2.5205
+      ],
+      [
+        0.6111,
+        3.3742,
+        2.5205
+      ],
+      [
+        0.6111,
+        3.3742,
+        -2.0648
+      ],
+      [
+        -4.1071,
+        3.3742,
+        -2.0648
+      ]
+    ]
+  },
+  "floor": {
+    "id": "floor",
+    "polygon": [
+      [
+        -4.1071,
+        0.0,
+        2.5205
+      ],
+      [
+        0.6111,
+        0.0,
+        2.5205
+      ],
+      [
+        0.6111,
+        0.0,
+        -2.0648
+      ],
+      [
+        -4.1071,
+        0.0,
+        -2.0648
+      ]
+    ]
+  },
+  "walls": [
+    {
+      "id": "imaginarium_bedroom_07_north",
+      "room_id": "imaginarium_bedroom_07",
+      "direction": "north",
+      "segment": [
+        [
+          -4.1071,
+          2.5205
+        ],
+        [
+          0.6111,
+          2.5205
+        ]
+      ],
+      "polygon": [
+        [
+          -4.1071,
+          0.0,
+          2.5205
+        ],
+        [
+          -4.1071,
+          3.3742,
+          2.5205
+        ],
+        [
+          0.6111,
+          3.3742,
+          2.5205
+        ],
+        [
+          0.6111,
+          0.0,
+          2.5205
+        ]
+      ],
+      "width": 4.7182,
+      "height": 3.3742,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_bedroom_07_east",
+      "room_id": "imaginarium_bedroom_07",
+      "direction": "east",
+      "segment": [
+        [
+          0.6111,
+          2.5205
+        ],
+        [
+          0.6111,
+          -2.0648
+        ]
+      ],
+      "polygon": [
+        [
+          0.6111,
+          0.0,
+          2.5205
+        ],
+        [
+          0.6111,
+          3.3742,
+          2.5205
+        ],
+        [
+          0.6111,
+          3.3742,
+          -2.0648
+        ],
+        [
+          0.6111,
+          0.0,
+          -2.0648
+        ]
+      ],
+      "width": 4.5853,
+      "height": 3.3742,
+      "thickness": 0.08,
+      "outward_normal": [
+        1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_bedroom_07_south",
+      "room_id": "imaginarium_bedroom_07",
+      "direction": "south",
+      "segment": [
+        [
+          0.6111,
+          -2.0648
+        ],
+        [
+          -4.1071,
+          -2.0648
+        ]
+      ],
+      "polygon": [
+        [
+          0.6111,
+          0.0,
+          -2.0648
+        ],
+        [
+          0.6111,
+          3.3742,
+          -2.0648
+        ],
+        [
+          -4.1071,
+          3.3742,
+          -2.0648
+        ],
+        [
+          -4.1071,
+          0.0,
+          -2.0648
+        ]
+      ],
+      "width": 4.7182,
+      "height": 3.3742,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        -1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_bedroom_07_west",
+      "room_id": "imaginarium_bedroom_07",
+      "direction": "west",
+      "segment": [
+        [
+          -4.1071,
+          -2.0648
+        ],
+        [
+          -4.1071,
+          2.5205
+        ]
+      ],
+      "polygon": [
+        [
+          -4.1071,
+          0.0,
+          -2.0648
+        ],
+        [
+          -4.1071,
+          3.3742,
+          -2.0648
+        ],
+        [
+          -4.1071,
+          3.3742,
+          2.5205
+        ],
+        [
+          -4.1071,
+          0.0,
+          2.5205
+        ]
+      ],
+      "width": 4.5853,
+      "height": 3.3742,
+      "thickness": 0.08,
+      "outward_normal": [
+        -1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    }
+  ],
+  "objects": [
+    {
+      "uid": "obj_1",
+      "category": "large vase",
+      "label": "large vase",
+      "desc": "White ceramic vase with delicate blue floral and bird pattern, gold-trimmed base",
+      "pos": [
+        -3.6708,
+        1.1446,
+        -1.572
+      ],
+      "size": [
+        0.1776,
+        0.3061,
+        0.1776
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_19"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_2",
+      "category": "industrial oil drum",
+      "label": "industrial oil drum",
+      "desc": "A weathered blue-gray metal oil drum with reinforced ridges",
+      "pos": [
+        -2.8022,
+        0.0,
+        -1.5973
+      ],
+      "size": [
+        0.6339,
+        0.9305,
+        0.6386
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_3",
+      "category": "food",
+      "label": "food",
+      "desc": "A golden-brown flaky croissant with layered pastry texture",
+      "pos": [
+        -3.3928,
+        0.0,
+        -0.0181
+      ],
+      "size": [
+        0.2,
+        0.062,
+        0.0755
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_29"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_4",
+      "category": "wall mounted picture frame",
+      "label": "wall mounted picture frame",
+      "desc": "An oval wooden frame with ornate carved floral borders displaying a traditional Asian pagoda scene",
+      "pos": [
+        -3.8547,
+        2.2416,
+        -1.0697
+      ],
+      "size": [
+        0.5561,
+        0.7256,
+        0.0459
+      ],
+      "rot": [
+        0.0,
+        0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_5",
+      "category": "desktop ornament",
+      "label": "desktop ornament",
+      "desc": "A bronze-finish lion head sculpture with flowing mane on square base",
+      "pos": [
+        -3.7178,
+        1.1465,
+        -1.1849
+      ],
+      "size": [
+        0.3208,
+        0.4364,
+        0.2066
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_19"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_6",
+      "category": "portable radio",
+      "label": "portable radio",
+      "desc": "A vintage brown wooden radio with cream front panel and two round knobs",
+      "pos": [
+        -3.7238,
+        0.3456,
+        -1.0231
+      ],
+      "size": [
+        0.4041,
+        0.2704,
+        0.1998
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_19"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_7",
+      "category": "wall mounted picture frame",
+      "label": "wall mounted picture frame",
+      "desc": "Cork bulletin board with pinned documents, photos, and red string connections in gray frame",
+      "pos": [
+        -3.8843,
+        0.4071,
+        0.3242
+      ],
+      "size": [
+        1.2169,
+        0.8223,
+        0.0223
+      ],
+      "rot": [
+        0.0,
+        0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_8",
+      "category": "file storage box",
+      "label": "file storage box",
+      "desc": "A gray cardboard storage box with 'THE YELLOW' text and label panels",
+      "pos": [
+        -3.6443,
+        0.0,
+        -0.9775
+      ],
+      "size": [
+        0.3604,
+        0.1959,
+        0.2134
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_19"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_9",
+      "category": "trash bag",
+      "label": "trash bag",
+      "desc": "A large black plastic garbage bag tied at the top",
+      "pos": [
+        -2.3432,
+        0.0,
+        1.859
+      ],
+      "size": [
+        0.3494,
+        0.617,
+        0.423
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_10",
+      "category": "office cardboard box",
+      "label": "office cardboard box",
+      "desc": "Gray cardboard storage box with lid and label holder",
+      "pos": [
+        -3.6975,
+        0.0,
+        -1.4889
+      ],
+      "size": [
+        0.3626,
+        0.2543,
+        0.5335
+      ],
+      "rot": [
+        -0.0,
+        -0.03177,
+        -0.0,
+        0.999495
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_19"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_11",
+      "category": "suitcase",
+      "label": "suitcase",
+      "desc": "Olive green vintage suitcase with travel stickers and worn leather handle",
+      "pos": [
+        -0.9124,
+        0.0,
+        0.2964
+      ],
+      "size": [
+        0.6938,
+        0.5679,
+        0.2392
+      ],
+      "rot": [
+        -0.001956,
+        0.383849,
+        -0.004705,
+        0.923382
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_13"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_12",
+      "category": "gaming speaker",
+      "label": "gaming speaker",
+      "desc": "A dark gray speaker with white dual-cone drivers and front control panel",
+      "pos": [
+        -3.6798,
+        0.0,
+        -0.9697
+      ],
+      "size": [
+        0.1397,
+        0.2396,
+        0.1779
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_19"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_13",
+      "category": "carpet",
+      "label": "carpet",
+      "desc": "A dark brown rectangular carpet with geometric border pattern and central medallion design",
+      "pos": [
+        -0.5198,
+        0.0,
+        -0.2273
+      ],
+      "size": [
+        2.0337,
+        0.0474,
+        1.3609
+      ],
+      "rot": [
+        -0.0,
+        -0.706942,
+        -0.0,
+        0.707272
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_14",
+      "category": "suitcase",
+      "label": "suitcase",
+      "desc": "Dark gray upright rolling suitcase with telescopic handle and front pockets",
+      "pos": [
+        -0.7173,
+        0.0,
+        -1.288
+      ],
+      "size": [
+        0.5118,
+        1.0656,
+        0.4324
+      ],
+      "rot": [
+        -0.0,
+        0.019857,
+        0.0,
+        0.999803
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_15",
+      "category": "military box",
+      "label": "military box",
+      "desc": "Weathered dark green military ammunition box with metal handles and latch",
+      "pos": [
+        -3.6991,
+        0.736,
+        -1.2765
+      ],
+      "size": [
+        0.6627,
+        0.2646,
+        0.3079
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_19"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_16",
+      "category": "magazine",
+      "label": "magazine",
+      "desc": "Dark gray curved rifle magazine with ribbed texture",
+      "pos": [
+        -3.4384,
+        0.0,
+        0.7648
+      ],
+      "size": [
+        0.1451,
+        0.0283,
+        0.206
+      ],
+      "rot": [
+        -0.0,
+        -0.730066,
+        -0.0,
+        0.683377
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_23"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_17",
+      "category": "rifle",
+      "label": "rifle",
+      "desc": "Dark gray assault rifle with curved magazine and wooden stock",
+      "pos": [
+        -3.1327,
+        0.0,
+        1.1046
+      ],
+      "size": [
+        0.9024,
+        0.0585,
+        0.2656
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.878715,
+        -0.477347
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_18",
+      "category": "broken single bed",
+      "label": "broken single bed",
+      "desc": "A weathered low pallet bed with worn gray bedding and dark red blanket",
+      "pos": [
+        -1.7779,
+        0.0,
+        -0.7554
+      ],
+      "size": [
+        1.3668,
+        0.577,
+        2.4588
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_19",
+      "category": "tall bookshelf",
+      "label": "tall bookshelf",
+      "desc": "A tall dark brown wooden bookshelf with five open shelves",
+      "pos": [
+        -3.698,
+        0.0,
+        -1.2902
+      ],
+      "size": [
+        1.1126,
+        2.2252,
+        0.445
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_20",
+      "category": "cardboard box",
+      "label": "cardboard box",
+      "desc": "A brown cardboard box labeled 'Universal DOCS' with shipping label",
+      "pos": [
+        -3.6885,
+        0.3456,
+        -1.5486
+      ],
+      "size": [
+        0.3604,
+        0.1959,
+        0.2134
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_19"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_21",
+      "category": "hanging cloth",
+      "label": "hanging cloth",
+      "desc": "Weathered American flag hanging cloth with faded stars and stripes",
+      "pos": [
+        -1.8398,
+        0.0589,
+        -1.8675
+      ],
+      "size": [
+        1.2999,
+        2.237,
+        0.0563
+      ],
+      "rot": [
+        0.000353,
+        -1e-06,
+        -1.0,
+        -0.0
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_22",
+      "category": "backrest chair",
+      "label": "backrest chair",
+      "desc": "A dark brown wooden chair with vertical slat backrest",
+      "pos": [
+        -2.8334,
+        0.0,
+        0.4146
+      ],
+      "size": [
+        0.509,
+        1.066,
+        0.5362
+      ],
+      "rot": [
+        -0.0,
+        -0.497024,
+        -0.0,
+        0.867737
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_23",
+      "category": "workbench",
+      "label": "workbench",
+      "desc": "Dark brown wooden workbench with lower shelf support",
+      "pos": [
+        -3.5827,
+        0.0,
+        0.4811
+      ],
+      "size": [
+        1.4678,
+        0.5758,
+        0.6268
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_24",
+      "category": "wall mounted picture frame",
+      "label": "wall mounted picture frame",
+      "desc": "Tall narrow gray-framed black and white photograph of shipwreck on rocky shore",
+      "pos": [
+        -2.8907,
+        1.4542,
+        -1.9145
+      ],
+      "size": [
+        0.3998,
+        0.9371,
+        0.014
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_25",
+      "category": "firearm component",
+      "label": "firearm component",
+      "desc": "Gray metal pistol grip with black rubber inlay panel",
+      "pos": [
+        -3.5292,
+        0.0,
+        0.3522
+      ],
+      "size": [
+        0.2682,
+        0.0341,
+        0.1237
+      ],
+      "rot": [
+        -0.0,
+        0.790955,
+        0.0,
+        0.611875
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_23"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_26",
+      "category": "firearm component",
+      "label": "firearm component",
+      "desc": "Gray rectangular metal magazine with curved front edge",
+      "pos": [
+        -3.512,
+        0.0,
+        0.1463
+      ],
+      "size": [
+        0.0691,
+        0.0259,
+        0.1358
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_23"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_27",
+      "category": "firearm component",
+      "label": "firearm component",
+      "desc": "Gray metal firearm slide assembly with ribbed grip texture",
+      "pos": [
+        -3.571,
+        0.0,
+        0.5645
+      ],
+      "size": [
+        0.2277,
+        0.0395,
+        0.0508
+      ],
+      "rot": [
+        0.0,
+        0.980556,
+        0.0,
+        0.19624
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_23"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_28",
+      "category": "handgun",
+      "label": "handgun",
+      "desc": "A dark gray semi-automatic pistol with textured grip",
+      "pos": [
+        -3.6442,
+        0.0,
+        1.0346
+      ],
+      "size": [
+        0.2172,
+        0.032,
+        0.1418
+      ],
+      "rot": [
+        0.0,
+        0.997523,
+        0.0,
+        -0.070346
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_23"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_29",
+      "category": "plate",
+      "label": "plate",
+      "desc": "A gray round plate with concentric brown rim bands",
+      "pos": [
+        -3.3835,
+        0.0,
+        -0.0067
+      ],
+      "size": [
+        0.2292,
+        0.0206,
+        0.2294
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_23"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_30",
+      "category": "small potted plant",
+      "label": "small potted plant",
+      "desc": "Lush green ferns in a rectangular dark brown wooden planter box",
+      "pos": [
+        -3.7391,
+        1.6242,
+        -1.2035
+      ],
+      "size": [
+        0.9236,
+        0.5486,
+        0.576
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_19"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_31",
+      "category": "hand grenade",
+      "label": "hand grenade",
+      "desc": "Olive green pineapple-style hand grenade with safety pin and spoon lever",
+      "pos": [
+        -2.8918,
+        0.3228,
+        -1.6235
+      ],
+      "size": [
+        0.0979,
+        0.1725,
+        0.0867
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_2"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_32",
+      "category": "hand grenade",
+      "label": "hand grenade",
+      "desc": "Olive green pineapple-style hand grenade with safety pin and spoon lever",
+      "pos": [
+        -2.7814,
+        0.3228,
+        -1.6897
+      ],
+      "size": [
+        0.0979,
+        0.1725,
+        0.0867
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -1e-06,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_2"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_33",
+      "category": "hand grenade",
+      "label": "hand grenade",
+      "desc": "Olive green pineapple-style hand grenade with safety pin and spoon lever",
+      "pos": [
+        -2.6913,
+        0.2819,
+        -1.445
+      ],
+      "size": [
+        0.0979,
+        0.1725,
+        0.0867
+      ],
+      "rot": [
+        -0.563963,
+        -0.387507,
+        -0.338284,
+        0.646024
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_2"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_34",
+      "category": "floor lamp",
+      "label": "floor lamp",
+      "desc": "A vintage bronze floor lamp with curved gooseneck arm and bell-shaped shade",
+      "pos": [
+        -3.5905,
+        0.0,
+        -0.4007
+      ],
+      "size": [
+        0.5492,
+        1.9355,
+        0.4099
+      ],
+      "rot": [
+        -0.0,
+        0.820235,
+        0.0,
+        0.572026
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_35",
+      "category": "bullet packaging box",
+      "label": "bullet packaging box",
+      "desc": "Gray tray holding multiple rows of brass-colored cylindrical bullets",
+      "pos": [
+        -3.7683,
+        0.0,
+        0.3253
+      ],
+      "size": [
+        0.1218,
+        0.0315,
+        0.0528
+      ],
+      "rot": [
+        -0.0,
+        0.863886,
+        0.0,
+        0.503687
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_23"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_36",
+      "category": "bullet packaging box",
+      "label": "bullet packaging box",
+      "desc": "Gray tray holding multiple rows of brass-colored cylindrical bullets",
+      "pos": [
+        -3.8099,
+        0.0,
+        0.4618
+      ],
+      "size": [
+        0.1218,
+        0.0315,
+        0.0528
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_23"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_37",
+      "category": "bullet packaging box",
+      "label": "bullet packaging box",
+      "desc": "Gray rectangular ammunition tray with brass-colored bullet cartridges in circular slots",
+      "pos": [
+        -3.4141,
+        0.0,
+        0.4736
+      ],
+      "size": [
+        0.1218,
+        0.0315,
+        0.0528
+      ],
+      "rot": [
+        -0.0,
+        0.783366,
+        0.0,
+        0.62156
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_23"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_38",
+      "category": "bullet packaging box",
+      "label": "bullet packaging box",
+      "desc": "Vintage shotgun shell box with red bird graphics and blue base",
+      "pos": [
+        -3.8198,
+        0.0,
+        0.8146
+      ],
+      "size": [
+        0.1,
+        0.1586,
+        0.0764
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_23"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_39",
+      "category": "bullet packaging box",
+      "label": "bullet packaging box",
+      "desc": "Vintage gray cardboard shotgun shell box with red text and blue band",
+      "pos": [
+        -3.8234,
+        0.0,
+        0.7001
+      ],
+      "size": [
+        0.1,
+        0.0953,
+        0.0699
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_23"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_40",
+      "category": "bullet packaging box",
+      "label": "bullet packaging box",
+      "desc": "Gray plastic ammunition box with red and tan shotgun shell cartridges",
+      "pos": [
+        -3.7978,
+        0.0,
+        -0.052
+      ],
+      "size": [
+        0.229,
+        0.0673,
+        0.1156
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_23"
+      },
+      "editable": true
+    }
+  ],
+  "scene_complexity": "S2_medium"
+}

@@ -1,0 +1,38 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  lint-hygiene-and-smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install lightweight runtime and test tools
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e . pytest ruff numpy Pillow requests fastapi uvicorn pydantic
+      - name: Release hygiene check
+        run: python scripts/check_release_hygiene.py
+      - name: Validate AuthorBench dataset
+        run: python scripts/audit_authorbench.py
+      - name: Lint package and utility scripts
+        run: ruff check src scripts/build_authorbench_eval_subset.py scripts/check_env.py scripts/check_release_hygiene.py scripts/score_authorbench.py scripts/audit_authorbench.py
+      - name: Import smoke test
+        run: python -c "import muse, muse.scorer, VIGA_agent; print('muse', muse.__version__)"
+      - name: Run unit tests
+        run: python -m pytest tests
+      - name: Run mock closed-loop smoke test
+        run: python scripts/test_viga_closed_loop.py --use-mock --output-root /tmp/muse_ci_mock_smoke
+      - name: Run standalone AuthorBench scorer smoke test
+        run: |
+          python scripts/score_authorbench.py \
+            --benchmark benchmarks/split_prompts/authorbench_eval.json \
+            --case-id edit_0292_bedroom_imaginarium_bedroom_21_scale_simple \
+            --pred-scene benchmarks/scenes/imaginarium/bedroom_21/scene.json \
+            --output-dir /tmp/muse_ci_score_smoke \
+            --print-json

@@ -1,0 +1,1487 @@
+{
+  "room_type": "living_room",
+  "room_id": "imaginarium_livingroom_10",
+  "layout_mode": "single_room",
+  "source": "imaginarium",
+  "room_envelope": {
+    "bounds_bottom": [
+      [
+        -2.2539,
+        0.0,
+        2.6449
+      ],
+      [
+        3.2012,
+        0.0,
+        2.6449
+      ],
+      [
+        3.2012,
+        0.0,
+        -3.8751
+      ],
+      [
+        -2.2539,
+        0.0,
+        -3.8751
+      ]
+    ],
+    "bounds_top": [
+      [
+        -2.2539,
+        3.9715,
+        2.6449
+      ],
+      [
+        3.2012,
+        3.9715,
+        2.6449
+      ],
+      [
+        3.2012,
+        3.9715,
+        -3.8751
+      ],
+      [
+        -2.2539,
+        3.9715,
+        -3.8751
+      ]
+    ]
+  },
+  "floor": {
+    "id": "floor",
+    "polygon": [
+      [
+        -2.2539,
+        0.0,
+        2.6449
+      ],
+      [
+        3.2012,
+        0.0,
+        2.6449
+      ],
+      [
+        3.2012,
+        0.0,
+        -3.8751
+      ],
+      [
+        -2.2539,
+        0.0,
+        -3.8751
+      ]
+    ]
+  },
+  "walls": [
+    {
+      "id": "imaginarium_livingroom_10_north",
+      "room_id": "imaginarium_livingroom_10",
+      "direction": "north",
+      "segment": [
+        [
+          -2.2539,
+          2.6449
+        ],
+        [
+          3.2012,
+          2.6449
+        ]
+      ],
+      "polygon": [
+        [
+          -2.2539,
+          0.0,
+          2.6449
+        ],
+        [
+          -2.2539,
+          3.9715,
+          2.6449
+        ],
+        [
+          3.2012,
+          3.9715,
+          2.6449
+        ],
+        [
+          3.2012,
+          0.0,
+          2.6449
+        ]
+      ],
+      "width": 5.4551,
+      "height": 3.9715,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_livingroom_10_east",
+      "room_id": "imaginarium_livingroom_10",
+      "direction": "east",
+      "segment": [
+        [
+          3.2012,
+          2.6449
+        ],
+        [
+          3.2012,
+          -3.8751
+        ]
+      ],
+      "polygon": [
+        [
+          3.2012,
+          0.0,
+          2.6449
+        ],
+        [
+          3.2012,
+          3.9715,
+          2.6449
+        ],
+        [
+          3.2012,
+          3.9715,
+          -3.8751
+        ],
+        [
+          3.2012,
+          0.0,
+          -3.8751
+        ]
+      ],
+      "width": 6.52,
+      "height": 3.9715,
+      "thickness": 0.08,
+      "outward_normal": [
+        1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_livingroom_10_south",
+      "room_id": "imaginarium_livingroom_10",
+      "direction": "south",
+      "segment": [
+        [
+          3.2012,
+          -3.8751
+        ],
+        [
+          -2.2539,
+          -3.8751
+        ]
+      ],
+      "polygon": [
+        [
+          3.2012,
+          0.0,
+          -3.8751
+        ],
+        [
+          3.2012,
+          3.9715,
+          -3.8751
+        ],
+        [
+          -2.2539,
+          3.9715,
+          -3.8751
+        ],
+        [
+          -2.2539,
+          0.0,
+          -3.8751
+        ]
+      ],
+      "width": 5.4551,
+      "height": 3.9715,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        -1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_livingroom_10_west",
+      "room_id": "imaginarium_livingroom_10",
+      "direction": "west",
+      "segment": [
+        [
+          -2.2539,
+          -3.8751
+        ],
+        [
+          -2.2539,
+          2.6449
+        ]
+      ],
+      "polygon": [
+        [
+          -2.2539,
+          0.0,
+          -3.8751
+        ],
+        [
+          -2.2539,
+          3.9715,
+          -3.8751
+        ],
+        [
+          -2.2539,
+          3.9715,
+          2.6449
+        ],
+        [
+          -2.2539,
+          0.0,
+          2.6449
+        ]
+      ],
+      "width": 6.52,
+      "height": 3.9715,
+      "thickness": 0.08,
+      "outward_normal": [
+        -1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    }
+  ],
+  "objects": [
+    {
+      "uid": "obj_1",
+      "category": "vase",
+      "label": "vase",
+      "desc": "A tall tapered white marble vase with natural veining",
+      "pos": [
+        -1.6913,
+        1.4682,
+        2.1316
+      ],
+      "size": [
+        0.1122,
+        0.4144,
+        0.1122
+      ],
+      "rot": [
+        0.000142,
+        1.0,
+        0.0,
+        5e-06
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_44"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_2",
+      "category": "coffee table",
+      "label": "coffee table",
+      "desc": "A light oak wood coffee table with two open storage shelves",
+      "pos": [
+        2.7781,
+        0.0,
+        -1.5989
+      ],
+      "size": [
+        0.55,
+        0.5507,
+        0.45
+      ],
+      "rot": [
+        -0.0,
+        1.0,
+        0.0,
+        0.000163
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_3",
+      "category": "coffee table",
+      "label": "coffee table",
+      "desc": "A light oak wood coffee table with two open storage shelves",
+      "pos": [
+        -0.5657,
+        0.0,
+        2.2083
+      ],
+      "size": [
+        0.7271,
+        0.49,
+        0.45
+      ],
+      "rot": [
+        -1e-06,
+        -0.0,
+        2e-06,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_4",
+      "category": "book",
+      "label": "book",
+      "desc": "A finance book with gray and white cover featuring road landscape imagery",
+      "pos": [
+        -1.148,
+        1.0429,
+        2.2202
+      ],
+      "size": [
+        0.1958,
+        0.0256,
+        0.2979
+      ],
+      "rot": [
+        0.000142,
+        1.0,
+        0.0,
+        5e-06
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_44"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_5",
+      "category": "book",
+      "label": "book",
+      "desc": "A white modern architecture book with minimalist geometric cover design",
+      "pos": [
+        -1.1568,
+        1.0679,
+        2.2462
+      ],
+      "size": [
+        0.2103,
+        0.0253,
+        0.3012
+      ],
+      "rot": [
+        0.002015,
+        0.988102,
+        -0.001081,
+        0.153781
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_44"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_6",
+      "category": "book",
+      "label": "book",
+      "desc": "A white magazine titled 'MARK' with black and white architectural photography cover",
+      "pos": [
+        -1.4538,
+        1.2903,
+        2.2296
+      ],
+      "size": [
+        0.1834,
+        0.0257,
+        0.2807
+      ],
+      "rot": [
+        0.000142,
+        0.994192,
+        -1.4e-05,
+        -0.107624
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_44"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_7",
+      "category": "book",
+      "label": "book",
+      "desc": "A white-framed art book with vintage sepia-toned photography cover",
+      "pos": [
+        -1.4476,
+        1.2561,
+        2.2093
+      ],
+      "size": [
+        0.229,
+        0.0342,
+        0.3134
+      ],
+      "rot": [
+        0.000142,
+        1.0,
+        0.0,
+        5e-06
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_44"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_8",
+      "category": "file folder",
+      "label": "file folder",
+      "desc": "Beige kraft paper coffee bags with Revela Coffee Company logo and black Pale Rye label, sealed with tape",
+      "pos": [
+        -1.6392,
+        1.2562,
+        2.1041
+      ],
+      "size": [
+        0.0682,
+        0.1115,
+        0.0372
+      ],
+      "rot": [
+        -0.000128,
+        -0.71807,
+        8.9e-05,
+        0.695971
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_44"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_9",
+      "category": "file folder",
+      "label": "file folder",
+      "desc": "Beige kraft paper coffee bags with Revela Coffee Company logo and black Pale Rye label, sealed with tape",
+      "pos": [
+        -1.7088,
+        1.2562,
+        2.1072
+      ],
+      "size": [
+        0.0682,
+        0.1115,
+        0.0372
+      ],
+      "rot": [
+        0.000156,
+        0.965608,
+        -1.6e-05,
+        -0.260002
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_44"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_10",
+      "category": "small potted plant",
+      "label": "small potted plant",
+      "desc": "White ceramic vase with golden autumn maple leaves on branches",
+      "pos": [
+        -1.4592,
+        0.6239,
+        2.1516
+      ],
+      "size": [
+        0.2157,
+        0.3206,
+        0.1465
+      ],
+      "rot": [
+        0.000142,
+        1.0,
+        0.0,
+        5e-06
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_44"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_11",
+      "category": "large potted plant",
+      "label": "large potted plant",
+      "desc": "Tropical banana plant with large green leaves in white ribbed ceramic pot",
+      "pos": [
+        -0.1792,
+        0.0,
+        -2.9688
+      ],
+      "size": [
+        0.8883,
+        1.4495,
+        0.9124
+      ],
+      "rot": [
+        -0.0,
+        1.0,
+        0.0,
+        0.000163
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_12",
+      "category": "desktop table lamp",
+      "label": "desktop table lamp",
+      "desc": "Modern table lamp with natural wood base and tapered beige linen shade",
+      "pos": [
+        -0.3973,
+        0.49,
+        2.1951
+      ],
+      "size": [
+        0.3072,
+        0.6422,
+        0.3066
+      ],
+      "rot": [
+        -1e-06,
+        -0.0,
+        2e-06,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_3"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_13",
+      "category": "portable radio",
+      "label": "portable radio",
+      "desc": "A vintage brown wooden radio with cream front panel and two round knobs",
+      "pos": [
+        -1.8093,
+        0.204,
+        2.2019
+      ],
+      "size": [
+        0.4041,
+        0.2704,
+        0.1998
+      ],
+      "rot": [
+        0.000142,
+        1.0,
+        0.0,
+        5e-06
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_44"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_14",
+      "category": "sculpture",
+      "label": "sculpture",
+      "desc": "A sleek silver metallic spiral sculpture on dark gray base",
+      "pos": [
+        -0.7417,
+        0.49,
+        2.1723
+      ],
+      "size": [
+        0.2165,
+        0.2648,
+        0.2165
+      ],
+      "rot": [
+        -1e-06,
+        -0.0,
+        2e-06,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_3"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_15",
+      "category": "book",
+      "label": "book",
+      "desc": "A gray metal bookend holding multiple books and magazines upright",
+      "pos": [
+        2.9441,
+        0.5507,
+        -1.6093
+      ],
+      "size": [
+        0.1283,
+        0.1797,
+        0.2553
+      ],
+      "rot": [
+        -0.0,
+        1.0,
+        0.0,
+        0.000163
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_2"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_16",
+      "category": "cup",
+      "label": "cup",
+      "desc": "A white ceramic cup with spiral ribbed texture and handle",
+      "pos": [
+        1.292,
+        0.3659,
+        -0.3585
+      ],
+      "size": [
+        0.1051,
+        0.0653,
+        0.1258
+      ],
+      "rot": [
+        -0.0,
+        1.0,
+        1e-06,
+        -2e-06
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_46"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_17",
+      "category": "aromatherapy diffuser",
+      "label": "aromatherapy diffuser",
+      "desc": "White spherical diffuser with natural reed sticks",
+      "pos": [
+        2.679,
+        0.5507,
+        -1.5928
+      ],
+      "size": [
+        0.1199,
+        0.341,
+        0.1199
+      ],
+      "rot": [
+        -0.0,
+        1.0,
+        0.0,
+        0.000163
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_2"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_18",
+      "category": "snack",
+      "label": "snack",
+      "desc": "White bowl filled with round orange-colored fruits or snacks",
+      "pos": [
+        0.5119,
+        0.3659,
+        -0.0462
+      ],
+      "size": [
+        0.2536,
+        0.1464,
+        0.2527
+      ],
+      "rot": [
+        -0.0,
+        1.0,
+        1e-06,
+        -2e-06
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_46"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_19",
+      "category": "small potted plant",
+      "label": "small potted plant",
+      "desc": "Green succulent in white textured ceramic pot",
+      "pos": [
+        0.9571,
+        0.3659,
+        -0.0393
+      ],
+      "size": [
+        0.2294,
+        0.2241,
+        0.1774
+      ],
+      "rot": [
+        -0.0,
+        1.0,
+        1e-06,
+        -2e-06
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_46"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_20",
+      "category": "teapot",
+      "label": "teapot",
+      "desc": "A simple white ceramic teapot with rounded body and curved spout",
+      "pos": [
+        1.2316,
+        0.3659,
+        -0.1376
+      ],
+      "size": [
+        0.1848,
+        0.1502,
+        0.3078
+      ],
+      "rot": [
+        -0.0,
+        -0.787101,
+        -1e-06,
+        0.616824
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_46"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_21",
+      "category": "teapot",
+      "label": "teapot",
+      "desc": "A white porcelain teapot with flame-shaped finial and dual handles",
+      "pos": [
+        0.998,
+        0.3659,
+        -0.2916
+      ],
+      "size": [
+        0.1809,
+        0.1736,
+        0.1375
+      ],
+      "rot": [
+        -1e-06,
+        0.043637,
+        -0.0,
+        0.999047
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_46"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_22",
+      "category": "tv remote control",
+      "label": "tv remote control",
+      "desc": "A gray TV remote control with colorful function buttons",
+      "pos": [
+        0.6505,
+        0.3659,
+        -0.3234
+      ],
+      "size": [
+        0.0663,
+        0.0251,
+        0.265
+      ],
+      "rot": [
+        -0.0,
+        0.979253,
+        0.0,
+        0.202639
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_46"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_23",
+      "category": "fruit basket",
+      "label": "fruit basket",
+      "desc": "White perforated ceramic fruit bowl filled with assorted fresh fruits",
+      "pos": [
+        0.7125,
+        0.3907,
+        0.1927
+      ],
+      "size": [
+        0.2406,
+        0.1299,
+        0.2285
+      ],
+      "rot": [
+        -0.0,
+        1.0,
+        1e-06,
+        -2e-06
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_46"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_24",
+      "category": "children toy",
+      "label": "children toy",
+      "desc": "Natural wood building blocks in various geometric shapes stacked together",
+      "pos": [
+        -1.6268,
+        0.4691,
+        -0.8808
+      ],
+      "size": [
+        0.2245,
+        0.2421,
+        0.2174
+      ],
+      "rot": [
+        -0.0,
+        0.70713,
+        0.0,
+        0.707084
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_42"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_25",
+      "category": "toy car",
+      "label": "toy car",
+      "desc": "A cream and coral pink children's tricycle with four wheels and handlebar grips",
+      "pos": [
+        -0.4249,
+        0.0,
+        0.6027
+      ],
+      "size": [
+        0.6723,
+        0.4271,
+        0.4103
+      ],
+      "rot": [
+        2e-06,
+        0.94148,
+        1e-06,
+        0.337068
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_26",
+      "category": "carpet",
+      "label": "carpet",
+      "desc": "Traditional Persian-style carpet with geometric medallion pattern in beige and brown tones with fringed edges",
+      "pos": [
+        0.5444,
+        0.0,
+        0.051
+      ],
+      "size": [
+        4.5451,
+        0.01,
+        2.8881
+      ],
+      "rot": [
+        -1e-06,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_27",
+      "category": "trash bin",
+      "label": "trash bin",
+      "desc": "A simple black plastic cylindrical waste bin with rolled rim",
+      "pos": [
+        0.7228,
+        0.0,
+        -2.0688
+      ],
+      "size": [
+        0.2407,
+        0.28,
+        0.242
+      ],
+      "rot": [
+        1e-06,
+        0.707107,
+        2e-06,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_28",
+      "category": "wine bottle",
+      "label": "wine bottle",
+      "desc": "A green frosted beer bottle with white label design",
+      "pos": [
+        1.3985,
+        0.3659,
+        0.3087
+      ],
+      "size": [
+        0.0528,
+        0.1795,
+        0.053
+      ],
+      "rot": [
+        -0.0,
+        1.0,
+        1e-06,
+        -2e-06
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_46"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_29",
+      "category": "bottled milk",
+      "label": "bottled milk",
+      "desc": "Tall glass bottle with beige liquid and blue-bordered label",
+      "pos": [
+        1.299,
+        0.3659,
+        0.2169
+      ],
+      "size": [
+        0.0509,
+        0.2025,
+        0.051
+      ],
+      "rot": [
+        -0.0,
+        1.0,
+        1e-06,
+        -2e-06
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_46"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_30",
+      "category": "backrest chair",
+      "label": "backrest chair",
+      "desc": "A charcoal gray upholstered lounge chair with wooden legs and curved armrests",
+      "pos": [
+        -0.032,
+        0.0,
+        -1.2048
+      ],
+      "size": [
+        0.8031,
+        0.8725,
+        0.8594
+      ],
+      "rot": [
+        0.0,
+        0.328451,
+        2e-06,
+        0.944521
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_31",
+      "category": "backrest chair",
+      "label": "backrest chair",
+      "desc": "A charcoal gray upholstered lounge chair with wooden legs and curved armrests",
+      "pos": [
+        1.5612,
+        0.0,
+        -2.0634
+      ],
+      "size": [
+        0.8031,
+        0.8725,
+        0.8594
+      ],
+      "rot": [
+        -1e-06,
+        -0.1972,
+        2e-06,
+        0.980363
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_32",
+      "category": "curtain",
+      "label": "curtain",
+      "desc": "A taupe linen tab-top curtain panel with wooden rod and finials",
+      "pos": [
+        0.3766,
+        0.723,
+        2.4209
+      ],
+      "size": [
+        1.4475,
+        1.9194,
+        0.0822
+      ],
+      "rot": [
+        -0.0,
+        1.0,
+        -0.0,
+        2e-06
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_33",
+      "category": "curtain",
+      "label": "curtain",
+      "desc": "A taupe linen tab-top curtain panel with wooden rod and finials",
+      "pos": [
+        1.8776,
+        0.723,
+        2.4209
+      ],
+      "size": [
+        1.4475,
+        1.9194,
+        0.0822
+      ],
+      "rot": [
+        -0.0,
+        1.0,
+        -0.0,
+        2e-06
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_34",
+      "category": "small potted plant",
+      "label": "small potted plant",
+      "desc": "Green succulent in hexagonal pot with natural wood grain stripes",
+      "pos": [
+        -1.6146,
+        0.4691,
+        0.8322
+      ],
+      "size": [
+        0.1792,
+        0.2566,
+        0.1792
+      ],
+      "rot": [
+        -0.0,
+        0.70713,
+        0.0,
+        0.707084
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_42"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_35",
+      "category": "floor lamp",
+      "label": "floor lamp",
+      "desc": "A tall brown metal floor lamp with bell-shaped shade and adjustable arm",
+      "pos": [
+        2.4777,
+        0.0,
+        2.0526
+      ],
+      "size": [
+        0.4303,
+        1.8574,
+        0.931
+      ],
+      "rot": [
+        0.0,
+        0.971452,
+        0.0,
+        -0.237238
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_36",
+      "category": "wall mounted picture frame",
+      "label": "wall mounted picture frame",
+      "desc": "A dark wooden framed black and white photograph of a windswept tree on a hillside",
+      "pos": [
+        -1.7271,
+        1.9222,
+        2.4722
+      ],
+      "size": [
+        0.7014,
+        0.5366,
+        0.0352
+      ],
+      "rot": [
+        -0.0,
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_37",
+      "category": "wall mounted picture frame",
+      "label": "wall mounted picture frame",
+      "desc": "A dark wooden framed black and white photograph of a windswept tree on a hillside",
+      "pos": [
+        3.0862,
+        1.436,
+        0.5079
+      ],
+      "size": [
+        0.9177,
+        0.7021,
+        0.046
+      ],
+      "rot": [
+        2e-06,
+        -0.707107,
+        -1e-06,
+        0.707107
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_38",
+      "category": "wall mounted picture frame",
+      "label": "wall mounted picture frame",
+      "desc": "Black framed artwork featuring ornate female silhouette profile on gray background",
+      "pos": [
+        -0.887,
+        1.9665,
+        2.4583
+      ],
+      "size": [
+        0.7521,
+        0.9963,
+        0.0642
+      ],
+      "rot": [
+        -2.5e-05,
+        1.0,
+        0.000124,
+        -0.0
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_39",
+      "category": "wall mounted picture frame",
+      "label": "wall mounted picture frame",
+      "desc": "Tall narrow gray-framed black and white photograph of shipwreck on rocky shore",
+      "pos": [
+        3.0997,
+        0.918,
+        1.4255
+      ],
+      "size": [
+        0.5231,
+        1.2262,
+        0.0184
+      ],
+      "rot": [
+        2e-06,
+        -0.707107,
+        -1e-06,
+        0.707107
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_40",
+      "category": "guitar",
+      "label": "guitar",
+      "desc": "A brown classical acoustic guitar with nylon strings and round sound hole",
+      "pos": [
+        2.2676,
+        0.0,
+        -1.3937
+      ],
+      "size": [
+        0.3827,
+        1.0572,
+        0.0934
+      ],
+      "rot": [
+        -0.0,
+        0.995388,
+        0.095935,
+        -2e-06
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_41",
+      "category": "wall mounted lcd tv",
+      "label": "wall mounted lcd tv",
+      "desc": "A large curved screen LCD TV with V-shaped stand",
+      "pos": [
+        -1.6802,
+        0.4691,
+        -0.045
+      ],
+      "size": [
+        1.3621,
+        0.8818,
+        0.3098
+      ],
+      "rot": [
+        -0.0,
+        0.70713,
+        0.0,
+        0.707084
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_42"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_42",
+      "category": "tv cabinet",
+      "label": "tv cabinet",
+      "desc": "Long gray low-profile cabinet with multiple drawers and curved legs",
+      "pos": [
+        -1.6902,
+        0.0,
+        0.0636
+      ],
+      "size": [
+        2.2552,
+        0.4691,
+        0.519
+      ],
+      "rot": [
+        -0.0,
+        0.70713,
+        0.0,
+        0.707084
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_43",
+      "category": "multi person sofa",
+      "label": "multi person sofa",
+      "desc": "Long charcoal gray modern sofa with beige and dark accent pillows",
+      "pos": [
+        2.6119,
+        0.0,
+        0.2401
+      ],
+      "size": [
+        3.2107,
+        0.7836,
+        1.0185
+      ],
+      "rot": [
+        -1.3e-05,
+        -0.707106,
+        -1.4e-05,
+        0.707108
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_44",
+      "category": "storage locker",
+      "label": "storage locker",
+      "desc": "Tall modular storage unit with mixed open cubbies and closed compartments in light wood tone",
+      "pos": [
+        -1.5733,
+        0.0002,
+        2.2418
+      ],
+      "size": [
+        1.2,
+        1.9103,
+        0.4034
+      ],
+      "rot": [
+        0.000142,
+        1.0,
+        0.0,
+        5e-06
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_45",
+      "category": "multi person sofa",
+      "label": "multi person sofa",
+      "desc": "Taupe fabric sofa with floral and solid cushions on metal legs",
+      "pos": [
+        0.8994,
+        0.0001,
+        1.9005
+      ],
+      "size": [
+        2.0753,
+        0.8442,
+        0.8457
+      ],
+      "rot": [
+        -0.0,
+        1.0,
+        -0.000119,
+        -1e-06
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_46",
+      "category": "coffee table",
+      "label": "coffee table",
+      "desc": "Two-tier rectangular coffee table in brown wood finish",
+      "pos": [
+        0.9212,
+        0.0,
+        0.0232
+      ],
+      "size": [
+        1.3559,
+        0.3659,
+        0.9496
+      ],
+      "rot": [
+        -0.0,
+        1.0,
+        0.0,
+        -2e-06
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    }
+  ],
+  "scene_complexity": "S2_medium"
+}

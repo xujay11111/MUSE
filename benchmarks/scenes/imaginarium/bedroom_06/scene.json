@@ -1,0 +1,1354 @@
+{
+  "room_type": "bedroom",
+  "room_id": "imaginarium_bedroom_06",
+  "layout_mode": "single_room",
+  "source": "imaginarium",
+  "room_envelope": {
+    "bounds_bottom": [
+      [
+        -2.6519,
+        0.0,
+        0.9175
+      ],
+      [
+        4.0342,
+        0.0,
+        0.9175
+      ],
+      [
+        4.0342,
+        0.0,
+        -4.0014
+      ],
+      [
+        -2.6519,
+        0.0,
+        -4.0014
+      ]
+    ],
+    "bounds_top": [
+      [
+        -2.6519,
+        3.105,
+        0.9175
+      ],
+      [
+        4.0342,
+        3.105,
+        0.9175
+      ],
+      [
+        4.0342,
+        3.105,
+        -4.0014
+      ],
+      [
+        -2.6519,
+        3.105,
+        -4.0014
+      ]
+    ]
+  },
+  "floor": {
+    "id": "floor",
+    "polygon": [
+      [
+        -2.6519,
+        0.0,
+        0.9175
+      ],
+      [
+        4.0342,
+        0.0,
+        0.9175
+      ],
+      [
+        4.0342,
+        0.0,
+        -4.0014
+      ],
+      [
+        -2.6519,
+        0.0,
+        -4.0014
+      ]
+    ]
+  },
+  "walls": [
+    {
+      "id": "imaginarium_bedroom_06_north",
+      "room_id": "imaginarium_bedroom_06",
+      "direction": "north",
+      "segment": [
+        [
+          -2.6519,
+          0.9175
+        ],
+        [
+          4.0342,
+          0.9175
+        ]
+      ],
+      "polygon": [
+        [
+          -2.6519,
+          0.0,
+          0.9175
+        ],
+        [
+          -2.6519,
+          3.105,
+          0.9175
+        ],
+        [
+          4.0342,
+          3.105,
+          0.9175
+        ],
+        [
+          4.0342,
+          0.0,
+          0.9175
+        ]
+      ],
+      "width": 6.686,
+      "height": 3.105,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_bedroom_06_east",
+      "room_id": "imaginarium_bedroom_06",
+      "direction": "east",
+      "segment": [
+        [
+          4.0342,
+          0.9175
+        ],
+        [
+          4.0342,
+          -4.0014
+        ]
+      ],
+      "polygon": [
+        [
+          4.0342,
+          0.0,
+          0.9175
+        ],
+        [
+          4.0342,
+          3.105,
+          0.9175
+        ],
+        [
+          4.0342,
+          3.105,
+          -4.0014
+        ],
+        [
+          4.0342,
+          0.0,
+          -4.0014
+        ]
+      ],
+      "width": 4.9189,
+      "height": 3.105,
+      "thickness": 0.08,
+      "outward_normal": [
+        1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_bedroom_06_south",
+      "room_id": "imaginarium_bedroom_06",
+      "direction": "south",
+      "segment": [
+        [
+          4.0342,
+          -4.0014
+        ],
+        [
+          -2.6519,
+          -4.0014
+        ]
+      ],
+      "polygon": [
+        [
+          4.0342,
+          0.0,
+          -4.0014
+        ],
+        [
+          4.0342,
+          3.105,
+          -4.0014
+        ],
+        [
+          -2.6519,
+          3.105,
+          -4.0014
+        ],
+        [
+          -2.6519,
+          0.0,
+          -4.0014
+        ]
+      ],
+      "width": 6.686,
+      "height": 3.105,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        -1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_bedroom_06_west",
+      "room_id": "imaginarium_bedroom_06",
+      "direction": "west",
+      "segment": [
+        [
+          -2.6519,
+          -4.0014
+        ],
+        [
+          -2.6519,
+          0.9175
+        ]
+      ],
+      "polygon": [
+        [
+          -2.6519,
+          0.0,
+          -4.0014
+        ],
+        [
+          -2.6519,
+          3.105,
+          -4.0014
+        ],
+        [
+          -2.6519,
+          3.105,
+          0.9175
+        ],
+        [
+          -2.6519,
+          0.0,
+          0.9175
+        ]
+      ],
+      "width": 4.9189,
+      "height": 3.105,
+      "thickness": 0.08,
+      "outward_normal": [
+        -1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    }
+  ],
+  "objects": [
+    {
+      "uid": "obj_1",
+      "category": "desktop ornament",
+      "label": "desktop ornament",
+      "desc": "Dark bronze bull head sculpture with curved horns on circular base",
+      "pos": [
+        0.4819,
+        1.155,
+        -3.6869
+      ],
+      "size": [
+        0.3064,
+        0.433,
+        0.2807
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_30"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_2",
+      "category": "vase",
+      "label": "vase",
+      "desc": "A textured white ceramic vase with narrow neck and side loop handle",
+      "pos": [
+        -0.0826,
+        0.7256,
+        -3.6298
+      ],
+      "size": [
+        0.1811,
+        0.3419,
+        0.1811
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_30"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_3",
+      "category": "wall mounted picture frame",
+      "label": "wall mounted picture frame",
+      "desc": "An oval wooden frame with ornate carved floral borders displaying a traditional Asian pagoda scene",
+      "pos": [
+        -1.2274,
+        0.8263,
+        -3.866
+      ],
+      "size": [
+        0.7844,
+        1.0236,
+        0.0647
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_4",
+      "category": "magnifying glass",
+      "label": "magnifying glass",
+      "desc": "A dark gray magnifying glass with cylindrical handle and clear lens",
+      "pos": [
+        3.2739,
+        0.0,
+        -2.0392
+      ],
+      "size": [
+        0.2716,
+        0.0267,
+        0.1321
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_34"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_5",
+      "category": "speaker",
+      "label": "speaker",
+      "desc": "A gray and red megaphone with coiled handle and control buttons",
+      "pos": [
+        -0.0301,
+        0.0058,
+        -3.7405
+      ],
+      "size": [
+        0.388,
+        0.2301,
+        0.3001
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_30"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_6",
+      "category": "office chair",
+      "label": "office chair",
+      "desc": "Brown leather executive office chair with padded armrests and chrome base",
+      "pos": [
+        2.2072,
+        0.0,
+        -2.8249
+      ],
+      "size": [
+        1.1001,
+        1.3872,
+        1.1729
+      ],
+      "rot": [
+        -0.0,
+        0.327607,
+        0.0,
+        0.944814
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_7",
+      "category": "backrest chair",
+      "label": "backrest chair",
+      "desc": "A dark brown wooden rocking chair with spindle back and armrests",
+      "pos": [
+        -1.6497,
+        0.0,
+        -0.1221
+      ],
+      "size": [
+        0.7081,
+        0.9949,
+        0.8335
+      ],
+      "rot": [
+        -0.078154,
+        0.496845,
+        -0.028773,
+        0.863834
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_8",
+      "category": "water cup",
+      "label": "water cup",
+      "desc": "A matte dark gray ceramic mug with black coffee and foam",
+      "pos": [
+        3.1941,
+        0.0,
+        -3.0269
+      ],
+      "size": [
+        0.081,
+        0.0978,
+        0.1072
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_34"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_9",
+      "category": "file folder",
+      "label": "file folder",
+      "desc": "A beige paper shopping bag with black rope handles",
+      "pos": [
+        3.6712,
+        0.0,
+        -2.0521
+      ],
+      "size": [
+        0.3884,
+        0.3202,
+        0.1159
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_34"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_10",
+      "category": "large potted plant",
+      "label": "large potted plant",
+      "desc": "A golden-brown palm plant with feathery fronds in white ribbed pot",
+      "pos": [
+        3.2385,
+        0.0,
+        -0.4539
+      ],
+      "size": [
+        1.4313,
+        1.7001,
+        1.5299
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_11",
+      "category": "plant pot stand",
+      "label": "plant pot stand",
+      "desc": "A beige ceramic vase with chevron textured pattern and tapered form",
+      "pos": [
+        0.2341,
+        0.7256,
+        -3.7264
+      ],
+      "size": [
+        0.1388,
+        0.3229,
+        0.1373
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_30"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_12",
+      "category": "air pump",
+      "label": "air pump",
+      "desc": "A tall silver and gray floor bike pump with black handle and base",
+      "pos": [
+        0.8606,
+        0.0,
+        -3.786
+      ],
+      "size": [
+        0.2549,
+        0.5795,
+        0.101
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_13",
+      "category": "large wooden crate",
+      "label": "large wooden crate",
+      "desc": "Weathered wooden chest with metal straps and ornate iron hardware",
+      "pos": [
+        0.1929,
+        0.0,
+        -3.3275
+      ],
+      "size": [
+        0.959,
+        0.619,
+        0.5229
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_14",
+      "category": "floor fan",
+      "label": "floor fan",
+      "desc": "A vintage mint green metal desk fan with protective wire cage and brass-colored blades",
+      "pos": [
+        -0.0456,
+        1.155,
+        -3.6784
+      ],
+      "size": [
+        0.3991,
+        0.5388,
+        0.3172
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_30"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_15",
+      "category": "desktop radio",
+      "label": "desktop radio",
+      "desc": "A vintage brown woven texture radio with speaker grille and control dials",
+      "pos": [
+        0.435,
+        0.0058,
+        -3.6876
+      ],
+      "size": [
+        0.4049,
+        0.1909,
+        0.2595
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_30"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_16",
+      "category": "desktop radio",
+      "label": "desktop radio",
+      "desc": "A vintage brown radio with beige accents, grid speaker grille and control knobs",
+      "pos": [
+        0.4629,
+        0.366,
+        -3.6935
+      ],
+      "size": [
+        0.4392,
+        0.261,
+        0.1926
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_30"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_17",
+      "category": "guitar bass",
+      "label": "guitar bass",
+      "desc": "A wooden acoustic guitar with natural grain finish and dark fretboard",
+      "pos": [
+        1.1703,
+        0.6099,
+        -3.8141
+      ],
+      "size": [
+        0.4653,
+        1.198,
+        0.1867
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_18",
+      "category": "carpet",
+      "label": "carpet",
+      "desc": "A traditional Persian-style carpet with black and beige geometric medallion pattern",
+      "pos": [
+        0.6837,
+        0.0,
+        -1.0241
+      ],
+      "size": [
+        2.826,
+        0.01,
+        1.616
+      ],
+      "rot": [
+        -0.0,
+        0.722731,
+        0.0,
+        0.69113
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_19",
+      "category": "suitcase",
+      "label": "suitcase",
+      "desc": "Vintage brown leather suitcase with travel stickers and metal corners",
+      "pos": [
+        0.5598,
+        0.0,
+        -0.4227
+      ],
+      "size": [
+        0.6617,
+        0.2444,
+        0.5483
+      ],
+      "rot": [
+        -0.0,
+        -0.380805,
+        0.0,
+        0.924655
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_18"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_20",
+      "category": "book",
+      "label": "book",
+      "desc": "A thick burgundy hardcover book with gold embossed text on cover and spine",
+      "pos": [
+        -0.0789,
+        0.366,
+        -3.6448
+      ],
+      "size": [
+        0.2114,
+        0.0344,
+        0.2782
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_30"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_21",
+      "category": "torn piece of cardboard",
+      "label": "torn piece of cardboard",
+      "desc": "A flat beige cardboard piece with folded edges and tape remnants",
+      "pos": [
+        1.4736,
+        0.0,
+        -2.6632
+      ],
+      "size": [
+        0.5553,
+        0.0223,
+        0.4887
+      ],
+      "rot": [
+        -0.006634,
+        0.910007,
+        -4.8e-05,
+        0.414539
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_22",
+      "category": "ceiling fan",
+      "label": "ceiling fan",
+      "desc": "Gray ceiling fan with five wooden blades and integrated light fixture",
+      "pos": [
+        0.2315,
+        2.3197,
+        -0.8389
+      ],
+      "size": [
+        2.0846,
+        0.7596,
+        1.9862
+      ],
+      "rot": [
+        -0.0,
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_23",
+      "category": "wall mounted picture frame",
+      "label": "wall mounted picture frame",
+      "desc": "Dark gray framed photograph showing figures in an interior scene with white matting",
+      "pos": [
+        2.8164,
+        0.7769,
+        -3.8569
+      ],
+      "size": [
+        0.4626,
+        0.8025,
+        0.0299
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_24",
+      "category": "beverage bottle",
+      "label": "beverage bottle",
+      "desc": "Dark glass bottle with blue and orange carrot label and brown cap",
+      "pos": [
+        0.0985,
+        0.366,
+        -3.591
+      ],
+      "size": [
+        0.0694,
+        0.2739,
+        0.0694
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_30"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_25",
+      "category": "beverage bottle",
+      "label": "beverage bottle",
+      "desc": "Green glass lime soda bottle with blue label and dark cap",
+      "pos": [
+        0.167,
+        0.366,
+        -3.659
+      ],
+      "size": [
+        0.0694,
+        0.2739,
+        0.0694
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_30"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_26",
+      "category": "double bed",
+      "label": "double bed",
+      "desc": "Modern dark wood double bed with gray floral patterned bedding and upholstered headboard",
+      "pos": [
+        -1.2537,
+        0.0,
+        -2.5777
+      ],
+      "size": [
+        1.8756,
+        1.079,
+        2.6874
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_27",
+      "category": "vertically placed book",
+      "label": "vertically placed book",
+      "desc": "Black hardcover book with embossed royal crest and 'The Life of DEAN' title",
+      "pos": [
+        -0.1292,
+        0.4003,
+        -3.6419
+      ],
+      "size": [
+        0.0279,
+        0.2183,
+        0.1963
+      ],
+      "rot": [
+        -1e-06,
+        -0.0,
+        0.294127,
+        0.955766
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_30"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_28",
+      "category": "vertically placed book",
+      "label": "vertically placed book",
+      "desc": "Green product book with bold black text and 2018 branding",
+      "pos": [
+        -0.2118,
+        0.366,
+        -3.5934
+      ],
+      "size": [
+        0.0234,
+        0.2674,
+        0.1596
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_30"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_29",
+      "category": "vertically placed book",
+      "label": "vertically placed book",
+      "desc": "A thick yellow hardcover book titled 'SMART BOOK 2018'",
+      "pos": [
+        -0.2541,
+        0.366,
+        -3.6366
+      ],
+      "size": [
+        0.04,
+        0.2222,
+        0.1596
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_30"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_30",
+      "category": "tall bookshelf",
+      "label": "tall bookshelf",
+      "desc": "A tall dark brown wooden bookshelf with five open shelves",
+      "pos": [
+        0.2162,
+        0.0,
+        -3.6743
+      ],
+      "size": [
+        1.0,
+        2.0,
+        0.4
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_31",
+      "category": "empty cardboard box",
+      "label": "empty cardboard box",
+      "desc": "Open brown cardboard box with worn texture and flaps extended",
+      "pos": [
+        0.9497,
+        0.0,
+        -3.2216
+      ],
+      "size": [
+        0.5462,
+        0.2788,
+        0.3512
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_32",
+      "category": "empty cardboard box",
+      "label": "empty cardboard box",
+      "desc": "An open weathered cardboard box with worn gray-brown surface",
+      "pos": [
+        1.3383,
+        0.0,
+        -3.6276
+      ],
+      "size": [
+        0.4451,
+        0.405,
+        0.3621
+      ],
+      "rot": [
+        -0.0,
+        -0.283706,
+        -0.0,
+        0.958911
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_33",
+      "category": "desktop ornament",
+      "label": "desktop ornament",
+      "desc": "A matte black minimalist bird sculpture on rectangular base",
+      "pos": [
+        0.5005,
+        0.7256,
+        -3.6825
+      ],
+      "size": [
+        0.196,
+        0.1884,
+        0.0579
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_30"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_34",
+      "category": "office desk",
+      "label": "office desk",
+      "desc": "Long brown wooden executive desk with dual drawer pedestals",
+      "pos": [
+        3.5043,
+        0.0,
+        -2.6513
+      ],
+      "size": [
+        2.5,
+        0.845,
+        0.85
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_35",
+      "category": "wall mounted picture frame",
+      "label": "wall mounted picture frame",
+      "desc": "Black framed artwork featuring ornate female silhouette profile on gray background",
+      "pos": [
+        3.8588,
+        0.7739,
+        -2.4991
+      ],
+      "size": [
+        1.3029,
+        1.7261,
+        0.1113
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_36",
+      "category": "desktop photo frame",
+      "label": "desktop photo frame",
+      "desc": "Dark wooden photo frame with black and white portrait of elderly man in flat cap",
+      "pos": [
+        3.5413,
+        0.0,
+        -2.8761
+      ],
+      "size": [
+        0.193,
+        0.2645,
+        0.1291
+      ],
+      "rot": [
+        -0.0,
+        -0.519418,
+        -0.0,
+        0.85452
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_34"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_37",
+      "category": "guitar",
+      "label": "guitar",
+      "desc": "A brown classical acoustic guitar with nylon strings and round sound hole",
+      "pos": [
+        1.7666,
+        0.6256,
+        -3.842
+      ],
+      "size": [
+        0.3827,
+        1.0572,
+        0.0934
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_38",
+      "category": "book",
+      "label": "book",
+      "desc": "A thick book with worn dark brown leather cover",
+      "pos": [
+        3.3222,
+        0.0,
+        -2.383
+      ],
+      "size": [
+        0.2258,
+        0.0803,
+        0.3234
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_34"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_39",
+      "category": "gramophone",
+      "label": "gramophone",
+      "desc": "Vintage wooden gramophone with cream-colored flared horn and brass accents",
+      "pos": [
+        3.6214,
+        0.0,
+        -3.5591
+      ],
+      "size": [
+        0.5938,
+        0.7946,
+        0.5377
+      ],
+      "rot": [
+        -0.0,
+        0.403034,
+        0.0,
+        0.915185
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_34"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_40",
+      "category": "desktop table lamp",
+      "label": "desktop table lamp",
+      "desc": "Elegant cream marble table lamp with curved vase-shaped base and beige drum shade",
+      "pos": [
+        3.7027,
+        0.0,
+        -2.5827
+      ],
+      "size": [
+        0.316,
+        0.4734,
+        0.316
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_34"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_41",
+      "category": "outdoor trash can",
+      "label": "outdoor trash can",
+      "desc": "Gray metal cylindrical trash can with vertical ribbed texture",
+      "pos": [
+        2.7601,
+        0.0,
+        -1.7766
+      ],
+      "size": [
+        0.4711,
+        0.6514,
+        0.4579
+      ],
+      "rot": [
+        -0.000492,
+        0.022345,
+        -0.000476,
+        0.99975
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    }
+  ],
+  "scene_complexity": "S2_medium"
+}

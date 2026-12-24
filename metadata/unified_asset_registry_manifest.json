@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "embedding_model": "sentence-transformers/all-mpnet-base-v2",
+  "embedding_dim": 768,
+  "record_count": 66655,
+  "sources": [
+    "3d-future",
+    "holodeck-longtail"
+  ],
+  "clip_features": {
+    "holodeck_source": "holodeck-longtail",
+    "combined_record_count": 66655,
+    "image_feature_shape": [
+      66655,
+      3,
+      768
+    ],
+    "text_feature_shape": [
+      16563,
+      768
+    ]
+  },
+  "holodeck_source": {
+    "source": "holodeck-longtail",
+    "record_count": 50092,
+    "holodeck_root": "${HOLODECK_DATASET_ROOT}"
+  }
+}

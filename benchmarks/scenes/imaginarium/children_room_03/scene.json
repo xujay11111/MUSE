@@ -1,0 +1,1199 @@
+{
+  "room_type": "bedroom",
+  "room_id": "imaginarium_children_room_03",
+  "layout_mode": "single_room",
+  "source": "imaginarium",
+  "room_envelope": {
+    "bounds_bottom": [
+      [
+        -4.6789,
+        0.0,
+        2.4598
+      ],
+      [
+        0.8555,
+        0.0,
+        2.4598
+      ],
+      [
+        0.8555,
+        0.0,
+        -3.6536
+      ],
+      [
+        -4.6789,
+        0.0,
+        -3.6536
+      ]
+    ],
+    "bounds_top": [
+      [
+        -4.6789,
+        3.95,
+        2.4598
+      ],
+      [
+        0.8555,
+        3.95,
+        2.4598
+      ],
+      [
+        0.8555,
+        3.95,
+        -3.6536
+      ],
+      [
+        -4.6789,
+        3.95,
+        -3.6536
+      ]
+    ]
+  },
+  "floor": {
+    "id": "floor",
+    "polygon": [
+      [
+        -4.6789,
+        0.0,
+        2.4598
+      ],
+      [
+        0.8555,
+        0.0,
+        2.4598
+      ],
+      [
+        0.8555,
+        0.0,
+        -3.6536
+      ],
+      [
+        -4.6789,
+        0.0,
+        -3.6536
+      ]
+    ]
+  },
+  "walls": [
+    {
+      "id": "imaginarium_children_room_03_north",
+      "room_id": "imaginarium_children_room_03",
+      "direction": "north",
+      "segment": [
+        [
+          -4.6789,
+          2.4598
+        ],
+        [
+          0.8555,
+          2.4598
+        ]
+      ],
+      "polygon": [
+        [
+          -4.6789,
+          0.0,
+          2.4598
+        ],
+        [
+          -4.6789,
+          3.95,
+          2.4598
+        ],
+        [
+          0.8555,
+          3.95,
+          2.4598
+        ],
+        [
+          0.8555,
+          0.0,
+          2.4598
+        ]
+      ],
+      "width": 5.5343,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_children_room_03_east",
+      "room_id": "imaginarium_children_room_03",
+      "direction": "east",
+      "segment": [
+        [
+          0.8555,
+          2.4598
+        ],
+        [
+          0.8555,
+          -3.6536
+        ]
+      ],
+      "polygon": [
+        [
+          0.8555,
+          0.0,
+          2.4598
+        ],
+        [
+          0.8555,
+          3.95,
+          2.4598
+        ],
+        [
+          0.8555,
+          3.95,
+          -3.6536
+        ],
+        [
+          0.8555,
+          0.0,
+          -3.6536
+        ]
+      ],
+      "width": 6.1134,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_children_room_03_south",
+      "room_id": "imaginarium_children_room_03",
+      "direction": "south",
+      "segment": [
+        [
+          0.8555,
+          -3.6536
+        ],
+        [
+          -4.6789,
+          -3.6536
+        ]
+      ],
+      "polygon": [
+        [
+          0.8555,
+          0.0,
+          -3.6536
+        ],
+        [
+          0.8555,
+          3.95,
+          -3.6536
+        ],
+        [
+          -4.6789,
+          3.95,
+          -3.6536
+        ],
+        [
+          -4.6789,
+          0.0,
+          -3.6536
+        ]
+      ],
+      "width": 5.5343,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        -1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_children_room_03_west",
+      "room_id": "imaginarium_children_room_03",
+      "direction": "west",
+      "segment": [
+        [
+          -4.6789,
+          -3.6536
+        ],
+        [
+          -4.6789,
+          2.4598
+        ]
+      ],
+      "polygon": [
+        [
+          -4.6789,
+          0.0,
+          -3.6536
+        ],
+        [
+          -4.6789,
+          3.95,
+          -3.6536
+        ],
+        [
+          -4.6789,
+          3.95,
+          2.4598
+        ],
+        [
+          -4.6789,
+          0.0,
+          2.4598
+        ]
+      ],
+      "width": 6.1134,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        -1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    }
+  ],
+  "objects": [
+    {
+      "uid": "obj_1",
+      "category": "alarm clock",
+      "label": "alarm clock",
+      "desc": "A mint green vintage alarm clock with white metal bells and Roman numeral face",
+      "pos": [
+        -4.2846,
+        0.8826,
+        -1.2074
+      ],
+      "size": [
+        0.1317,
+        0.1742,
+        0.0667
+      ],
+      "rot": [
+        0.0,
+        0.547754,
+        0.0,
+        0.83664
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_2"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_2",
+      "category": "desk",
+      "label": "desk",
+      "desc": "A school desk with light wood top, dark gray storage compartment, and adjustable metal legs",
+      "pos": [
+        -4.2897,
+        0.0,
+        -1.4948
+      ],
+      "size": [
+        0.7118,
+        0.8826,
+        0.546
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_3",
+      "category": "wall mounted picture frame",
+      "label": "wall mounted picture frame",
+      "desc": "Rose gold metal frame displaying delicate pink pressed flower artwork",
+      "pos": [
+        -4.174,
+        0.8826,
+        -1.5997
+      ],
+      "size": [
+        0.1147,
+        0.1477,
+        0.1003
+      ],
+      "rot": [
+        0.0,
+        0.470354,
+        0.0,
+        0.882478
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_2"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_4",
+      "category": "small potted plant",
+      "label": "small potted plant",
+      "desc": "Cream calla lilies in a clear glass cylinder vase with green stems",
+      "pos": [
+        -4.4686,
+        0.8826,
+        -1.5917
+      ],
+      "size": [
+        0.1845,
+        0.432,
+        0.181
+      ],
+      "rot": [
+        0.0,
+        0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_2"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_5",
+      "category": "scattered paper",
+      "label": "scattered paper",
+      "desc": "A tilted photograph showing a city skyline at sunset with pink and purple clouds",
+      "pos": [
+        -0.8026,
+        2.179,
+        -3.5925
+      ],
+      "size": [
+        1.3121,
+        0.9193,
+        0.0922
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_6",
+      "category": "portable radio",
+      "label": "portable radio",
+      "desc": "A vintage brown wooden radio with cream front panel and two round knobs",
+      "pos": [
+        -2.4666,
+        1.5554,
+        -3.311
+      ],
+      "size": [
+        0.4041,
+        0.2704,
+        0.1998
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_34"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_7",
+      "category": "single sofa chair",
+      "label": "single sofa chair",
+      "desc": "A curved beige upholstered armchair with modern sculptural design",
+      "pos": [
+        -2.1596,
+        0.0,
+        -0.8596
+      ],
+      "size": [
+        1.0878,
+        0.6849,
+        0.9865
+      ],
+      "rot": [
+        -0.0,
+        0.257503,
+        0.0,
+        0.966277
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_8",
+      "category": "small storage box",
+      "label": "small storage box",
+      "desc": "A red and white plastic cooler box with beige handle",
+      "pos": [
+        -2.4898,
+        1.1255,
+        -3.3527
+      ],
+      "size": [
+        0.3988,
+        0.3964,
+        0.307
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_34"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_9",
+      "category": "packaging box",
+      "label": "packaging box",
+      "desc": "Red Christmas lights packaging box with colorful bulb illustrations",
+      "pos": [
+        -0.4961,
+        0.0034,
+        0.5763
+      ],
+      "size": [
+        0.4818,
+        0.072,
+        0.3026
+      ],
+      "rot": [
+        0.0,
+        0.958509,
+        0.0,
+        -0.285063
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_25"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_10",
+      "category": "children toy",
+      "label": "children toy",
+      "desc": "A brown wooden geometric deer toy with angular body and antlers",
+      "pos": [
+        -2.384,
+        0.0263,
+        1.5902
+      ],
+      "size": [
+        0.6223,
+        1.0223,
+        0.4673
+      ],
+      "rot": [
+        -0.036478,
+        0.504158,
+        -0.005063,
+        0.862826
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_11",
+      "category": "gift box",
+      "label": "gift box",
+      "desc": "Beige gift box with candy cane pattern and pink striped bow",
+      "pos": [
+        -4.379,
+        1.898,
+        -3.2837
+      ],
+      "size": [
+        0.2903,
+        0.3568,
+        0.2892
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_34"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_12",
+      "category": "gift box",
+      "label": "gift box",
+      "desc": "Rectangular gift box with beige snowflake pattern and cream ribbon bow",
+      "pos": [
+        -4.2452,
+        0.388,
+        -3.3613
+      ],
+      "size": [
+        0.6368,
+        0.1661,
+        0.448
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_34"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_13",
+      "category": "gift box",
+      "label": "gift box",
+      "desc": "Cylindrical green gift box with Santa pattern and red ribbon bow",
+      "pos": [
+        -4.0582,
+        1.898,
+        -3.2987
+      ],
+      "size": [
+        0.3088,
+        0.3606,
+        0.311
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_34"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_14",
+      "category": "gift box",
+      "label": "gift box",
+      "desc": "Round red gift box with green plaid pattern and satin bow",
+      "pos": [
+        -4.204,
+        2.3846,
+        -3.3036
+      ],
+      "size": [
+        0.472,
+        0.2769,
+        0.4709
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_34"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_15",
+      "category": "children toy",
+      "label": "children toy",
+      "desc": "A white snowman toy with gray hat, green striped scarf, orange earmuffs and candy cane",
+      "pos": [
+        -1.1403,
+        0.0034,
+        -0.1193
+      ],
+      "size": [
+        0.1285,
+        0.269,
+        0.1286
+      ],
+      "rot": [
+        -0.0,
+        0.030751,
+        0.0,
+        0.999527
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_25"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_16",
+      "category": "cardboard box",
+      "label": "cardboard box",
+      "desc": "A brown cardboard box secured with white packing straps",
+      "pos": [
+        -2.4183,
+        0.6824,
+        -3.2771
+      ],
+      "size": [
+        0.5425,
+        0.2368,
+        0.3122
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_34"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_17",
+      "category": "backrest chair",
+      "label": "backrest chair",
+      "desc": "A gray metal-frame stackable chair with textured fabric seat and backrest",
+      "pos": [
+        -3.5565,
+        0.0,
+        -1.2999
+      ],
+      "size": [
+        0.6709,
+        1.05,
+        0.665
+      ],
+      "rot": [
+        -0.0,
+        -0.402959,
+        -0.0,
+        0.915218
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_18",
+      "category": "suitcase",
+      "label": "suitcase",
+      "desc": "Olive green vintage suitcase with travel stickers and worn leather handle",
+      "pos": [
+        -2.733,
+        2.2057,
+        -3.3297
+      ],
+      "size": [
+        0.6938,
+        0.5679,
+        0.2392
+      ],
+      "rot": [
+        0.707107,
+        0.0,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_34"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_19",
+      "category": "children toy",
+      "label": "children toy",
+      "desc": "Natural wooden building blocks in geometric shapes with arched and stepped designs",
+      "pos": [
+        -1.8513,
+        0.0037,
+        1.0187
+      ],
+      "size": [
+        0.2428,
+        0.1742,
+        0.2125
+      ],
+      "rot": [
+        -0.048617,
+        0.998303,
+        0.032031,
+        0.00156
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_25"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_20",
+      "category": "children toy",
+      "label": "children toy",
+      "desc": "Natural wooden building blocks in geometric shapes with arched and stepped designs",
+      "pos": [
+        -1.5037,
+        0.0,
+        0.888
+      ],
+      "size": [
+        0.2428,
+        0.1742,
+        0.2125
+      ],
+      "rot": [
+        -0.050777,
+        0.45697,
+        -0.028483,
+        0.887575
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_25"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_21",
+      "category": "children toy",
+      "label": "children toy",
+      "desc": "Natural wood building blocks in various geometric shapes stacked together",
+      "pos": [
+        0.0753,
+        0.0034,
+        0.9934
+      ],
+      "size": [
+        0.2245,
+        0.2421,
+        0.2174
+      ],
+      "rot": [
+        0.0,
+        0.930928,
+        0.0,
+        0.365203
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_25"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_22",
+      "category": "children toy",
+      "label": "children toy",
+      "desc": "Rainbow colored wooden xylophone with seven pastel bars",
+      "pos": [
+        -1.3073,
+        0.0,
+        0.2454
+      ],
+      "size": [
+        0.2881,
+        0.0132,
+        0.0783
+      ],
+      "rot": [
+        -0.002459,
+        0.894503,
+        -0.001209,
+        0.447053
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_25"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_23",
+      "category": "toy car",
+      "label": "toy car",
+      "desc": "A wooden toy car with curved roof and cut-out windows",
+      "pos": [
+        -0.9376,
+        0.0034,
+        1.1503
+      ],
+      "size": [
+        0.2187,
+        0.0873,
+        0.0757
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_25"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_24",
+      "category": "gaming speaker",
+      "label": "gaming speaker",
+      "desc": "A dark gray speaker with white dual-cone drivers and front control panel",
+      "pos": [
+        -2.1666,
+        1.1255,
+        -3.2834
+      ],
+      "size": [
+        0.1397,
+        0.2396,
+        0.1779
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_34"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_25",
+      "category": "carpet",
+      "label": "carpet",
+      "desc": "Traditional Persian-style carpet with black and beige medallion pattern",
+      "pos": [
+        -0.9453,
+        0.0,
+        0.425
+      ],
+      "size": [
+        2.5515,
+        0.01,
+        1.8414
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_26",
+      "category": "suitcase",
+      "label": "suitcase",
+      "desc": "Vintage brown leather suitcase with travel stickers and metal corners",
+      "pos": [
+        -3.5543,
+        2.6237,
+        -3.2778
+      ],
+      "size": [
+        0.6617,
+        0.2444,
+        0.5483
+      ],
+      "rot": [
+        -0.00068,
+        -0.0,
+        -1.3e-05,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_31"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_27",
+      "category": "wall mounted picture frame",
+      "label": "wall mounted picture frame",
+      "desc": "Dark framed photograph of purple lightning striking over a city skyline at night",
+      "pos": [
+        -4.6569,
+        1.3021,
+        -1.9922
+      ],
+      "size": [
+        0.5999,
+        0.8485,
+        0.0299
+      ],
+      "rot": [
+        0.0,
+        0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_28",
+      "category": "office cardboard box",
+      "label": "office cardboard box",
+      "desc": "A brown cardboard office box with recycling symbol and blue label area",
+      "pos": [
+        -2.4274,
+        1.9767,
+        -3.3188
+      ],
+      "size": [
+        0.4686,
+        0.2486,
+        0.3378
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_34"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_29",
+      "category": "guitar",
+      "label": "guitar",
+      "desc": "A brown classical acoustic guitar with nylon strings and round sound hole",
+      "pos": [
+        -4.2914,
+        0.7439,
+        -3.3511
+      ],
+      "size": [
+        0.3827,
+        1.0572,
+        0.0934
+      ],
+      "rot": [
+        -0.144581,
+        0.0,
+        0.0,
+        0.989493
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_34"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_30",
+      "category": "floor lamp",
+      "label": "floor lamp",
+      "desc": "A vintage bronze floor lamp with curved gooseneck arm and bell-shaped shade",
+      "pos": [
+        -4.2342,
+        0.0,
+        -0.4912
+      ],
+      "size": [
+        0.5492,
+        1.9355,
+        0.4099
+      ],
+      "rot": [
+        0.0,
+        0.947528,
+        0.0,
+        -0.319673
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_31",
+      "category": "suitcase",
+      "label": "suitcase",
+      "desc": "Worn brown leather vintage suitcase with metal latches",
+      "pos": [
+        -3.5085,
+        2.3923,
+        -3.2606
+      ],
+      "size": [
+        0.7534,
+        0.2345,
+        0.563
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_34"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_32",
+      "category": "bunk bed",
+      "label": "bunk bed",
+      "desc": "Blue bunk bed with integrated staircase, safety railings, and gray bedding",
+      "pos": [
+        -0.5756,
+        0.0,
+        -2.3618
+      ],
+      "size": [
+        2.7021,
+        2.233,
+        2.5835
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_33",
+      "category": "chandelier",
+      "label": "chandelier",
+      "desc": "A pendant lamp with layered wooden petal shade in warm tones",
+      "pos": [
+        -1.6654,
+        2.6421,
+        -0.2253
+      ],
+      "size": [
+        0.3902,
+        0.8703,
+        0.3922
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        -0.0,
+        -0.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_34",
+      "category": "wardrobe",
+      "label": "wardrobe",
+      "desc": "A large dark gray wardrobe with central sliding doors, open shelving, and multiple drawers",
+      "pos": [
+        -3.312,
+        0.0,
+        -3.2917
+      ],
+      "size": [
+        2.5321,
+        2.3846,
+        0.6176
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_35",
+      "category": "beach ball",
+      "label": "beach ball",
+      "desc": "A blue and gray striped beach ball with vertical panels",
+      "pos": [
+        -0.173,
+        0.0,
+        -0.8797
+      ],
+      "size": [
+        0.5775,
+        0.5996,
+        0.5775
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    }
+  ],
+  "scene_complexity": "S2_medium"
+}

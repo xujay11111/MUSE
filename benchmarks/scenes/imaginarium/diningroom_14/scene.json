@@ -1,0 +1,925 @@
+{
+  "room_type": "dining_room",
+  "room_id": "imaginarium_diningroom_14",
+  "layout_mode": "single_room",
+  "source": "imaginarium",
+  "room_envelope": {
+    "bounds_bottom": [
+      [
+        -2.9838,
+        0.0,
+        0.3399
+      ],
+      [
+        1.8004,
+        0.0,
+        0.3399
+      ],
+      [
+        1.8004,
+        0.0,
+        -3.3101
+      ],
+      [
+        -2.9838,
+        0.0,
+        -3.3101
+      ]
+    ],
+    "bounds_top": [
+      [
+        -2.9838,
+        3.95,
+        0.3399
+      ],
+      [
+        1.8004,
+        3.95,
+        0.3399
+      ],
+      [
+        1.8004,
+        3.95,
+        -3.3101
+      ],
+      [
+        -2.9838,
+        3.95,
+        -3.3101
+      ]
+    ]
+  },
+  "floor": {
+    "id": "floor",
+    "polygon": [
+      [
+        -2.9838,
+        0.0,
+        0.3399
+      ],
+      [
+        1.8004,
+        0.0,
+        0.3399
+      ],
+      [
+        1.8004,
+        0.0,
+        -3.3101
+      ],
+      [
+        -2.9838,
+        0.0,
+        -3.3101
+      ]
+    ]
+  },
+  "walls": [
+    {
+      "id": "imaginarium_diningroom_14_north",
+      "room_id": "imaginarium_diningroom_14",
+      "direction": "north",
+      "segment": [
+        [
+          -2.9838,
+          0.3399
+        ],
+        [
+          1.8004,
+          0.3399
+        ]
+      ],
+      "polygon": [
+        [
+          -2.9838,
+          0.0,
+          0.3399
+        ],
+        [
+          -2.9838,
+          3.95,
+          0.3399
+        ],
+        [
+          1.8004,
+          3.95,
+          0.3399
+        ],
+        [
+          1.8004,
+          0.0,
+          0.3399
+        ]
+      ],
+      "width": 4.7842,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_diningroom_14_east",
+      "room_id": "imaginarium_diningroom_14",
+      "direction": "east",
+      "segment": [
+        [
+          1.8004,
+          0.3399
+        ],
+        [
+          1.8004,
+          -3.3101
+        ]
+      ],
+      "polygon": [
+        [
+          1.8004,
+          0.0,
+          0.3399
+        ],
+        [
+          1.8004,
+          3.95,
+          0.3399
+        ],
+        [
+          1.8004,
+          3.95,
+          -3.3101
+        ],
+        [
+          1.8004,
+          0.0,
+          -3.3101
+        ]
+      ],
+      "width": 3.65,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_diningroom_14_south",
+      "room_id": "imaginarium_diningroom_14",
+      "direction": "south",
+      "segment": [
+        [
+          1.8004,
+          -3.3101
+        ],
+        [
+          -2.9838,
+          -3.3101
+        ]
+      ],
+      "polygon": [
+        [
+          1.8004,
+          0.0,
+          -3.3101
+        ],
+        [
+          1.8004,
+          3.95,
+          -3.3101
+        ],
+        [
+          -2.9838,
+          3.95,
+          -3.3101
+        ],
+        [
+          -2.9838,
+          0.0,
+          -3.3101
+        ]
+      ],
+      "width": 4.7842,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        -1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_diningroom_14_west",
+      "room_id": "imaginarium_diningroom_14",
+      "direction": "west",
+      "segment": [
+        [
+          -2.9838,
+          -3.3101
+        ],
+        [
+          -2.9838,
+          0.3399
+        ]
+      ],
+      "polygon": [
+        [
+          -2.9838,
+          0.0,
+          -3.3101
+        ],
+        [
+          -2.9838,
+          3.95,
+          -3.3101
+        ],
+        [
+          -2.9838,
+          3.95,
+          0.3399
+        ],
+        [
+          -2.9838,
+          0.0,
+          0.3399
+        ]
+      ],
+      "width": 3.65,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        -1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    }
+  ],
+  "objects": [
+    {
+      "uid": "obj_1",
+      "category": "frying pan",
+      "label": "frying pan",
+      "desc": "A copper-toned metal frying pan with wooden handle and brass rivets",
+      "pos": [
+        -0.4679,
+        0.7656,
+        -1.3646
+      ],
+      "size": [
+        0.4497,
+        0.0525,
+        0.1913
+      ],
+      "rot": [
+        -0.0,
+        -0.378406,
+        -0.0,
+        0.92564
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_9"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_2",
+      "category": "kitchen pot",
+      "label": "kitchen pot",
+      "desc": "A round ceramic pot with textured beige finish and dark wooden knob lid",
+      "pos": [
+        0.261,
+        0.7513,
+        -1.5105
+      ],
+      "size": [
+        0.3019,
+        0.2909,
+        0.3017
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_9"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_3",
+      "category": "vase",
+      "label": "vase",
+      "desc": "A tall tapered white marble vase with natural veining",
+      "pos": [
+        -2.4914,
+        0.3794,
+        -2.048
+      ],
+      "size": [
+        0.1122,
+        0.4144,
+        0.1122
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_14"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_4",
+      "category": "vase",
+      "label": "vase",
+      "desc": "A textured white ceramic vase with narrow neck and side loop handle",
+      "pos": [
+        -2.5258,
+        0.3794,
+        -1.8587
+      ],
+      "size": [
+        0.1811,
+        0.3419,
+        0.1811
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_14"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_5",
+      "category": "desktop ornament",
+      "label": "desktop ornament",
+      "desc": "A bronze-finish lion head sculpture with flowing mane on square base",
+      "pos": [
+        -2.6763,
+        0.3552,
+        -3.0597
+      ],
+      "size": [
+        0.4028,
+        0.5479,
+        0.2594
+      ],
+      "rot": [
+        -0.0,
+        0.430822,
+        -0.0,
+        0.902437
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_14"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_6",
+      "category": "large potted plant",
+      "label": "large potted plant",
+      "desc": "A golden-brown palm plant with feathery fronds in white ribbed pot",
+      "pos": [
+        -1.8527,
+        0.0,
+        -0.7334
+      ],
+      "size": [
+        1.1791,
+        1.4006,
+        1.2604
+      ],
+      "rot": [
+        0.0,
+        0.68738,
+        -0.0,
+        0.726298
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_7",
+      "category": "portable radio",
+      "label": "portable radio",
+      "desc": "A vintage brown wooden radio with cream front panel and two round knobs",
+      "pos": [
+        -2.6017,
+        0.3794,
+        -2.5138
+      ],
+      "size": [
+        0.4041,
+        0.2704,
+        0.1998
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_14"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_8",
+      "category": "fruit basket",
+      "label": "fruit basket",
+      "desc": "White perforated ceramic fruit bowl filled with assorted fresh fruits",
+      "pos": [
+        -0.0282,
+        0.7755,
+        -1.5073
+      ],
+      "size": [
+        0.2406,
+        0.1299,
+        0.2285
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_9"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_9",
+      "category": "carpet",
+      "label": "carpet",
+      "desc": "A rectangular woven carpet in natural brown tones with textured fabric surface",
+      "pos": [
+        -0.09,
+        0.7444,
+        -1.5019
+      ],
+      "size": [
+        1.4704,
+        0.0267,
+        0.4738
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_21"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_10",
+      "category": "wall mounted picture frame",
+      "label": "wall mounted picture frame",
+      "desc": "Dark gray framed photograph showing figures in an interior scene with white matting",
+      "pos": [
+        -2.8101,
+        0.9993,
+        -2.195
+      ],
+      "size": [
+        0.4626,
+        0.8025,
+        0.0299
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_11",
+      "category": "wall mounted picture frame",
+      "label": "wall mounted picture frame",
+      "desc": "Tall narrow gray-framed black and white photograph of shipwreck on rocky shore",
+      "pos": [
+        -1.7651,
+        0.8783,
+        -3.2992
+      ],
+      "size": [
+        0.3998,
+        0.9371,
+        0.014
+      ],
+      "rot": [
+        3.9e-05,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_12",
+      "category": "picture frame",
+      "label": "picture frame",
+      "desc": "a frame b",
+      "pos": [
+        -1.0302,
+        0.8783,
+        -3.296
+      ],
+      "size": [
+        0.4318,
+        0.9371,
+        0.014
+      ],
+      "rot": [
+        3.9e-05,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_13",
+      "category": "picture frame",
+      "label": "picture frame",
+      "desc": "a frame b",
+      "pos": [
+        -0.2641,
+        0.8783,
+        -3.2966
+      ],
+      "size": [
+        0.4318,
+        0.9371,
+        0.014
+      ],
+      "rot": [
+        3.9e-05,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_14",
+      "category": "tv cabinet",
+      "label": "tv cabinet",
+      "desc": "A long modular gray TV cabinet with wooden top and multiple compartments",
+      "pos": [
+        -2.4839,
+        0.0,
+        -1.7091
+      ],
+      "size": [
+        3.0863,
+        0.6065,
+        0.6796
+      ],
+      "rot": [
+        0.0,
+        0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_15",
+      "category": "backrest chair",
+      "label": "backrest chair",
+      "desc": "Modern black upholstered chair with curved backrest and wooden legs",
+      "pos": [
+        -1.3396,
+        0.0,
+        -1.8192
+      ],
+      "size": [
+        0.7003,
+        0.8006,
+        0.5347
+      ],
+      "rot": [
+        0.0,
+        0.635388,
+        -0.0,
+        0.772193
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_16",
+      "category": "backrest chair",
+      "label": "backrest chair",
+      "desc": "Modern black upholstered chair with curved backrest and wooden legs",
+      "pos": [
+        1.0544,
+        0.0,
+        -1.5401
+      ],
+      "size": [
+        0.7003,
+        0.8006,
+        0.5347
+      ],
+      "rot": [
+        0.0,
+        -0.736436,
+        -0.0,
+        0.676508
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_17",
+      "category": "backrest chair",
+      "label": "backrest chair",
+      "desc": "Modern black upholstered chair with curved backrest and wooden legs",
+      "pos": [
+        -0.6425,
+        0.0,
+        -2.4341
+      ],
+      "size": [
+        0.7003,
+        0.8006,
+        0.5347
+      ],
+      "rot": [
+        0.0,
+        0.069928,
+        -0.0,
+        0.997552
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_18",
+      "category": "backrest chair",
+      "label": "backrest chair",
+      "desc": "Modern black upholstered chair with curved backrest and wooden legs",
+      "pos": [
+        0.1882,
+        0.0,
+        -0.7494
+      ],
+      "size": [
+        0.7003,
+        0.8006,
+        0.5347
+      ],
+      "rot": [
+        0.0,
+        0.982805,
+        -0.0,
+        -0.184647
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_19",
+      "category": "backrest chair",
+      "label": "backrest chair",
+      "desc": "Modern black upholstered chair with curved backrest and wooden legs",
+      "pos": [
+        0.2369,
+        0.0,
+        -2.4341
+      ],
+      "size": [
+        0.7003,
+        0.8006,
+        0.5347
+      ],
+      "rot": [
+        0.0,
+        0.069928,
+        -0.0,
+        0.997552
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_20",
+      "category": "backrest chair",
+      "label": "backrest chair",
+      "desc": "Modern black upholstered chair with curved backrest and wooden legs",
+      "pos": [
+        -0.6093,
+        0.0,
+        -0.7494
+      ],
+      "size": [
+        0.7003,
+        0.8006,
+        0.5347
+      ],
+      "rot": [
+        0.0,
+        0.998752,
+        -0.0,
+        0.049952
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_21",
+      "category": "conference table",
+      "label": "conference table",
+      "desc": "Dark walnut tabletop with black fluted metal pedestal legs",
+      "pos": [
+        -0.0879,
+        0.0,
+        -1.5241
+      ],
+      "size": [
+        1.7506,
+        0.751,
+        1.0342
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_22",
+      "category": "chandelier",
+      "label": "chandelier",
+      "desc": "Black metal cage pendant light with cylindrical cage design",
+      "pos": [
+        0.3931,
+        1.7578,
+        -1.4046
+      ],
+      "size": [
+        0.1612,
+        0.7756,
+        0.1612
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_23",
+      "category": "chandelier",
+      "label": "chandelier",
+      "desc": "Black metal cage pendant light with cylindrical cage design",
+      "pos": [
+        -0.2965,
+        1.7578,
+        -1.4046
+      ],
+      "size": [
+        0.1612,
+        0.7756,
+        0.1612
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_24",
+      "category": "candlestick holder",
+      "label": "candlestick holder",
+      "desc": "A bronze three-arm candelabra with striped decorative spheres and tapered candles",
+      "pos": [
+        -0.274,
+        0.7521,
+        -1.5136
+      ],
+      "size": [
+        0.2186,
+        0.397,
+        0.085
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_9"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_25",
+      "category": "floor lamp",
+      "label": "floor lamp",
+      "desc": "A modern tripod floor lamp with gray fabric drum shade and brown wooden legs",
+      "pos": [
+        0.5948,
+        0.0,
+        -2.8958
+      ],
+      "size": [
+        0.5842,
+        1.5419,
+        0.5842
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    }
+  ],
+  "scene_complexity": "S1_simple"
+}

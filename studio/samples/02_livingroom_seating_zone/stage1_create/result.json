@@ -1,0 +1,901 @@
+{
+  "case": "02_livingroom_seating_zone",
+  "stage": "stage1_create",
+  "mode": "offline_sample",
+  "result": {
+    "user_request": "Create a modern living room with one walnut coffee table in front of the sofa and an accent armchair. Keep the sofa fixed and do not add a TV.",
+    "design_brief": {
+      "original_request": "Create a modern living room with one walnut coffee table in front of the sofa and an accent armchair. Keep the sofa fixed and do not add a TV.",
+      "room_type": "livingroom",
+      "requirements": [
+        {
+          "id": "req_1",
+          "type": "hard",
+          "text": "keep modern 3-seat sofa fixed",
+          "priority": 0
+        },
+        {
+          "id": "req_2",
+          "type": "hard",
+          "text": "place walnut coffee table in front of the sofa",
+          "priority": 1
+        },
+        {
+          "id": "req_3",
+          "type": "hard",
+          "text": "add one accent lounge armchair",
+          "priority": 1
+        },
+        {
+          "id": "req_4",
+          "type": "hard",
+          "text": "forbid TV in the living room",
+          "priority": 1
+        }
+      ]
+    },
+    "initial_scene": {
+      "room_type": "livingroom",
+      "room_envelope": {
+        "bounds_bottom": [
+          [
+            3.2,
+            0.0,
+            2.8
+          ],
+          [
+            3.2,
+            0.0,
+            -2.8
+          ],
+          [
+            -3.2,
+            0.0,
+            -2.8
+          ],
+          [
+            -3.2,
+            0.0,
+            2.8
+          ]
+        ],
+        "bounds_top": [
+          [
+            3.2,
+            2.8,
+            2.8
+          ],
+          [
+            3.2,
+            2.8,
+            -2.8
+          ],
+          [
+            -3.2,
+            2.8,
+            -2.8
+          ],
+          [
+            -3.2,
+            2.8,
+            2.8
+          ]
+        ]
+      },
+      "objects": [
+        {
+          "uid": "sofa_1",
+          "desc": "modern 3-seat sofa",
+          "size": [
+            2.2,
+            0.88,
+            0.95
+          ],
+          "pos": [
+            0.0,
+            0.0,
+            -1.35
+          ],
+          "rot": [
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    "final_scene": {
+      "room_type": "livingroom",
+      "room_envelope": {
+        "bounds_bottom": [
+          [
+            3.2,
+            0.0,
+            2.8
+          ],
+          [
+            3.2,
+            0.0,
+            -2.8
+          ],
+          [
+            -3.2,
+            0.0,
+            -2.8
+          ],
+          [
+            -3.2,
+            0.0,
+            2.8
+          ]
+        ],
+        "bounds_top": [
+          [
+            3.2,
+            2.8,
+            2.8
+          ],
+          [
+            3.2,
+            2.8,
+            -2.8
+          ],
+          [
+            -3.2,
+            2.8,
+            -2.8
+          ],
+          [
+            -3.2,
+            2.8,
+            2.8
+          ]
+        ]
+      },
+      "objects": [
+        {
+          "uid": "sofa_1",
+          "desc": "modern 3-seat sofa",
+          "size": [
+            2.2,
+            0.88,
+            0.95
+          ],
+          "pos": [
+            0.0,
+            0.0,
+            -1.35
+          ],
+          "rot": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "uid": "coffee_table_1",
+          "desc": "walnut coffee table",
+          "size": [
+            1.2,
+            0.42,
+            0.65
+          ],
+          "pos": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rot": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "uid": "armchair_1",
+          "desc": "accent lounge armchair",
+          "size": [
+            0.85,
+            0.82,
+            0.85
+          ],
+          "pos": [
+            -1.65,
+            0.0,
+            0.25
+          ],
+          "rot": [
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    "turns": [
+      {
+        "turn_index": 1,
+        "planner_tool_calls": [
+          {
+            "tool": "add_object",
+            "arguments": {
+              "desc": "walnut coffee table",
+              "pos": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "size": [
+                1.2,
+                0.42,
+                0.65
+              ]
+            }
+          }
+        ],
+        "executor_run_result": {
+          "resolved_scene": {
+            "room_type": "livingroom",
+            "room_envelope": {
+              "bounds_bottom": [
+                [
+                  3.2,
+                  0.0,
+                  2.8
+                ],
+                [
+                  3.2,
+                  0.0,
+                  -2.8
+                ],
+                [
+                  -3.2,
+                  0.0,
+                  -2.8
+                ],
+                [
+                  -3.2,
+                  0.0,
+                  2.8
+                ]
+              ],
+              "bounds_top": [
+                [
+                  3.2,
+                  2.8,
+                  2.8
+                ],
+                [
+                  3.2,
+                  2.8,
+                  -2.8
+                ],
+                [
+                  -3.2,
+                  2.8,
+                  -2.8
+                ],
+                [
+                  -3.2,
+                  2.8,
+                  2.8
+                ]
+              ]
+            },
+            "objects": [
+              {
+                "uid": "sofa_1",
+                "desc": "modern 3-seat sofa",
+                "size": [
+                  2.2,
+                  0.88,
+                  0.95
+                ],
+                "pos": [
+                  0.0,
+                  0.0,
+                  -1.35
+                ],
+                "rot": [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              },
+              {
+                "uid": "coffee_table_1",
+                "desc": "walnut coffee table",
+                "size": [
+                  1.2,
+                  0.42,
+                  0.65
+                ],
+                "pos": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rot": [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              }
+            ]
+          },
+          "changed_ids": [
+            "coffee_table_1"
+          ],
+          "status": "success"
+        },
+        "feedback": {
+          "requirement_status": [
+            {
+              "id": "req_1",
+              "status": "satisfied",
+              "reason": "verified by hard requirement verifier"
+            },
+            {
+              "id": "req_2",
+              "status": "satisfied",
+              "reason": "verified by hard requirement verifier"
+            },
+            {
+              "id": "req_3",
+              "status": "unsatisfied",
+              "reason": "remaining requirement"
+            },
+            {
+              "id": "req_4",
+              "status": "satisfied",
+              "reason": "verified by hard requirement verifier"
+            }
+          ],
+          "issues": [
+            {
+              "id": "issue_req_3",
+              "category": "count",
+              "severity": "high",
+              "requirement_id": "req_3",
+              "message": "accent armchair is missing"
+            }
+          ],
+          "suggested_next_focus_requirement_id": "req_3",
+          "should_terminate": false,
+          "terminate_reason": ""
+        },
+        "working_memory_before": {
+          "turn_index": 0,
+          "current_focus_requirement_id": "req_2",
+          "completed_requirement_ids": [
+            "req_1",
+            "req_4"
+          ],
+          "pending_requirement_ids": [
+            "req_2",
+            "req_3"
+          ],
+          "protected_ids": [
+            "sofa_1"
+          ],
+          "transform_protected_ids": [
+            "sofa_1"
+          ],
+          "target_ids": [],
+          "recent_actions": [],
+          "scene_summary": {
+            "anchor_objects": [
+              "sofa_1"
+            ],
+            "summary": [
+              "sofa_1 protected in working memory"
+            ]
+          },
+          "active_issues": [
+            {
+              "id": "issue_req_2",
+              "category": "count",
+              "severity": "high",
+              "requirement_id": "req_2",
+              "message": "coffee table is missing"
+            },
+            {
+              "id": "issue_req_3",
+              "category": "count",
+              "severity": "high",
+              "requirement_id": "req_3",
+              "message": "accent armchair is missing"
+            }
+          ]
+        },
+        "working_memory_after": {
+          "turn_index": 1,
+          "current_focus_requirement_id": "req_3",
+          "completed_requirement_ids": [
+            "req_1",
+            "req_2",
+            "req_4"
+          ],
+          "pending_requirement_ids": [
+            "req_3"
+          ],
+          "protected_ids": [
+            "sofa_1"
+          ],
+          "transform_protected_ids": [
+            "sofa_1"
+          ],
+          "target_ids": [
+            "coffee_table_1"
+          ],
+          "recent_actions": [
+            {
+              "turn_index": 1,
+              "action": "add_object x1 (coffee_table_1)",
+              "changed_ids": [
+                "coffee_table_1"
+              ],
+              "result": "success",
+              "tool_names": [
+                "add_object"
+              ],
+              "focus_requirement_id": "req_2",
+              "focus_status_after": "satisfied"
+            }
+          ],
+          "scene_summary": {
+            "anchor_objects": [
+              "sofa_1",
+              "coffee_table_1"
+            ],
+            "summary": [
+              "Placed coffee_table_1 centered in front of protected sofa_1."
+            ]
+          },
+          "active_issues": [
+            {
+              "id": "issue_req_3",
+              "category": "count",
+              "severity": "high",
+              "requirement_id": "req_3",
+              "message": "accent armchair is missing"
+            }
+          ]
+        }
+      },
+      {
+        "turn_index": 2,
+        "planner_tool_calls": [
+          {
+            "tool": "add_object",
+            "arguments": {
+              "desc": "accent lounge armchair",
+              "pos": [
+                -1.65,
+                0.0,
+                0.25
+              ],
+              "size": [
+                0.85,
+                0.82,
+                0.85
+              ]
+            }
+          }
+        ],
+        "executor_run_result": {
+          "resolved_scene": {
+            "room_type": "livingroom",
+            "room_envelope": {
+              "bounds_bottom": [
+                [
+                  3.2,
+                  0.0,
+                  2.8
+                ],
+                [
+                  3.2,
+                  0.0,
+                  -2.8
+                ],
+                [
+                  -3.2,
+                  0.0,
+                  -2.8
+                ],
+                [
+                  -3.2,
+                  0.0,
+                  2.8
+                ]
+              ],
+              "bounds_top": [
+                [
+                  3.2,
+                  2.8,
+                  2.8
+                ],
+                [
+                  3.2,
+                  2.8,
+                  -2.8
+                ],
+                [
+                  -3.2,
+                  2.8,
+                  -2.8
+                ],
+                [
+                  -3.2,
+                  2.8,
+                  2.8
+                ]
+              ]
+            },
+            "objects": [
+              {
+                "uid": "sofa_1",
+                "desc": "modern 3-seat sofa",
+                "size": [
+                  2.2,
+                  0.88,
+                  0.95
+                ],
+                "pos": [
+                  0.0,
+                  0.0,
+                  -1.35
+                ],
+                "rot": [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              },
+              {
+                "uid": "coffee_table_1",
+                "desc": "walnut coffee table",
+                "size": [
+                  1.2,
+                  0.42,
+                  0.65
+                ],
+                "pos": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rot": [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              },
+              {
+                "uid": "armchair_1",
+                "desc": "accent lounge armchair",
+                "size": [
+                  0.85,
+                  0.82,
+                  0.85
+                ],
+                "pos": [
+                  -1.65,
+                  0.0,
+                  0.25
+                ],
+                "rot": [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              }
+            ]
+          },
+          "changed_ids": [
+            "armchair_1"
+          ],
+          "status": "success"
+        },
+        "feedback": {
+          "requirement_status": [
+            {
+              "id": "req_1",
+              "status": "satisfied",
+              "reason": "verified by hard requirement verifier"
+            },
+            {
+              "id": "req_2",
+              "status": "satisfied",
+              "reason": "verified by hard requirement verifier"
+            },
+            {
+              "id": "req_3",
+              "status": "satisfied",
+              "reason": "verified by hard requirement verifier"
+            },
+            {
+              "id": "req_4",
+              "status": "satisfied",
+              "reason": "verified by hard requirement verifier"
+            }
+          ],
+          "issues": [],
+          "suggested_next_focus_requirement_id": "",
+          "should_terminate": true,
+          "terminate_reason": "All primary requirements are satisfied."
+        },
+        "working_memory_before": {
+          "turn_index": 1,
+          "current_focus_requirement_id": "req_3",
+          "completed_requirement_ids": [
+            "req_1",
+            "req_2",
+            "req_4"
+          ],
+          "pending_requirement_ids": [
+            "req_3"
+          ],
+          "protected_ids": [
+            "sofa_1"
+          ],
+          "transform_protected_ids": [
+            "sofa_1"
+          ],
+          "target_ids": [
+            "coffee_table_1"
+          ],
+          "recent_actions": [
+            {
+              "turn_index": 1,
+              "action": "add_object x1 (coffee_table_1)",
+              "changed_ids": [
+                "coffee_table_1"
+              ],
+              "result": "success",
+              "tool_names": [
+                "add_object"
+              ],
+              "focus_requirement_id": "req_2",
+              "focus_status_after": "satisfied"
+            }
+          ],
+          "scene_summary": {
+            "anchor_objects": [
+              "sofa_1",
+              "coffee_table_1"
+            ],
+            "summary": [
+              "Placed coffee_table_1 centered in front of protected sofa_1."
+            ]
+          },
+          "active_issues": [
+            {
+              "id": "issue_req_3",
+              "category": "count",
+              "severity": "high",
+              "requirement_id": "req_3",
+              "message": "accent armchair is missing"
+            }
+          ]
+        },
+        "working_memory_after": {
+          "turn_index": 2,
+          "current_focus_requirement_id": "",
+          "completed_requirement_ids": [
+            "req_1",
+            "req_2",
+            "req_3",
+            "req_4"
+          ],
+          "pending_requirement_ids": [],
+          "protected_ids": [
+            "sofa_1"
+          ],
+          "transform_protected_ids": [
+            "sofa_1"
+          ],
+          "target_ids": [
+            "armchair_1"
+          ],
+          "recent_actions": [
+            {
+              "turn_index": 2,
+              "action": "add_object x1 (armchair_1)",
+              "changed_ids": [
+                "armchair_1"
+              ],
+              "result": "success",
+              "tool_names": [
+                "add_object"
+              ],
+              "focus_requirement_id": "req_3",
+              "focus_status_after": "satisfied"
+            }
+          ],
+          "scene_summary": {
+            "anchor_objects": [
+              "sofa_1",
+              "armchair_1"
+            ],
+            "summary": [
+              "Added armchair_1 on the left side with collision-free clearance."
+            ]
+          },
+          "active_issues": []
+        }
+      }
+    ],
+    "status": "completed",
+    "stop_reason": "All primary requirements are satisfied.",
+    "initial_feedback": {
+      "requirement_status": [
+        {
+          "id": "req_1",
+          "status": "satisfied",
+          "reason": "already satisfied in initial scene"
+        },
+        {
+          "id": "req_2",
+          "status": "unsatisfied",
+          "reason": "pending execution"
+        },
+        {
+          "id": "req_3",
+          "status": "unsatisfied",
+          "reason": "pending execution"
+        },
+        {
+          "id": "req_4",
+          "status": "satisfied",
+          "reason": "already satisfied in initial scene"
+        }
+      ],
+      "issues": [
+        {
+          "id": "issue_req_2",
+          "category": "count",
+          "severity": "high",
+          "requirement_id": "req_2",
+          "message": "coffee table is missing"
+        },
+        {
+          "id": "issue_req_3",
+          "category": "count",
+          "severity": "high",
+          "requirement_id": "req_3",
+          "message": "accent armchair is missing"
+        }
+      ],
+      "suggested_next_focus_requirement_id": "req_2",
+      "should_terminate": false,
+      "terminate_reason": ""
+    },
+    "final_feedback": {
+      "requirement_status": [
+        {
+          "id": "req_1",
+          "status": "satisfied",
+          "reason": "verified by hard requirement verifier"
+        },
+        {
+          "id": "req_2",
+          "status": "satisfied",
+          "reason": "verified by hard requirement verifier"
+        },
+        {
+          "id": "req_3",
+          "status": "satisfied",
+          "reason": "verified by hard requirement verifier"
+        },
+        {
+          "id": "req_4",
+          "status": "satisfied",
+          "reason": "verified by hard requirement verifier"
+        }
+      ],
+      "issues": [],
+      "suggested_next_focus_requirement_id": "",
+      "should_terminate": true,
+      "terminate_reason": "All primary requirements are satisfied."
+    },
+    "initial_working_memory": {
+      "turn_index": 0,
+      "current_focus_requirement_id": "req_2",
+      "completed_requirement_ids": [
+        "req_1",
+        "req_4"
+      ],
+      "pending_requirement_ids": [
+        "req_2",
+        "req_3"
+      ],
+      "protected_ids": [
+        "sofa_1"
+      ],
+      "transform_protected_ids": [
+        "sofa_1"
+      ],
+      "target_ids": [],
+      "recent_actions": [],
+      "scene_summary": {
+        "anchor_objects": [
+          "sofa_1"
+        ],
+        "summary": [
+          "sofa_1 protected in working memory"
+        ]
+      },
+      "active_issues": [
+        {
+          "id": "issue_req_2",
+          "category": "count",
+          "severity": "high",
+          "requirement_id": "req_2",
+          "message": "coffee table is missing"
+        },
+        {
+          "id": "issue_req_3",
+          "category": "count",
+          "severity": "high",
+          "requirement_id": "req_3",
+          "message": "accent armchair is missing"
+        }
+      ]
+    },
+    "final_working_memory": {
+      "turn_index": 2,
+      "current_focus_requirement_id": "",
+      "completed_requirement_ids": [
+        "req_1",
+        "req_2",
+        "req_3",
+        "req_4"
+      ],
+      "pending_requirement_ids": [],
+      "protected_ids": [
+        "sofa_1"
+      ],
+      "transform_protected_ids": [
+        "sofa_1"
+      ],
+      "target_ids": [
+        "armchair_1"
+      ],
+      "recent_actions": [
+        {
+          "turn_index": 2,
+          "action": "add_object x1 (armchair_1)",
+          "changed_ids": [
+            "armchair_1"
+          ],
+          "result": "success",
+          "tool_names": [
+            "add_object"
+          ],
+          "focus_requirement_id": "req_3",
+          "focus_status_after": "satisfied"
+        }
+      ],
+      "scene_summary": {
+        "anchor_objects": [
+          "sofa_1",
+          "armchair_1"
+        ],
+        "summary": [
+          "Added armchair_1 on the left side with collision-free clearance."
+        ]
+      },
+      "active_issues": []
+    }
+  }
+}

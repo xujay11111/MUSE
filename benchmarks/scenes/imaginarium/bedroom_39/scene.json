@@ -1,0 +1,980 @@
+{
+  "room_type": "bedroom",
+  "room_id": "imaginarium_bedroom_39",
+  "layout_mode": "single_room",
+  "source": "imaginarium",
+  "room_envelope": {
+    "bounds_bottom": [
+      [
+        -3.9,
+        0.0,
+        2.685
+      ],
+      [
+        1.652,
+        0.0,
+        2.685
+      ],
+      [
+        1.652,
+        0.0,
+        -3.9
+      ],
+      [
+        -3.9,
+        0.0,
+        -3.9
+      ]
+    ],
+    "bounds_top": [
+      [
+        -3.9,
+        3.95,
+        2.685
+      ],
+      [
+        1.652,
+        3.95,
+        2.685
+      ],
+      [
+        1.652,
+        3.95,
+        -3.9
+      ],
+      [
+        -3.9,
+        3.95,
+        -3.9
+      ]
+    ]
+  },
+  "floor": {
+    "id": "floor",
+    "polygon": [
+      [
+        -3.9,
+        0.0,
+        2.685
+      ],
+      [
+        1.652,
+        0.0,
+        2.685
+      ],
+      [
+        1.652,
+        0.0,
+        -3.9
+      ],
+      [
+        -3.9,
+        0.0,
+        -3.9
+      ]
+    ]
+  },
+  "walls": [
+    {
+      "id": "imaginarium_bedroom_39_north",
+      "room_id": "imaginarium_bedroom_39",
+      "direction": "north",
+      "segment": [
+        [
+          -3.9,
+          2.685
+        ],
+        [
+          1.652,
+          2.685
+        ]
+      ],
+      "polygon": [
+        [
+          -3.9,
+          0.0,
+          2.685
+        ],
+        [
+          -3.9,
+          3.95,
+          2.685
+        ],
+        [
+          1.652,
+          3.95,
+          2.685
+        ],
+        [
+          1.652,
+          0.0,
+          2.685
+        ]
+      ],
+      "width": 5.552,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_bedroom_39_east",
+      "room_id": "imaginarium_bedroom_39",
+      "direction": "east",
+      "segment": [
+        [
+          1.652,
+          2.685
+        ],
+        [
+          1.652,
+          -3.9
+        ]
+      ],
+      "polygon": [
+        [
+          1.652,
+          0.0,
+          2.685
+        ],
+        [
+          1.652,
+          3.95,
+          2.685
+        ],
+        [
+          1.652,
+          3.95,
+          -3.9
+        ],
+        [
+          1.652,
+          0.0,
+          -3.9
+        ]
+      ],
+      "width": 6.585,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_bedroom_39_south",
+      "room_id": "imaginarium_bedroom_39",
+      "direction": "south",
+      "segment": [
+        [
+          1.652,
+          -3.9
+        ],
+        [
+          -3.9,
+          -3.9
+        ]
+      ],
+      "polygon": [
+        [
+          1.652,
+          0.0,
+          -3.9
+        ],
+        [
+          1.652,
+          3.95,
+          -3.9
+        ],
+        [
+          -3.9,
+          3.95,
+          -3.9
+        ],
+        [
+          -3.9,
+          0.0,
+          -3.9
+        ]
+      ],
+      "width": 5.552,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        -1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_bedroom_39_west",
+      "room_id": "imaginarium_bedroom_39",
+      "direction": "west",
+      "segment": [
+        [
+          -3.9,
+          -3.9
+        ],
+        [
+          -3.9,
+          2.685
+        ]
+      ],
+      "polygon": [
+        [
+          -3.9,
+          0.0,
+          -3.9
+        ],
+        [
+          -3.9,
+          3.95,
+          -3.9
+        ],
+        [
+          -3.9,
+          3.95,
+          2.685
+        ],
+        [
+          -3.9,
+          0.0,
+          2.685
+        ]
+      ],
+      "width": 6.585,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        -1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    }
+  ],
+  "objects": [
+    {
+      "uid": "obj_1",
+      "category": "book",
+      "label": "book",
+      "desc": "A white modern architecture book with minimalist geometric cover design",
+      "pos": [
+        -0.8227,
+        0.4485,
+        0.5737
+      ],
+      "size": [
+        0.2103,
+        0.0253,
+        0.3012
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_25"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_2",
+      "category": "book",
+      "label": "book",
+      "desc": "A white magazine titled 'MARK' with black and white architectural photography cover",
+      "pos": [
+        -0.8092,
+        0.4736,
+        0.5697
+      ],
+      "size": [
+        0.1834,
+        0.0257,
+        0.2807
+      ],
+      "rot": [
+        -8.2e-05,
+        0.0,
+        0.001561,
+        0.999999
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_25"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_3",
+      "category": "book",
+      "label": "book",
+      "desc": "A white-framed art book with vintage sepia-toned photography cover",
+      "pos": [
+        -0.5482,
+        0.4485,
+        0.384
+      ],
+      "size": [
+        0.229,
+        0.0342,
+        0.3134
+      ],
+      "rot": [
+        -0.0,
+        0.322147,
+        0.0,
+        0.94669
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_25"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_4",
+      "category": "large potted plant",
+      "label": "large potted plant",
+      "desc": "Tropical banana plant with large green leaves in white ribbed ceramic pot",
+      "pos": [
+        0.0441,
+        0.0,
+        -3.1013
+      ],
+      "size": [
+        0.8883,
+        1.4495,
+        0.9124
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_5",
+      "category": "desktop photo frame",
+      "label": "desktop photo frame",
+      "desc": "Dark gray framed photo with white matting and wooden easel stand",
+      "pos": [
+        -1.2688,
+        0.4485,
+        0.3977
+      ],
+      "size": [
+        0.2008,
+        0.2497,
+        0.1003
+      ],
+      "rot": [
+        -0.0,
+        0.475704,
+        0.0,
+        0.879605
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_25"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_6",
+      "category": "beverage",
+      "label": "beverage",
+      "desc": "White disposable coffee cup with gray lid and brown cardboard sleeve",
+      "pos": [
+        -0.3507,
+        0.4485,
+        0.0847
+      ],
+      "size": [
+        0.0642,
+        0.0896,
+        0.0642
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_25"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_7",
+      "category": "curtain",
+      "label": "curtain",
+      "desc": "Layered curtain with brown side panels and translucent white center drapes",
+      "pos": [
+        -2.0789,
+        0.4671,
+        -3.8009
+      ],
+      "size": [
+        3.5754,
+        3.5662,
+        0.1241
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_8",
+      "category": "cup",
+      "label": "cup",
+      "desc": "A dark gray matte ceramic cup with matching saucer",
+      "pos": [
+        -1.2159,
+        0.4485,
+        0.7092
+      ],
+      "size": [
+        0.1569,
+        0.0617,
+        0.1569
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_25"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_9",
+      "category": "large potted plant",
+      "label": "large potted plant",
+      "desc": "A fiddle leaf fig tree in a terracotta ribbed pot",
+      "pos": [
+        -3.517,
+        0.0,
+        -0.6942
+      ],
+      "size": [
+        0.5713,
+        1.1325,
+        0.5319
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_10",
+      "category": "small desktop electronic device",
+      "label": "small desktop electronic device",
+      "desc": "Gray rectangular digital alarm clock with LED display showing time, humidity, and temperature",
+      "pos": [
+        -3.4312,
+        0.7191,
+        -3.095
+      ],
+      "size": [
+        0.15,
+        0.07,
+        0.045
+      ],
+      "rot": [
+        -0.0,
+        0.241111,
+        0.0,
+        0.970498
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_26"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_11",
+      "category": "wall mounted picture frame",
+      "label": "wall mounted picture frame",
+      "desc": "A framed cityscape photograph with light trails and skyscrapers at night",
+      "pos": [
+        -3.8832,
+        1.4452,
+        -0.1242
+      ],
+      "size": [
+        0.9251,
+        0.6939,
+        0.0335
+      ],
+      "rot": [
+        0.0,
+        0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_12",
+      "category": "food",
+      "label": "food",
+      "desc": "Three pale pink marshmallow treats on a white plate",
+      "pos": [
+        -0.8501,
+        0.4485,
+        -0.005
+      ],
+      "size": [
+        0.1867,
+        0.0706,
+        0.1867
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_25"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_13",
+      "category": "snack",
+      "label": "snack",
+      "desc": "White bowl filled with round orange-colored fruits or snacks",
+      "pos": [
+        -1.1246,
+        0.4485,
+        0.1392
+      ],
+      "size": [
+        0.2536,
+        0.1464,
+        0.2527
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_25"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_14",
+      "category": "sculpture",
+      "label": "sculpture",
+      "desc": "A terracotta angel figurine with wings and flowing robe in praying pose",
+      "pos": [
+        -3.5364,
+        0.7191,
+        -3.4864
+      ],
+      "size": [
+        0.201,
+        0.3911,
+        0.2172
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_26"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_15",
+      "category": "double bed",
+      "label": "double bed",
+      "desc": "Wooden bed with carved headboard and light gray bedding",
+      "pos": [
+        -2.7422,
+        0.0,
+        -1.8877
+      ],
+      "size": [
+        2.2009,
+        1.0678,
+        2.2747
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_16",
+      "category": "office cardboard box",
+      "label": "office cardboard box",
+      "desc": "Brown cardboard storage box with lid and oval handles",
+      "pos": [
+        -1.8217,
+        2.04,
+        -3.4597
+      ],
+      "size": [
+        0.385,
+        0.3163,
+        0.5895
+      ],
+      "rot": [
+        -0.0,
+        0.727309,
+        0.0,
+        0.68631
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_27"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_17",
+      "category": "carpet",
+      "label": "carpet",
+      "desc": "Traditional Persian-style carpet with geometric medallion pattern in beige and brown tones with fringed edges",
+      "pos": [
+        -1.4751,
+        0.0,
+        -0.4714
+      ],
+      "size": [
+        4.3762,
+        0.0117,
+        2.8892
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_18",
+      "category": "floor lamp",
+      "label": "floor lamp",
+      "desc": "A gray adjustable desk lamp with dual-joint articulating arm and round base",
+      "pos": [
+        -3.6918,
+        0.7191,
+        -3.2327
+      ],
+      "size": [
+        0.1414,
+        0.5124,
+        0.2689
+      ],
+      "rot": [
+        -0.0,
+        0.157193,
+        0.0,
+        0.987568
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_26"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_19",
+      "category": "wall mounted picture frame",
+      "label": "wall mounted picture frame",
+      "desc": "Black framed picture displaying ornate temple architecture with dramatic sky",
+      "pos": [
+        -3.8834,
+        2.0775,
+        -2.0421
+      ],
+      "size": [
+        0.9175,
+        0.4946,
+        0.0333
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_20",
+      "category": "single sofa chair",
+      "label": "single sofa chair",
+      "desc": "A dark brown upholstered armchair with rolled arms and decorative feet",
+      "pos": [
+        -0.9582,
+        0.0,
+        1.7272
+      ],
+      "size": [
+        1.0731,
+        0.9749,
+        0.8511
+      ],
+      "rot": [
+        0.0,
+        0.996611,
+        0.0,
+        0.082255
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_21",
+      "category": "single sofa chair",
+      "label": "single sofa chair",
+      "desc": "A dark brown upholstered armchair with rolled arms and decorative feet",
+      "pos": [
+        0.5354,
+        0.0,
+        -0.4627
+      ],
+      "size": [
+        1.0731,
+        0.9749,
+        0.8511
+      ],
+      "rot": [
+        -0.0,
+        -0.435844,
+        0.0,
+        0.900022
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_22",
+      "category": "multi person sofa",
+      "label": "multi person sofa",
+      "desc": "Dark brown three-seater sofa with rolled arms and cushioned seats",
+      "pos": [
+        -3.4564,
+        0.0,
+        0.7571
+      ],
+      "size": [
+        2.3716,
+        0.9749,
+        0.857
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_23",
+      "category": "chandelier",
+      "label": "chandelier",
+      "desc": "A minimalist pendant light with gray concrete cone shade and dark cord",
+      "pos": [
+        -1.5377,
+        2.5433,
+        1.1739
+      ],
+      "size": [
+        0.1967,
+        1.349,
+        0.1963
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_24",
+      "category": "chandelier",
+      "label": "chandelier",
+      "desc": "A minimalist pendant light with gray concrete cone shade and dark cord",
+      "pos": [
+        -2.1324,
+        2.5373,
+        -1.6776
+      ],
+      "size": [
+        0.1967,
+        1.349,
+        0.1963
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_25",
+      "category": "coffee table",
+      "label": "coffee table",
+      "desc": "Modern oval coffee table with warm wood top and angular black metal base",
+      "pos": [
+        -0.9005,
+        0.0,
+        0.2892
+      ],
+      "size": [
+        1.3489,
+        0.4492,
+        1.3487
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_26",
+      "category": "bedside table",
+      "label": "bedside table",
+      "desc": "A gray wooden bedside table with three drawers and round knobs",
+      "pos": [
+        -3.5539,
+        0.0,
+        -3.3175
+      ],
+      "size": [
+        0.6407,
+        0.7191,
+        0.489
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_27",
+      "category": "storage locker",
+      "label": "storage locker",
+      "desc": "A tall gray wardrobe with three doors and two bottom drawers with silver handles",
+      "pos": [
+        -1.2914,
+        0.0,
+        -3.4479
+      ],
+      "size": [
+        1.8326,
+        2.04,
+        0.5963
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    }
+  ],
+  "scene_complexity": "S1_simple"
+}

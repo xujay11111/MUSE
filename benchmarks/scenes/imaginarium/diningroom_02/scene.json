@@ -1,0 +1,1679 @@
+{
+  "room_type": "dining_room",
+  "room_id": "imaginarium_diningroom_02",
+  "layout_mode": "single_room",
+  "source": "imaginarium",
+  "room_envelope": {
+    "bounds_bottom": [
+      [
+        -3.1681,
+        0.0,
+        1.5033
+      ],
+      [
+        3.5778,
+        0.0,
+        1.5033
+      ],
+      [
+        3.5778,
+        0.0,
+        -3.9442
+      ],
+      [
+        -3.1681,
+        0.0,
+        -3.9442
+      ]
+    ],
+    "bounds_top": [
+      [
+        -3.1681,
+        3.95,
+        1.5033
+      ],
+      [
+        3.5778,
+        3.95,
+        1.5033
+      ],
+      [
+        3.5778,
+        3.95,
+        -3.9442
+      ],
+      [
+        -3.1681,
+        3.95,
+        -3.9442
+      ]
+    ]
+  },
+  "floor": {
+    "id": "floor",
+    "polygon": [
+      [
+        -3.1681,
+        0.0,
+        1.5033
+      ],
+      [
+        3.5778,
+        0.0,
+        1.5033
+      ],
+      [
+        3.5778,
+        0.0,
+        -3.9442
+      ],
+      [
+        -3.1681,
+        0.0,
+        -3.9442
+      ]
+    ]
+  },
+  "walls": [
+    {
+      "id": "imaginarium_diningroom_02_north",
+      "room_id": "imaginarium_diningroom_02",
+      "direction": "north",
+      "segment": [
+        [
+          -3.1681,
+          1.5033
+        ],
+        [
+          3.5778,
+          1.5033
+        ]
+      ],
+      "polygon": [
+        [
+          -3.1681,
+          0.0,
+          1.5033
+        ],
+        [
+          -3.1681,
+          3.95,
+          1.5033
+        ],
+        [
+          3.5778,
+          3.95,
+          1.5033
+        ],
+        [
+          3.5778,
+          0.0,
+          1.5033
+        ]
+      ],
+      "width": 6.7459,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_diningroom_02_east",
+      "room_id": "imaginarium_diningroom_02",
+      "direction": "east",
+      "segment": [
+        [
+          3.5778,
+          1.5033
+        ],
+        [
+          3.5778,
+          -3.9442
+        ]
+      ],
+      "polygon": [
+        [
+          3.5778,
+          0.0,
+          1.5033
+        ],
+        [
+          3.5778,
+          3.95,
+          1.5033
+        ],
+        [
+          3.5778,
+          3.95,
+          -3.9442
+        ],
+        [
+          3.5778,
+          0.0,
+          -3.9442
+        ]
+      ],
+      "width": 5.4475,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_diningroom_02_south",
+      "room_id": "imaginarium_diningroom_02",
+      "direction": "south",
+      "segment": [
+        [
+          3.5778,
+          -3.9442
+        ],
+        [
+          -3.1681,
+          -3.9442
+        ]
+      ],
+      "polygon": [
+        [
+          3.5778,
+          0.0,
+          -3.9442
+        ],
+        [
+          3.5778,
+          3.95,
+          -3.9442
+        ],
+        [
+          -3.1681,
+          3.95,
+          -3.9442
+        ],
+        [
+          -3.1681,
+          0.0,
+          -3.9442
+        ]
+      ],
+      "width": 6.7459,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        -1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_diningroom_02_west",
+      "room_id": "imaginarium_diningroom_02",
+      "direction": "west",
+      "segment": [
+        [
+          -3.1681,
+          -3.9442
+        ],
+        [
+          -3.1681,
+          1.5033
+        ]
+      ],
+      "polygon": [
+        [
+          -3.1681,
+          0.0,
+          -3.9442
+        ],
+        [
+          -3.1681,
+          3.95,
+          -3.9442
+        ],
+        [
+          -3.1681,
+          3.95,
+          1.5033
+        ],
+        [
+          -3.1681,
+          0.0,
+          1.5033
+        ]
+      ],
+      "width": 5.4475,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        -1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    }
+  ],
+  "objects": [
+    {
+      "uid": "obj_1",
+      "category": "storage rack",
+      "label": "storage rack",
+      "desc": "Black metal frame storage rack with light wood shelves and slatted drawer unit",
+      "pos": [
+        1.543,
+        0.0,
+        -0.539
+      ],
+      "size": [
+        1.1411,
+        1.8813,
+        0.4881
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_2",
+      "category": "fruit",
+      "label": "fruit",
+      "desc": "A red apple with yellow-orange blush and speckled skin texture",
+      "pos": [
+        -1.5155,
+        0.9832,
+        -0.212
+      ],
+      "size": [
+        0.0976,
+        0.0854,
+        0.0959
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_8"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_3",
+      "category": "fruit",
+      "label": "fruit",
+      "desc": "A round pomegranate with reddish-pink textured skin and brown stem",
+      "pos": [
+        -1.6315,
+        0.9832,
+        -0.1331
+      ],
+      "size": [
+        0.1143,
+        0.115,
+        0.1154
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_8"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_4",
+      "category": "water cup",
+      "label": "water cup",
+      "desc": "A matte dark gray ceramic mug with black coffee and foam",
+      "pos": [
+        -1.0235,
+        0.9832,
+        -0.0533
+      ],
+      "size": [
+        0.081,
+        0.0978,
+        0.1072
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_8"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_5",
+      "category": "small potted plant",
+      "label": "small potted plant",
+      "desc": "Abundant white daisies with yellow centers in a rustic beige fabric pot",
+      "pos": [
+        -2.3037,
+        2.2957,
+        -3.3257
+      ],
+      "size": [
+        0.3219,
+        0.3465,
+        0.2938
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_48"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_6",
+      "category": "small potted plant",
+      "label": "small potted plant",
+      "desc": "Cream calla lilies in a clear glass cylinder vase with green stems",
+      "pos": [
+        1.55,
+        1.7555,
+        -0.248
+      ],
+      "size": [
+        0.1845,
+        0.432,
+        0.181
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_1"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_7",
+      "category": "shoe cabinet",
+      "label": "shoe cabinet",
+      "desc": "Modern shoe cabinet with concrete gray top and natural wood grain drawer front",
+      "pos": [
+        -1.0433,
+        0.0,
+        -3.5659
+      ],
+      "size": [
+        1.0,
+        0.85,
+        0.6
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_8",
+      "category": "shoe cabinet",
+      "label": "shoe cabinet",
+      "desc": "Modern shoe cabinet with concrete gray top and natural wood grain drawer front",
+      "pos": [
+        -1.4231,
+        0.0,
+        -0.3136
+      ],
+      "size": [
+        1.1567,
+        0.9832,
+        0.694
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_9",
+      "category": "wall mounted cabinet",
+      "label": "wall mounted cabinet",
+      "desc": "Tall light wood grain cabinet with dark gray top and base",
+      "pos": [
+        3.1201,
+        0.0,
+        -2.8235
+      ],
+      "size": [
+        0.6,
+        2.3,
+        0.6
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_10",
+      "category": "microwave oven",
+      "label": "microwave oven",
+      "desc": "A white compact microwave oven with two round control dials",
+      "pos": [
+        2.4857,
+        0.8528,
+        -3.4239
+      ],
+      "size": [
+        0.4993,
+        0.2598,
+        0.2534
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_29"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_11",
+      "category": "storage jar",
+      "label": "storage jar",
+      "desc": "A white ceramic storage jar with wooden lid",
+      "pos": [
+        -1.7866,
+        0.9832,
+        -0.3895
+      ],
+      "size": [
+        0.1529,
+        0.1543,
+        0.1529
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_8"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_12",
+      "category": "cutlery set",
+      "label": "cutlery set",
+      "desc": "Natural wooden kitchen utensil set with metal whisk in white ceramic holder",
+      "pos": [
+        1.4797,
+        1.1268,
+        -0.156
+      ],
+      "size": [
+        0.1954,
+        0.2311,
+        0.1141
+      ],
+      "rot": [
+        -0.0,
+        1.0,
+        -0.0,
+        -0.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_1"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_13",
+      "category": "cutlery set",
+      "label": "cutlery set",
+      "desc": "Natural wooden kitchen utensil set with metal whisk in white ceramic holder",
+      "pos": [
+        1.588,
+        0.832,
+        -3.5982
+      ],
+      "size": [
+        0.2777,
+        0.3284,
+        0.1621
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_29"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_14",
+      "category": "small bowl",
+      "label": "small bowl",
+      "desc": "Two stacked shallow wooden bowls with natural grain texture",
+      "pos": [
+        -0.6056,
+        0.841,
+        -0.5317
+      ],
+      "size": [
+        0.1647,
+        0.056,
+        0.1634
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_50"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_15",
+      "category": "small bowl",
+      "label": "small bowl",
+      "desc": "Two stacked shallow wooden bowls with natural grain texture",
+      "pos": [
+        1.4971,
+        1.4509,
+        -0.8522
+      ],
+      "size": [
+        0.1647,
+        0.056,
+        0.1634
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_1"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_16",
+      "category": "large potted plant",
+      "label": "large potted plant",
+      "desc": "A fiddle leaf fig tree in a terracotta ribbed pot",
+      "pos": [
+        -2.3454,
+        0.0,
+        -0.4262
+      ],
+      "size": [
+        0.7322,
+        1.4514,
+        0.6816
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_17",
+      "category": "plate",
+      "label": "plate",
+      "desc": "Three nested matte black ceramic plates with smooth concentric design",
+      "pos": [
+        -0.2576,
+        0.841,
+        -0.224
+      ],
+      "size": [
+        0.237,
+        0.0318,
+        0.2371
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_50"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_18",
+      "category": "kitchen pot",
+      "label": "kitchen pot",
+      "desc": "A translucent white plastic pot with lid and side handle",
+      "pos": [
+        -1.1765,
+        0.9832,
+        -0.3678
+      ],
+      "size": [
+        0.2614,
+        0.1494,
+        0.2198
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_8"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_19",
+      "category": "carpet",
+      "label": "carpet",
+      "desc": "A beige rectangular carpet with geometric zigzag diamond pattern",
+      "pos": [
+        -0.2889,
+        0.0,
+        -0.4495
+      ],
+      "size": [
+        4.4082,
+        0.0401,
+        3.0056
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_20",
+      "category": "plate",
+      "label": "plate",
+      "desc": "A stack of five white ceramic plates with visible ridged edges",
+      "pos": [
+        1.4993,
+        1.1296,
+        -0.8257
+      ],
+      "size": [
+        0.2005,
+        0.0687,
+        0.2005
+      ],
+      "rot": [
+        -0.001283,
+        0.707106,
+        0.001283,
+        0.707106
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_1"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_21",
+      "category": "plate",
+      "label": "plate",
+      "desc": "A stack of five white ceramic plates with visible ridged edges",
+      "pos": [
+        1.5211,
+        1.4509,
+        -0.5937
+      ],
+      "size": [
+        0.2005,
+        0.0687,
+        0.2005
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_1"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_22",
+      "category": "kitchen utensil",
+      "label": "kitchen utensil",
+      "desc": "A wooden pepper mill with white ceramic top and tapered body",
+      "pos": [
+        1.4099,
+        1.1293,
+        -0.5599
+      ],
+      "size": [
+        0.0429,
+        0.169,
+        0.0429
+      ],
+      "rot": [
+        -0.001283,
+        0.707106,
+        0.001283,
+        0.707106
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_1"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_23",
+      "category": "kitchen utensil",
+      "label": "kitchen utensil",
+      "desc": "A wooden pepper mill with dark gray cap and tapered body",
+      "pos": [
+        1.466,
+        1.1295,
+        -0.498
+      ],
+      "size": [
+        0.0429,
+        0.169,
+        0.0429
+      ],
+      "rot": [
+        -0.001283,
+        0.707106,
+        0.001283,
+        0.707106
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_1"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_24",
+      "category": "kitchen grinder",
+      "label": "kitchen grinder",
+      "desc": "White ceramic mortar with natural wooden pestle",
+      "pos": [
+        1.4376,
+        1.1294,
+        -0.3483
+      ],
+      "size": [
+        0.0929,
+        0.1088,
+        0.0827
+      ],
+      "rot": [
+        -0.001283,
+        0.707106,
+        0.001283,
+        0.707106
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_1"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_25",
+      "category": "kettle",
+      "label": "kettle",
+      "desc": "A simple gray cylindrical kettle with dark interior opening",
+      "pos": [
+        1.4884,
+        1.4509,
+        -0.2939
+      ],
+      "size": [
+        0.1571,
+        0.1704,
+        0.113
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_1"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_26",
+      "category": "teapot",
+      "label": "teapot",
+      "desc": "A white porcelain teapot with flame-shaped finial and dual handles",
+      "pos": [
+        0.2702,
+        0.8451,
+        -0.5447
+      ],
+      "size": [
+        0.1809,
+        0.1736,
+        0.1375
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_50"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_27",
+      "category": "vegetable",
+      "label": "vegetable",
+      "desc": "A burlap sack filled with light brown potatoes",
+      "pos": [
+        1.0123,
+        0.8895,
+        -3.5665
+      ],
+      "size": [
+        0.431,
+        0.3973,
+        0.3879
+      ],
+      "rot": [
+        -1e-06,
+        0.290468,
+        0.0,
+        0.956885
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_53"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_28",
+      "category": "cardboard box",
+      "label": "cardboard box",
+      "desc": "A brown cardboard box secured with white packing straps",
+      "pos": [
+        1.7878,
+        2.2911,
+        -3.4769
+      ],
+      "size": [
+        0.5425,
+        0.2368,
+        0.3122
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_29"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_29",
+      "category": "wall mounted cabinet",
+      "label": "wall mounted cabinet",
+      "desc": "Modern wooden kitchen unit with gray countertop, sink, and tall pantry cabinet",
+      "pos": [
+        2.3978,
+        0.0,
+        -3.5212
+      ],
+      "size": [
+        2.2,
+        2.3,
+        0.604
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_30",
+      "category": "microwave oven",
+      "label": "microwave oven",
+      "desc": "A white textured microwave oven with rectangular window and dual control knobs",
+      "pos": [
+        1.5469,
+        1.7555,
+        -0.7875
+      ],
+      "size": [
+        0.415,
+        0.2468,
+        0.3012
+      ],
+      "rot": [
+        -0.0,
+        -0.557886,
+        -0.0,
+        0.829918
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_1"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_31",
+      "category": "boxed food",
+      "label": "boxed food",
+      "desc": "Nestl\u00e9 Fitness chocolate cereal box with brown and cream design",
+      "pos": [
+        1.2168,
+        0.84,
+        -0.4987
+      ],
+      "size": [
+        0.2204,
+        0.3146,
+        0.057
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_50"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_32",
+      "category": "beverage",
+      "label": "beverage",
+      "desc": "A Florida multi-fruit juice carton with tropical fruit graphics",
+      "pos": [
+        1.0844,
+        0.8317,
+        -0.4731
+      ],
+      "size": [
+        0.0654,
+        0.1903,
+        0.0567
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_50"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_33",
+      "category": "kitchen utensil",
+      "label": "kitchen utensil",
+      "desc": "Wall-mounted utensil rack with brown wooden handles and stainless steel tools",
+      "pos": [
+        -0.6735,
+        1.3718,
+        -3.8715
+      ],
+      "size": [
+        0.4644,
+        0.3514,
+        0.0633
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_34",
+      "category": "food",
+      "label": "food",
+      "desc": "Decorative blue and white plate with assorted open-faced sandwiches and garnishes",
+      "pos": [
+        0.3425,
+        0.841,
+        -0.1877
+      ],
+      "size": [
+        0.3014,
+        0.041,
+        0.3014
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_50"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_35",
+      "category": "empty cardboard box",
+      "label": "empty cardboard box",
+      "desc": "An open brown cardboard box with flaps extended outward",
+      "pos": [
+        2.5385,
+        2.2937,
+        -3.4886
+      ],
+      "size": [
+        0.7688,
+        0.4938,
+        0.6384
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_29"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_36",
+      "category": "wall mounted picture frame",
+      "label": "wall mounted picture frame",
+      "desc": "A dark wooden framed black and white photograph of a windswept tree on a hillside",
+      "pos": [
+        3.4532,
+        1.8818,
+        -1.746
+      ],
+      "size": [
+        1.2699,
+        0.9715,
+        0.0637
+      ],
+      "rot": [
+        0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_37",
+      "category": "paper cup",
+      "label": "paper cup",
+      "desc": "A gray disposable cup with horizontal ribbed texture",
+      "pos": [
+        0.7254,
+        0.8909,
+        -3.3076
+      ],
+      "size": [
+        0.0808,
+        0.1054,
+        0.0808
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_53"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_38",
+      "category": "cutting board",
+      "label": "cutting board",
+      "desc": "Rectangular wooden cutting board with juice groove and rounded edges",
+      "pos": [
+        -0.8566,
+        0.85,
+        -3.4306
+      ],
+      "size": [
+        0.4694,
+        0.0217,
+        0.2986
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_7"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_39",
+      "category": "bar stool",
+      "label": "bar stool",
+      "desc": "A minimalist bar stool with white curved seat and wooden A-frame legs",
+      "pos": [
+        0.2837,
+        0.0,
+        -1.7753
+      ],
+      "size": [
+        0.3647,
+        0.6897,
+        0.3918
+      ],
+      "rot": [
+        -0.0,
+        -0.191016,
+        -0.0,
+        0.981587
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_40",
+      "category": "bar stool",
+      "label": "bar stool",
+      "desc": "A minimalist bar stool with white curved seat and wooden A-frame legs",
+      "pos": [
+        0.0993,
+        0.0,
+        0.6655
+      ],
+      "size": [
+        0.3647,
+        0.6897,
+        0.3918
+      ],
+      "rot": [
+        -0.0,
+        0.451785,
+        0.0,
+        0.892127
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_41",
+      "category": "bar stool",
+      "label": "bar stool",
+      "desc": "A minimalist bar stool with white curved seat and wooden A-frame legs",
+      "pos": [
+        -1.2054,
+        0.0,
+        0.6466
+      ],
+      "size": [
+        0.3647,
+        0.6897,
+        0.3918
+      ],
+      "rot": [
+        -0.0,
+        0.397402,
+        0.0,
+        0.917645
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_42",
+      "category": "food bag",
+      "label": "food bag",
+      "desc": "A rolled-top brown paper lunch bag with textured kraft surface",
+      "pos": [
+        2.4603,
+        1.1094,
+        -3.3811
+      ],
+      "size": [
+        0.2173,
+        0.2205,
+        0.0923
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_29"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_43",
+      "category": "small potted plant",
+      "label": "small potted plant",
+      "desc": "Lush green leafy plant in white cylindrical pot",
+      "pos": [
+        -0.6745,
+        0.85,
+        -3.7265
+      ],
+      "size": [
+        0.2294,
+        0.2241,
+        0.1774
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_7"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_44",
+      "category": "kitchen knife",
+      "label": "kitchen knife",
+      "desc": "A wide-blade kitchen knife with black riveted handle",
+      "pos": [
+        -0.9155,
+        0.8681,
+        -3.4425
+      ],
+      "size": [
+        0.0746,
+        0.0185,
+        0.3123
+      ],
+      "rot": [
+        -0.0,
+        0.156984,
+        -0.0,
+        0.987601
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_7"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_45",
+      "category": "stew pot",
+      "label": "stew pot",
+      "desc": "A gray cooking pot with black interior and black handles",
+      "pos": [
+        -1.2595,
+        0.85,
+        -3.4625
+      ],
+      "size": [
+        0.3443,
+        0.1502,
+        0.2555
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_7"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_46",
+      "category": "stew pot",
+      "label": "stew pot",
+      "desc": "A gray cooking pot with black interior and black handles",
+      "pos": [
+        0.2641,
+        0.8907,
+        -3.5167
+      ],
+      "size": [
+        0.3443,
+        0.1502,
+        0.2555
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_53"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_47",
+      "category": "pot lid",
+      "label": "pot lid",
+      "desc": "Black glossy pot lid with round knob handle",
+      "pos": [
+        0.6207,
+        0.8914,
+        -3.5766
+      ],
+      "size": [
+        0.2539,
+        0.0557,
+        0.2541
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_53"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_48",
+      "category": "refrigerator",
+      "label": "refrigerator",
+      "desc": "A tall dark gray French door refrigerator with bottom freezer drawers and digital display panel",
+      "pos": [
+        -2.1575,
+        0.0,
+        -3.492
+      ],
+      "size": [
+        1.1211,
+        2.2957,
+        0.7784
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_49",
+      "category": "chandelier",
+      "label": "chandelier",
+      "desc": "Bronze-finished six-arm chandelier with white fabric shades and ornate scrollwork",
+      "pos": [
+        -0.2975,
+        2.9053,
+        -0.6213
+      ],
+      "size": [
+        1.0393,
+        0.7521,
+        1.0101
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_50",
+      "category": "office desk",
+      "label": "office desk",
+      "desc": "Dark walnut L-shaped office desk with metal support leg",
+      "pos": [
+        0.2073,
+        0.0,
+        -0.4313
+      ],
+      "size": [
+        2.1111,
+        0.8451,
+        0.9305
+      ],
+      "rot": [
+        -0.0,
+        1.0,
+        -0.0,
+        -0.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_51",
+      "category": "kitchen cabinet",
+      "label": "kitchen cabinet",
+      "desc": "A dark gray wall-mounted kitchen cabinet with four doors and recessed handles",
+      "pos": [
+        -0.6901,
+        2.1201,
+        -3.7662
+      ],
+      "size": [
+        1.2,
+        0.764,
+        0.316
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_52",
+      "category": "kitchen cabinet",
+      "label": "kitchen cabinet",
+      "desc": "A dark gray wall-mounted kitchen cabinet with four doors and recessed handles",
+      "pos": [
+        0.5144,
+        2.1201,
+        -3.7662
+      ],
+      "size": [
+        1.2,
+        0.764,
+        0.316
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_53",
+      "category": "kitchen cabinet",
+      "label": "kitchen cabinet",
+      "desc": "Olive green kitchen cabinet with sink, double doors and four drawers, wooden countertop",
+      "pos": [
+        0.3857,
+        0.0,
+        -3.514
+      ],
+      "size": [
+        1.7835,
+        1.2965,
+        0.6098
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    }
+  ],
+  "scene_complexity": "S2_medium"
+}

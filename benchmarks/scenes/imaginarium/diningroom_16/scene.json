@@ -1,0 +1,878 @@
+{
+  "room_type": "dining_room",
+  "room_id": "imaginarium_diningroom_16",
+  "layout_mode": "single_room",
+  "source": "imaginarium",
+  "room_envelope": {
+    "bounds_bottom": [
+      [
+        -2.8476,
+        0.0,
+        -0.054
+      ],
+      [
+        1.3794,
+        0.0,
+        -0.054
+      ],
+      [
+        1.3794,
+        0.0,
+        -3.9725
+      ],
+      [
+        -2.8476,
+        0.0,
+        -3.9725
+      ]
+    ],
+    "bounds_top": [
+      [
+        -2.8476,
+        3.95,
+        -0.054
+      ],
+      [
+        1.3794,
+        3.95,
+        -0.054
+      ],
+      [
+        1.3794,
+        3.95,
+        -3.9725
+      ],
+      [
+        -2.8476,
+        3.95,
+        -3.9725
+      ]
+    ]
+  },
+  "floor": {
+    "id": "floor",
+    "polygon": [
+      [
+        -2.8476,
+        0.0,
+        -0.054
+      ],
+      [
+        1.3794,
+        0.0,
+        -0.054
+      ],
+      [
+        1.3794,
+        0.0,
+        -3.9725
+      ],
+      [
+        -2.8476,
+        0.0,
+        -3.9725
+      ]
+    ]
+  },
+  "walls": [
+    {
+      "id": "imaginarium_diningroom_16_north",
+      "room_id": "imaginarium_diningroom_16",
+      "direction": "north",
+      "segment": [
+        [
+          -2.8476,
+          -0.054
+        ],
+        [
+          1.3794,
+          -0.054
+        ]
+      ],
+      "polygon": [
+        [
+          -2.8476,
+          0.0,
+          -0.054
+        ],
+        [
+          -2.8476,
+          3.95,
+          -0.054
+        ],
+        [
+          1.3794,
+          3.95,
+          -0.054
+        ],
+        [
+          1.3794,
+          0.0,
+          -0.054
+        ]
+      ],
+      "width": 4.227,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_diningroom_16_east",
+      "room_id": "imaginarium_diningroom_16",
+      "direction": "east",
+      "segment": [
+        [
+          1.3794,
+          -0.054
+        ],
+        [
+          1.3794,
+          -3.9725
+        ]
+      ],
+      "polygon": [
+        [
+          1.3794,
+          0.0,
+          -0.054
+        ],
+        [
+          1.3794,
+          3.95,
+          -0.054
+        ],
+        [
+          1.3794,
+          3.95,
+          -3.9725
+        ],
+        [
+          1.3794,
+          0.0,
+          -3.9725
+        ]
+      ],
+      "width": 3.9185,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_diningroom_16_south",
+      "room_id": "imaginarium_diningroom_16",
+      "direction": "south",
+      "segment": [
+        [
+          1.3794,
+          -3.9725
+        ],
+        [
+          -2.8476,
+          -3.9725
+        ]
+      ],
+      "polygon": [
+        [
+          1.3794,
+          0.0,
+          -3.9725
+        ],
+        [
+          1.3794,
+          3.95,
+          -3.9725
+        ],
+        [
+          -2.8476,
+          3.95,
+          -3.9725
+        ],
+        [
+          -2.8476,
+          0.0,
+          -3.9725
+        ]
+      ],
+      "width": 4.227,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        -1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_diningroom_16_west",
+      "room_id": "imaginarium_diningroom_16",
+      "direction": "west",
+      "segment": [
+        [
+          -2.8476,
+          -3.9725
+        ],
+        [
+          -2.8476,
+          -0.054
+        ]
+      ],
+      "polygon": [
+        [
+          -2.8476,
+          0.0,
+          -3.9725
+        ],
+        [
+          -2.8476,
+          3.95,
+          -3.9725
+        ],
+        [
+          -2.8476,
+          3.95,
+          -0.054
+        ],
+        [
+          -2.8476,
+          0.0,
+          -0.054
+        ]
+      ],
+      "width": 3.9185,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        -1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    }
+  ],
+  "objects": [
+    {
+      "uid": "obj_1",
+      "category": "floor lamp",
+      "label": "floor lamp",
+      "desc": "Modern floor lamp with dark gray drum shade and crossed angular metal base",
+      "pos": [
+        -2.0857,
+        0.0,
+        -3.291
+      ],
+      "size": [
+        0.4408,
+        1.5256,
+        0.4408
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_2",
+      "category": "large potted plant",
+      "label": "large potted plant",
+      "desc": "A fiddle leaf fig tree in a terracotta ribbed pot",
+      "pos": [
+        0.7669,
+        0.0,
+        -3.4494
+      ],
+      "size": [
+        0.8715,
+        1.7274,
+        0.8112
+      ],
+      "rot": [
+        0.0,
+        -0.045009,
+        -0.0,
+        0.998987
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_3",
+      "category": "wall mounted cabinet",
+      "label": "wall mounted cabinet",
+      "desc": "Modern wooden kitchen unit with gray countertop, sink, and tall pantry cabinet",
+      "pos": [
+        -0.6931,
+        0.0,
+        -3.4465
+      ],
+      "size": [
+        2.2,
+        2.3,
+        0.604
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_4",
+      "category": "coffee pot",
+      "label": "coffee pot",
+      "desc": "A gray octagonal moka pot with dark handle and lid knob",
+      "pos": [
+        -0.7903,
+        0.8448,
+        -3.4184
+      ],
+      "size": [
+        0.2571,
+        0.547,
+        0.4428
+      ],
+      "rot": [
+        -0.0,
+        -0.84288,
+        -0.0,
+        0.538101
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_3"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_5",
+      "category": "toaster",
+      "label": "toaster",
+      "desc": "A white Tefal two-slice toaster with black control dials",
+      "pos": [
+        -0.4079,
+        0.8412,
+        -3.5427
+      ],
+      "size": [
+        0.3564,
+        0.2326,
+        0.1854
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_3"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_6",
+      "category": "carpet",
+      "label": "carpet",
+      "desc": "A dark brown rectangular carpet with geometric border pattern and central medallion design",
+      "pos": [
+        -0.8382,
+        0.0,
+        -1.7698
+      ],
+      "size": [
+        2.5376,
+        0.0591,
+        1.6981
+      ],
+      "rot": [
+        0.0,
+        0.011161,
+        -0.0,
+        0.999938
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_7",
+      "category": "cup",
+      "label": "cup",
+      "desc": "Black matte ceramic cup and saucer set",
+      "pos": [
+        -0.8443,
+        0.8177,
+        -1.253
+      ],
+      "size": [
+        0.1569,
+        0.0617,
+        0.1569
+      ],
+      "rot": [
+        -0.0,
+        -0.535552,
+        -0.0,
+        0.844502
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_20"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_8",
+      "category": "cup",
+      "label": "cup",
+      "desc": "Black matte ceramic cup and saucer set",
+      "pos": [
+        -1.2523,
+        0.8177,
+        -1.7771
+      ],
+      "size": [
+        0.1569,
+        0.0617,
+        0.1569
+      ],
+      "rot": [
+        -0.0,
+        -0.535552,
+        -0.0,
+        0.844502
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_20"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_9",
+      "category": "cup",
+      "label": "cup",
+      "desc": "Black matte ceramic cup and saucer set",
+      "pos": [
+        -0.4104,
+        0.8177,
+        -1.8266
+      ],
+      "size": [
+        0.1569,
+        0.0617,
+        0.1569
+      ],
+      "rot": [
+        -0.0,
+        -0.526093,
+        -0.0,
+        0.850427
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_20"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_10",
+      "category": "desktop ornament",
+      "label": "desktop ornament",
+      "desc": "Two-tone ceramic reed diffuser with natural rattan sticks",
+      "pos": [
+        -0.8483,
+        0.8177,
+        -1.6449
+      ],
+      "size": [
+        0.083,
+        0.2702,
+        0.083
+      ],
+      "rot": [
+        -0.0,
+        -0.544944,
+        0.0,
+        0.838473
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_20"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_11",
+      "category": "small potted plant",
+      "label": "small potted plant",
+      "desc": "Green succulent in hexagonal pot with natural wood grain stripes",
+      "pos": [
+        -1.4156,
+        0.8599,
+        -3.6105
+      ],
+      "size": [
+        0.1792,
+        0.2566,
+        0.1792
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_3"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_12",
+      "category": "small potted plant",
+      "label": "small potted plant",
+      "desc": "Beige ribbed spherical planter with lush green foliage plant",
+      "pos": [
+        -1.6599,
+        0.8621,
+        -3.6286
+      ],
+      "size": [
+        0.3638,
+        0.3603,
+        0.2855
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_3"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_13",
+      "category": "ceiling fan",
+      "label": "ceiling fan",
+      "desc": "A dark bronze ceiling fan with sleek elongated blades and compact motor housing",
+      "pos": [
+        -0.8301,
+        2.5664,
+        -1.9988
+      ],
+      "size": [
+        1.0155,
+        0.1776,
+        1.0549
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_14",
+      "category": "plate",
+      "label": "plate",
+      "desc": "A gray round plate with concentric brown rim bands",
+      "pos": [
+        -1.0703,
+        0.8177,
+        -1.9924
+      ],
+      "size": [
+        0.2292,
+        0.0206,
+        0.2294
+      ],
+      "rot": [
+        -3e-06,
+        -0.535552,
+        -1e-06,
+        0.844502
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_20"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_15",
+      "category": "plate",
+      "label": "plate",
+      "desc": "A gray round plate with concentric brown rim bands",
+      "pos": [
+        -0.6937,
+        0.8177,
+        -1.9971
+      ],
+      "size": [
+        0.2292,
+        0.0206,
+        0.2294
+      ],
+      "rot": [
+        -1e-06,
+        -0.535552,
+        -0.0,
+        0.844502
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_20"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_16",
+      "category": "speaker",
+      "label": "speaker",
+      "desc": "Tall floor-standing speaker with walnut wood sides and three black drivers",
+      "pos": [
+        1.065,
+        0.0,
+        -2.9642
+      ],
+      "size": [
+        0.2886,
+        1.128,
+        0.361
+      ],
+      "rot": [
+        0.0,
+        -0.263841,
+        -0.0,
+        0.964566
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_17",
+      "category": "speaker",
+      "label": "speaker",
+      "desc": "Tall floor-standing speaker with walnut wood sides and three black drivers",
+      "pos": [
+        -2.5588,
+        0.0,
+        -3.4665
+      ],
+      "size": [
+        0.2886,
+        1.128,
+        0.361
+      ],
+      "rot": [
+        0.0,
+        0.224611,
+        -0.0,
+        0.974449
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_18",
+      "category": "wall mounted picture frame",
+      "label": "wall mounted picture frame",
+      "desc": "Rectangular canvas print featuring a geometric low-poly cat portrait in brown and gray tones",
+      "pos": [
+        -2.7547,
+        1.0355,
+        -3.0899
+      ],
+      "size": [
+        0.7143,
+        1.0526,
+        0.0137
+      ],
+      "rot": [
+        2.8e-05,
+        0.707107,
+        -2.7e-05,
+        0.707107
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_19",
+      "category": "wall mounted picture frame",
+      "label": "wall mounted picture frame",
+      "desc": "Dark blue rectangular wall art with beige geometric arc patterns and circles",
+      "pos": [
+        1.3674,
+        1.14,
+        -3.0393
+      ],
+      "size": [
+        0.6686,
+        0.9854,
+        0.0141
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_20",
+      "category": "coffee table",
+      "label": "coffee table",
+      "desc": "Round dark metal bistro table with curved pedestal base and decorative feet",
+      "pos": [
+        -0.8576,
+        0.0053,
+        -1.6886
+      ],
+      "size": [
+        1.2007,
+        0.8124,
+        1.2007
+      ],
+      "rot": [
+        0.0,
+        -0.535552,
+        -0.0,
+        0.844502
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_6"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_21",
+      "category": "low stool",
+      "label": "low stool",
+      "desc": "Industrial-style adjustable stool with round wooden seat, gray metal base, and three wooden legs",
+      "pos": [
+        -0.1559,
+        0.0192,
+        -1.4935
+      ],
+      "size": [
+        0.4518,
+        0.6581,
+        0.4518
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_6"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_22",
+      "category": "low stool",
+      "label": "low stool",
+      "desc": "Industrial-style adjustable stool with round wooden seat, gray metal base, and three wooden legs",
+      "pos": [
+        -1.6043,
+        0.0192,
+        -1.4863
+      ],
+      "size": [
+        0.4518,
+        0.6581,
+        0.4518
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_6"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_23",
+      "category": "low stool",
+      "label": "low stool",
+      "desc": "Industrial-style adjustable stool with round wooden seat, gray metal base, and three wooden legs",
+      "pos": [
+        -0.8716,
+        0.0192,
+        -0.7863
+      ],
+      "size": [
+        0.4518,
+        0.6581,
+        0.4518
+      ],
+      "rot": [
+        0.0,
+        0.594277,
+        -0.0,
+        0.80426
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_6"
+      },
+      "editable": true
+    }
+  ],
+  "scene_complexity": "S1_simple"
+}

@@ -1,0 +1,1146 @@
+{
+  "room_type": "bedroom",
+  "room_id": "imaginarium_bedroom_09",
+  "layout_mode": "single_room",
+  "source": "imaginarium",
+  "room_envelope": {
+    "bounds_bottom": [
+      [
+        -2.2828,
+        0.0,
+        0.3759
+      ],
+      [
+        2.7322,
+        0.0,
+        0.3759
+      ],
+      [
+        2.7322,
+        0.0,
+        -3.7498
+      ],
+      [
+        -2.2828,
+        0.0,
+        -3.7498
+      ]
+    ],
+    "bounds_top": [
+      [
+        -2.2828,
+        3.95,
+        0.3759
+      ],
+      [
+        2.7322,
+        3.95,
+        0.3759
+      ],
+      [
+        2.7322,
+        3.95,
+        -3.7498
+      ],
+      [
+        -2.2828,
+        3.95,
+        -3.7498
+      ]
+    ]
+  },
+  "floor": {
+    "id": "floor",
+    "polygon": [
+      [
+        -2.2828,
+        0.0,
+        0.3759
+      ],
+      [
+        2.7322,
+        0.0,
+        0.3759
+      ],
+      [
+        2.7322,
+        0.0,
+        -3.7498
+      ],
+      [
+        -2.2828,
+        0.0,
+        -3.7498
+      ]
+    ]
+  },
+  "walls": [
+    {
+      "id": "imaginarium_bedroom_09_north",
+      "room_id": "imaginarium_bedroom_09",
+      "direction": "north",
+      "segment": [
+        [
+          -2.2828,
+          0.3759
+        ],
+        [
+          2.7322,
+          0.3759
+        ]
+      ],
+      "polygon": [
+        [
+          -2.2828,
+          0.0,
+          0.3759
+        ],
+        [
+          -2.2828,
+          3.95,
+          0.3759
+        ],
+        [
+          2.7322,
+          3.95,
+          0.3759
+        ],
+        [
+          2.7322,
+          0.0,
+          0.3759
+        ]
+      ],
+      "width": 5.0149,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_bedroom_09_east",
+      "room_id": "imaginarium_bedroom_09",
+      "direction": "east",
+      "segment": [
+        [
+          2.7322,
+          0.3759
+        ],
+        [
+          2.7322,
+          -3.7498
+        ]
+      ],
+      "polygon": [
+        [
+          2.7322,
+          0.0,
+          0.3759
+        ],
+        [
+          2.7322,
+          3.95,
+          0.3759
+        ],
+        [
+          2.7322,
+          3.95,
+          -3.7498
+        ],
+        [
+          2.7322,
+          0.0,
+          -3.7498
+        ]
+      ],
+      "width": 4.1257,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_bedroom_09_south",
+      "room_id": "imaginarium_bedroom_09",
+      "direction": "south",
+      "segment": [
+        [
+          2.7322,
+          -3.7498
+        ],
+        [
+          -2.2828,
+          -3.7498
+        ]
+      ],
+      "polygon": [
+        [
+          2.7322,
+          0.0,
+          -3.7498
+        ],
+        [
+          2.7322,
+          3.95,
+          -3.7498
+        ],
+        [
+          -2.2828,
+          3.95,
+          -3.7498
+        ],
+        [
+          -2.2828,
+          0.0,
+          -3.7498
+        ]
+      ],
+      "width": 5.0149,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        -1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_bedroom_09_west",
+      "room_id": "imaginarium_bedroom_09",
+      "direction": "west",
+      "segment": [
+        [
+          -2.2828,
+          -3.7498
+        ],
+        [
+          -2.2828,
+          0.3759
+        ]
+      ],
+      "polygon": [
+        [
+          -2.2828,
+          0.0,
+          -3.7498
+        ],
+        [
+          -2.2828,
+          3.95,
+          -3.7498
+        ],
+        [
+          -2.2828,
+          3.95,
+          0.3759
+        ],
+        [
+          -2.2828,
+          0.0,
+          0.3759
+        ]
+      ],
+      "width": 4.1257,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        -1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    }
+  ],
+  "objects": [
+    {
+      "uid": "obj_1",
+      "category": "alarm clock",
+      "label": "alarm clock",
+      "desc": "A mint green vintage alarm clock with white metal bells and Roman numeral face",
+      "pos": [
+        0.7321,
+        0.4535,
+        -3.2683
+      ],
+      "size": [
+        0.1317,
+        0.1742,
+        0.0667
+      ],
+      "rot": [
+        -0.0,
+        -0.266301,
+        -0.0,
+        0.96389
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_26"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_2",
+      "category": "vase",
+      "label": "vase",
+      "desc": "A textured white ceramic vase with narrow neck and side loop handle",
+      "pos": [
+        1.6683,
+        1.5706,
+        -3.3658
+      ],
+      "size": [
+        0.1811,
+        0.3419,
+        0.1811
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_18"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_3",
+      "category": "laptop computer",
+      "label": "laptop computer",
+      "desc": "A light gray laptop with white keyboard and NEXT branding",
+      "pos": [
+        -0.2044,
+        0.3641,
+        -0.5821
+      ],
+      "size": [
+        0.383,
+        0.2571,
+        0.2824
+      ],
+      "rot": [
+        -0.0,
+        0.988751,
+        0.0,
+        -0.149569
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_29"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_4",
+      "category": "bar stool",
+      "label": "bar stool",
+      "desc": "Industrial bar stool with light wood seat and gray metal four-leg frame",
+      "pos": [
+        1.0945,
+        0.0,
+        -1.5862
+      ],
+      "size": [
+        0.4393,
+        0.7006,
+        0.4393
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_5",
+      "category": "beverage",
+      "label": "beverage",
+      "desc": "White disposable coffee cup with gray lid and brown cardboard sleeve",
+      "pos": [
+        -1.3549,
+        0.5853,
+        -3.0196
+      ],
+      "size": [
+        0.0642,
+        0.0896,
+        0.0642
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_33"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_6",
+      "category": "book",
+      "label": "book",
+      "desc": "A paperback book with ocean sunset cover titled 'Feelings Are Lost At Sea'",
+      "pos": [
+        1.2824,
+        1.5522,
+        -3.5255
+      ],
+      "size": [
+        0.0528,
+        0.3707,
+        0.2886
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_18"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_7",
+      "category": "book",
+      "label": "book",
+      "desc": "A paperback book with ocean sunset cover titled 'Feelings Are Lost At Sea'",
+      "pos": [
+        1.3842,
+        1.5522,
+        -3.5255
+      ],
+      "size": [
+        0.0528,
+        0.3707,
+        0.2886
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_18"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_8",
+      "category": "book",
+      "label": "book",
+      "desc": "A paperback book with ocean sunset cover titled 'Feelings Are Lost At Sea'",
+      "pos": [
+        1.4731,
+        1.5522,
+        -3.5255
+      ],
+      "size": [
+        0.0528,
+        0.3707,
+        0.2886
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_18"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_9",
+      "category": "desktop mouse",
+      "label": "desktop mouse",
+      "desc": "A sleek gray wireless mouse with ergonomic curved design",
+      "pos": [
+        -0.7007,
+        0.3694,
+        -0.5198
+      ],
+      "size": [
+        0.07,
+        0.036,
+        0.115
+      ],
+      "rot": [
+        0.0,
+        0.962709,
+        1e-06,
+        -0.270538
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_20"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_10",
+      "category": "cardboard box",
+      "label": "cardboard box",
+      "desc": "A brown cardboard box secured with white packing straps",
+      "pos": [
+        1.6746,
+        0.1317,
+        -3.4217
+      ],
+      "size": [
+        0.5425,
+        0.2368,
+        0.3122
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_18"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_11",
+      "category": "discarded cloth bag",
+      "label": "discarded cloth bag",
+      "desc": "Weathered brown leather tool bag with worn texture and metal buckles",
+      "pos": [
+        -1.5059,
+        0.0,
+        -2.0544
+      ],
+      "size": [
+        0.7539,
+        0.3551,
+        0.3045
+      ],
+      "rot": [
+        -0.0,
+        -0.702661,
+        -0.0,
+        0.711525
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_12",
+      "category": "packet of tissues",
+      "label": "packet of tissues",
+      "desc": "Wooden bear-shaped tissue box with light wood accents and carved face details",
+      "pos": [
+        -1.4178,
+        0.5509,
+        -3.1935
+      ],
+      "size": [
+        0.1235,
+        0.1246,
+        0.1069
+      ],
+      "rot": [
+        -0.0,
+        0.547666,
+        0.0,
+        0.836697
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_33"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_13",
+      "category": "carpet",
+      "label": "carpet",
+      "desc": "Traditional Persian-style carpet with black and beige medallion pattern",
+      "pos": [
+        -0.557,
+        0.0,
+        -0.9948
+      ],
+      "size": [
+        2.5515,
+        0.01,
+        1.8414
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_14",
+      "category": "speaker",
+      "label": "speaker",
+      "desc": "A black SHALLOWSOUND guitar amplifier head with cream control panel featuring multiple knobs and switches",
+      "pos": [
+        1.746,
+        0.8508,
+        -3.4516
+      ],
+      "size": [
+        0.7103,
+        0.2771,
+        0.2231
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_18"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_15",
+      "category": "sports bag",
+      "label": "sports bag",
+      "desc": "Black cylindrical duffel bag with logo patch and dual handles",
+      "pos": [
+        1.7005,
+        2.0,
+        -3.5372
+      ],
+      "size": [
+        0.8053,
+        0.3393,
+        0.2887
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_18"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_16",
+      "category": "shopping bag",
+      "label": "shopping bag",
+      "desc": "White paper shopping bag with purple interior and brown handles",
+      "pos": [
+        -1.5069,
+        0.3688,
+        -0.397
+      ],
+      "size": [
+        0.3649,
+        0.3423,
+        0.1188
+      ],
+      "rot": [
+        -0.0,
+        0.956227,
+        0.0,
+        -0.292626
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_29"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_17",
+      "category": "shopping bag",
+      "label": "shopping bag",
+      "desc": "Black paper shopping bag with rope handles",
+      "pos": [
+        0.5516,
+        0.5831,
+        -0.5815
+      ],
+      "size": [
+        0.2807,
+        0.4005,
+        0.1105
+      ],
+      "rot": [
+        -0.0,
+        0.355028,
+        -0.0,
+        0.934856
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_29"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_18",
+      "category": "tall bookshelf",
+      "label": "tall bookshelf",
+      "desc": "A tall dark brown wooden bookshelf with five open shelves",
+      "pos": [
+        1.6514,
+        0.0,
+        -3.4536
+      ],
+      "size": [
+        1.0,
+        2.0,
+        0.4
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_19",
+      "category": "cardboard box",
+      "label": "cardboard box",
+      "desc": "A brown cardboard box labeled 'Universal DOCS' with shipping label",
+      "pos": [
+        1.7112,
+        1.2109,
+        -3.3969
+      ],
+      "size": [
+        0.3604,
+        0.1959,
+        0.2134
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_18"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_20",
+      "category": "desktop mouse pad",
+      "label": "desktop mouse pad",
+      "desc": "A long rectangular dark gray textured mouse pad with slim profile",
+      "pos": [
+        -0.6701,
+        0.3641,
+        -0.548
+      ],
+      "size": [
+        0.3292,
+        0.01,
+        0.2701
+      ],
+      "rot": [
+        -0.0,
+        0.962709,
+        0.0,
+        -0.270538
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_29"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_21",
+      "category": "wine bottle",
+      "label": "wine bottle",
+      "desc": "Slender black glass wine bottle with narrow neck",
+      "pos": [
+        -1.3228,
+        0.4129,
+        -0.6739
+      ],
+      "size": [
+        0.0749,
+        0.3165,
+        0.0749
+      ],
+      "rot": [
+        -0.0,
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_29"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_22",
+      "category": "wardrobe",
+      "label": "wardrobe",
+      "desc": "A tall gray two-door wardrobe with two bottom drawers and bronze knobs",
+      "pos": [
+        2.1332,
+        0.0,
+        -1.9808
+      ],
+      "size": [
+        1.0022,
+        2.1009,
+        0.6209
+      ],
+      "rot": [
+        0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_23",
+      "category": "floor lamp",
+      "label": "floor lamp",
+      "desc": "A tall brown metal floor lamp with bell-shaped shade and adjustable arm",
+      "pos": [
+        1.598,
+        0.0,
+        -1.2348
+      ],
+      "size": [
+        0.4303,
+        1.8574,
+        0.931
+      ],
+      "rot": [
+        0.0,
+        0.958692,
+        0.0,
+        -0.284446
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_24",
+      "category": "small potted plant",
+      "label": "small potted plant",
+      "desc": "Green leafy plant in gray square pot with broad oval leaves",
+      "pos": [
+        -1.2671,
+        0.5509,
+        -3.4094
+      ],
+      "size": [
+        0.2079,
+        0.2544,
+        0.1878
+      ],
+      "rot": [
+        0.000702,
+        -0.000706,
+        -0.000349,
+        0.999999
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_33"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_25",
+      "category": "large potted plant",
+      "label": "large potted plant",
+      "desc": "Large tropical plant with broad dark green leaves in terracotta pot",
+      "pos": [
+        2.1062,
+        0.0,
+        -2.9549
+      ],
+      "size": [
+        0.7065,
+        1.1447,
+        0.8399
+      ],
+      "rot": [
+        -0.0,
+        0.467353,
+        0.0,
+        0.884071
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_26",
+      "category": "coffee table",
+      "label": "coffee table",
+      "desc": "A dark walnut round coffee table with three angled legs and cross support",
+      "pos": [
+        0.7623,
+        0.0,
+        -3.4136
+      ],
+      "size": [
+        0.46,
+        0.4535,
+        0.4362
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_27",
+      "category": "desktop table lamp",
+      "label": "desktop table lamp",
+      "desc": "A classic table lamp with gray tapered shade and natural wood base",
+      "pos": [
+        0.758,
+        0.5059,
+        -3.4129
+      ],
+      "size": [
+        0.3329,
+        0.6456,
+        0.3329
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_26"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_28",
+      "category": "suitcase",
+      "label": "suitcase",
+      "desc": "Vintage brown leather suitcase with metal buckles and corner reinforcements",
+      "pos": [
+        2.2292,
+        2.1009,
+        -1.9852
+      ],
+      "size": [
+        0.9115,
+        0.3243,
+        0.5398
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_22"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_29",
+      "category": "tv cabinet",
+      "label": "tv cabinet",
+      "desc": "A long modular gray TV cabinet with wooden top and multiple compartments",
+      "pos": [
+        -0.1882,
+        0.0,
+        -0.5102
+      ],
+      "size": [
+        3.0863,
+        0.6065,
+        0.6796
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_13"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_30",
+      "category": "wall mounted picture frame",
+      "label": "wall mounted picture frame",
+      "desc": "Dark blue rectangular wall art with beige geometric arc patterns and circles",
+      "pos": [
+        -0.3964,
+        1.2083,
+        -3.6436
+      ],
+      "size": [
+        0.95,
+        1.4,
+        0.02
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.707107,
+        0.707107
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_31",
+      "category": "toolbox",
+      "label": "toolbox",
+      "desc": "A weathered red metal toolbox with black handle and front latch",
+      "pos": [
+        1.6848,
+        0.4894,
+        -3.3862
+      ],
+      "size": [
+        0.7284,
+        0.3437,
+        0.2554
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_18"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_32",
+      "category": "double bed",
+      "label": "double bed",
+      "desc": "Modern metal frame double bed with gray bedding and beige pillows",
+      "pos": [
+        -0.3736,
+        0.0,
+        -2.4534
+      ],
+      "size": [
+        1.9376,
+        0.8877,
+        2.134
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_33",
+      "category": "coffee table",
+      "label": "coffee table",
+      "desc": "A bronze pedestal coffee table with dark circular top and tulip base",
+      "pos": [
+        -1.4298,
+        0.0,
+        -3.2599
+      ],
+      "size": [
+        0.6733,
+        0.551,
+        0.6733
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    }
+  ],
+  "scene_complexity": "S2_medium"
+}

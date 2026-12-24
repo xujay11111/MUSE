@@ -1,0 +1,984 @@
+{
+  "room_type": "bedroom",
+  "room_id": "imaginarium_bedroom_05",
+  "layout_mode": "single_room",
+  "source": "imaginarium",
+  "room_envelope": {
+    "bounds_bottom": [
+      [
+        -5.3568,
+        0.0,
+        1.3716
+      ],
+      [
+        2.4432,
+        0.0,
+        1.3716
+      ],
+      [
+        2.4432,
+        0.0,
+        -4.4622
+      ],
+      [
+        -5.3568,
+        0.0,
+        -4.4622
+      ]
+    ],
+    "bounds_top": [
+      [
+        -5.3568,
+        3.95,
+        1.3716
+      ],
+      [
+        2.4432,
+        3.95,
+        1.3716
+      ],
+      [
+        2.4432,
+        3.95,
+        -4.4622
+      ],
+      [
+        -5.3568,
+        3.95,
+        -4.4622
+      ]
+    ]
+  },
+  "floor": {
+    "id": "floor",
+    "polygon": [
+      [
+        -5.3568,
+        0.0,
+        1.3716
+      ],
+      [
+        2.4432,
+        0.0,
+        1.3716
+      ],
+      [
+        2.4432,
+        0.0,
+        -4.4622
+      ],
+      [
+        -5.3568,
+        0.0,
+        -4.4622
+      ]
+    ]
+  },
+  "walls": [
+    {
+      "id": "imaginarium_bedroom_05_north",
+      "room_id": "imaginarium_bedroom_05",
+      "direction": "north",
+      "segment": [
+        [
+          -5.3568,
+          1.3716
+        ],
+        [
+          2.4432,
+          1.3716
+        ]
+      ],
+      "polygon": [
+        [
+          -5.3568,
+          0.0,
+          1.3716
+        ],
+        [
+          -5.3568,
+          3.95,
+          1.3716
+        ],
+        [
+          2.4432,
+          3.95,
+          1.3716
+        ],
+        [
+          2.4432,
+          0.0,
+          1.3716
+        ]
+      ],
+      "width": 7.8,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_bedroom_05_east",
+      "room_id": "imaginarium_bedroom_05",
+      "direction": "east",
+      "segment": [
+        [
+          2.4432,
+          1.3716
+        ],
+        [
+          2.4432,
+          -4.4622
+        ]
+      ],
+      "polygon": [
+        [
+          2.4432,
+          0.0,
+          1.3716
+        ],
+        [
+          2.4432,
+          3.95,
+          1.3716
+        ],
+        [
+          2.4432,
+          3.95,
+          -4.4622
+        ],
+        [
+          2.4432,
+          0.0,
+          -4.4622
+        ]
+      ],
+      "width": 5.8338,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_bedroom_05_south",
+      "room_id": "imaginarium_bedroom_05",
+      "direction": "south",
+      "segment": [
+        [
+          2.4432,
+          -4.4622
+        ],
+        [
+          -5.3568,
+          -4.4622
+        ]
+      ],
+      "polygon": [
+        [
+          2.4432,
+          0.0,
+          -4.4622
+        ],
+        [
+          2.4432,
+          3.95,
+          -4.4622
+        ],
+        [
+          -5.3568,
+          3.95,
+          -4.4622
+        ],
+        [
+          -5.3568,
+          0.0,
+          -4.4622
+        ]
+      ],
+      "width": 7.8,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        -1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_bedroom_05_west",
+      "room_id": "imaginarium_bedroom_05",
+      "direction": "west",
+      "segment": [
+        [
+          -5.3568,
+          -4.4622
+        ],
+        [
+          -5.3568,
+          1.3716
+        ]
+      ],
+      "polygon": [
+        [
+          -5.3568,
+          0.0,
+          -4.4622
+        ],
+        [
+          -5.3568,
+          3.95,
+          -4.4622
+        ],
+        [
+          -5.3568,
+          3.95,
+          1.3716
+        ],
+        [
+          -5.3568,
+          0.0,
+          1.3716
+        ]
+      ],
+      "width": 5.8338,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        -1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    }
+  ],
+  "objects": [
+    {
+      "uid": "obj_1",
+      "category": "vase",
+      "label": "vase",
+      "desc": "A tall tapered white marble vase with natural veining",
+      "pos": [
+        0.525,
+        0.6051,
+        -2.8982
+      ],
+      "size": [
+        0.1122,
+        0.4144,
+        0.1122
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_23"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_2",
+      "category": "handbag",
+      "label": "handbag",
+      "desc": "A white leather tote bag with gold chain straps and circular logo charm",
+      "pos": [
+        0.8499,
+        0.3988,
+        -1.7732
+      ],
+      "size": [
+        0.3917,
+        0.2322,
+        0.1524
+      ],
+      "rot": [
+        -0.007298,
+        -0.433399,
+        0.01383,
+        0.901066
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_22"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_3",
+      "category": "small potted plant",
+      "label": "small potted plant",
+      "desc": "Abundant white daisies with yellow centers in a rustic beige fabric pot",
+      "pos": [
+        -2.9711,
+        0.7288,
+        -2.0374
+      ],
+      "size": [
+        0.5257,
+        0.5659,
+        0.4798
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_24"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_4",
+      "category": "wall mounted picture frame",
+      "label": "wall mounted picture frame",
+      "desc": "Rose gold metal frame displaying delicate pink pressed flower artwork",
+      "pos": [
+        -2.6395,
+        0.7371,
+        -2.0504
+      ],
+      "size": [
+        0.1147,
+        0.1477,
+        0.1003
+      ],
+      "rot": [
+        -1e-06,
+        0.325931,
+        0.0,
+        0.945394
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_24"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_5",
+      "category": "double bed",
+      "label": "double bed",
+      "desc": "Modern white upholstered bed with gray layered bedding and sleek curved headboard",
+      "pos": [
+        -1.0192,
+        0.0,
+        -2.3744
+      ],
+      "size": [
+        2.3543,
+        1.1286,
+        2.3208
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_6",
+      "category": "leather shoe",
+      "label": "leather shoe",
+      "desc": "A brown leather slip-on shoe with visible stitching and gray sole",
+      "pos": [
+        -2.6642,
+        0.038,
+        -0.5576
+      ],
+      "size": [
+        0.0816,
+        0.1147,
+        0.228
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_16"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_7",
+      "category": "leather shoe",
+      "label": "leather shoe",
+      "desc": "A brown leather slip-on shoe with visible stitching and gray sole",
+      "pos": [
+        -2.551,
+        0.038,
+        -0.5576
+      ],
+      "size": [
+        0.0816,
+        0.1147,
+        0.228
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_16"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_8",
+      "category": "coffee table",
+      "label": "coffee table",
+      "desc": "A minimalist gray rectangular coffee table with tapered legs",
+      "pos": [
+        -1.0245,
+        0.0351,
+        0.4222
+      ],
+      "size": [
+        1.9987,
+        0.7362,
+        0.9987
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_16"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_9",
+      "category": "magazine",
+      "label": "magazine",
+      "desc": "Stack of white glossy magazines with interior design cover photo",
+      "pos": [
+        -1.7136,
+        0.7712,
+        0.3965
+      ],
+      "size": [
+        0.2502,
+        0.0386,
+        0.3238
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_8"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_10",
+      "category": "magazine",
+      "label": "magazine",
+      "desc": "Stack of white glossy magazines with interior design cover photo",
+      "pos": [
+        -1.6989,
+        0.8091,
+        0.3825
+      ],
+      "size": [
+        0.2502,
+        0.0386,
+        0.3238
+      ],
+      "rot": [
+        8.1e-05,
+        -1e-06,
+        0.007907,
+        0.999969
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_9"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_11",
+      "category": "cup",
+      "label": "cup",
+      "desc": "A white ceramic cup with spiral ribbed texture and handle",
+      "pos": [
+        -2.6879,
+        0.7371,
+        -1.5978
+      ],
+      "size": [
+        0.1051,
+        0.0653,
+        0.1258
+      ],
+      "rot": [
+        -1e-06,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_24"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_12",
+      "category": "small desktop electronic device",
+      "label": "small desktop electronic device",
+      "desc": "Gray rectangular digital alarm clock with LED display showing time, humidity, and temperature",
+      "pos": [
+        -2.4134,
+        0.7548,
+        -2.0172
+      ],
+      "size": [
+        0.15,
+        0.07,
+        0.045
+      ],
+      "rot": [
+        -4e-06,
+        0.282382,
+        -1.1e-05,
+        0.959302
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_15"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_13",
+      "category": "teacup",
+      "label": "teacup",
+      "desc": "White porcelain teacup and saucer with gray floral pattern and gold trim",
+      "pos": [
+        0.6306,
+        0.6051,
+        -2.6884
+      ],
+      "size": [
+        0.149,
+        0.0704,
+        0.1554
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_23"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_14",
+      "category": "tea set",
+      "label": "tea set",
+      "desc": "White porcelain tea set with grey floral pattern on wooden tray",
+      "pos": [
+        -0.3253,
+        0.7712,
+        0.4258
+      ],
+      "size": [
+        0.4676,
+        0.179,
+        0.2718
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_8"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_15",
+      "category": "vertically placed book",
+      "label": "vertically placed book",
+      "desc": "A red-orange gradient book titled 'MINI SM BOOK' with 2018 edition marking",
+      "pos": [
+        -2.3979,
+        0.6722,
+        -1.9972
+      ],
+      "size": [
+        0.0142,
+        0.1509,
+        0.1596
+      ],
+      "rot": [
+        -0.14331,
+        -0.14331,
+        0.692432,
+        0.692432
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_24"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_16",
+      "category": "carpet",
+      "label": "carpet",
+      "desc": "A dark gray rectangular carpet with subtle textured surface",
+      "pos": [
+        -0.9964,
+        0.0,
+        -0.5305
+      ],
+      "size": [
+        3.8796,
+        0.0862,
+        2.5851
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_17",
+      "category": "chandelier",
+      "label": "chandelier",
+      "desc": "Bronze-finished six-arm chandelier with white fabric shades and ornate scrollwork",
+      "pos": [
+        -0.9696,
+        2.9975,
+        -1.4349
+      ],
+      "size": [
+        1.0393,
+        0.7521,
+        1.0101
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_18",
+      "category": "magazine",
+      "label": "magazine",
+      "desc": "Open interior design magazine with furniture and architecture photos",
+      "pos": [
+        0.3919,
+        0.6051,
+        -2.6423
+      ],
+      "size": [
+        0.2471,
+        0.0543,
+        0.297
+      ],
+      "rot": [
+        -1e-06,
+        0.220131,
+        0.0,
+        0.97547
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_23"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_19",
+      "category": "wall mounted picture frame",
+      "label": "wall mounted picture frame",
+      "desc": "A black and white portrait photograph of a seated man in dark t-shirt",
+      "pos": [
+        -0.9771,
+        1.7741,
+        -3.6389
+      ],
+      "size": [
+        0.7839,
+        1.2032,
+        0.03
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_20",
+      "category": "wardrobe",
+      "label": "wardrobe",
+      "desc": "A tall dark brown wooden armoire with double doors and bottom drawer",
+      "pos": [
+        -2.8872,
+        0.0,
+        -2.8956
+      ],
+      "size": [
+        1.5092,
+        2.5256,
+        0.7581
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_21",
+      "category": "suitcase",
+      "label": "suitcase",
+      "desc": "Worn brown leather vintage suitcase with metal latches",
+      "pos": [
+        -1.0219,
+        0.7712,
+        0.5113
+      ],
+      "size": [
+        0.7534,
+        0.2345,
+        0.563
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_8"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_22",
+      "category": "single sofa chair",
+      "label": "single sofa chair",
+      "desc": "Dark gray tufted button upholstered armchair with curved back",
+      "pos": [
+        0.998,
+        0.0,
+        -1.767
+      ],
+      "size": [
+        0.8246,
+        0.7892,
+        0.9231
+      ],
+      "rot": [
+        -0.0,
+        -0.433461,
+        -0.0,
+        0.901172
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_23",
+      "category": "coffee table",
+      "label": "coffee table",
+      "desc": "A minimalist round black metal side table with slender crossed legs",
+      "pos": [
+        0.4845,
+        0.0,
+        -2.7372
+      ],
+      "size": [
+        0.5591,
+        0.616,
+        0.5591
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_24",
+      "category": "coffee table",
+      "label": "coffee table",
+      "desc": "A dark wooden pedestal coffee table with turned baluster leg and tripod base",
+      "pos": [
+        -2.6383,
+        0.0,
+        -1.9887
+      ],
+      "size": [
+        1.0087,
+        0.7371,
+        1.0087
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_25",
+      "category": "wardrobe",
+      "label": "wardrobe",
+      "desc": "A tall dark gray wardrobe with four compartments and small round knobs",
+      "pos": [
+        -3.5367,
+        0.0,
+        -3.8686
+      ],
+      "size": [
+        3.012,
+        3.951,
+        1.1473
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_26",
+      "category": "wardrobe",
+      "label": "wardrobe",
+      "desc": "A tall dark gray wardrobe with four compartments and small round knobs",
+      "pos": [
+        1.2803,
+        0.0,
+        -3.8687
+      ],
+      "size": [
+        2.3272,
+        3.951,
+        1.1473
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_27",
+      "category": "floor lamp",
+      "label": "floor lamp",
+      "desc": "A modern tripod floor lamp with gray fabric drum shade and brown wooden legs",
+      "pos": [
+        1.1357,
+        0.0,
+        -2.9344
+      ],
+      "size": [
+        0.7,
+        1.8475,
+        0.7
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    }
+  ],
+  "scene_complexity": "S1_simple"
+}

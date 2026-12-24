@@ -1,0 +1,1171 @@
+{
+  "room_type": "bedroom",
+  "room_id": "imaginarium_bedroom_02",
+  "layout_mode": "single_room",
+  "source": "imaginarium",
+  "room_envelope": {
+    "bounds_bottom": [
+      [
+        -2.4703,
+        0.0,
+        1.5763
+      ],
+      [
+        2.6195,
+        0.0,
+        1.5763
+      ],
+      [
+        2.6195,
+        0.0,
+        -3.7519
+      ],
+      [
+        -2.4703,
+        0.0,
+        -3.7519
+      ]
+    ],
+    "bounds_top": [
+      [
+        -2.4703,
+        3.95,
+        1.5763
+      ],
+      [
+        2.6195,
+        3.95,
+        1.5763
+      ],
+      [
+        2.6195,
+        3.95,
+        -3.7519
+      ],
+      [
+        -2.4703,
+        3.95,
+        -3.7519
+      ]
+    ]
+  },
+  "floor": {
+    "id": "floor",
+    "polygon": [
+      [
+        -2.4703,
+        0.0,
+        1.5763
+      ],
+      [
+        2.6195,
+        0.0,
+        1.5763
+      ],
+      [
+        2.6195,
+        0.0,
+        -3.7519
+      ],
+      [
+        -2.4703,
+        0.0,
+        -3.7519
+      ]
+    ]
+  },
+  "walls": [
+    {
+      "id": "imaginarium_bedroom_02_north",
+      "room_id": "imaginarium_bedroom_02",
+      "direction": "north",
+      "segment": [
+        [
+          -2.4703,
+          1.5763
+        ],
+        [
+          2.6195,
+          1.5763
+        ]
+      ],
+      "polygon": [
+        [
+          -2.4703,
+          0.0,
+          1.5763
+        ],
+        [
+          -2.4703,
+          3.95,
+          1.5763
+        ],
+        [
+          2.6195,
+          3.95,
+          1.5763
+        ],
+        [
+          2.6195,
+          0.0,
+          1.5763
+        ]
+      ],
+      "width": 5.0898,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_bedroom_02_east",
+      "room_id": "imaginarium_bedroom_02",
+      "direction": "east",
+      "segment": [
+        [
+          2.6195,
+          1.5763
+        ],
+        [
+          2.6195,
+          -3.7519
+        ]
+      ],
+      "polygon": [
+        [
+          2.6195,
+          0.0,
+          1.5763
+        ],
+        [
+          2.6195,
+          3.95,
+          1.5763
+        ],
+        [
+          2.6195,
+          3.95,
+          -3.7519
+        ],
+        [
+          2.6195,
+          0.0,
+          -3.7519
+        ]
+      ],
+      "width": 5.3282,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_bedroom_02_south",
+      "room_id": "imaginarium_bedroom_02",
+      "direction": "south",
+      "segment": [
+        [
+          2.6195,
+          -3.7519
+        ],
+        [
+          -2.4703,
+          -3.7519
+        ]
+      ],
+      "polygon": [
+        [
+          2.6195,
+          0.0,
+          -3.7519
+        ],
+        [
+          2.6195,
+          3.95,
+          -3.7519
+        ],
+        [
+          -2.4703,
+          3.95,
+          -3.7519
+        ],
+        [
+          -2.4703,
+          0.0,
+          -3.7519
+        ]
+      ],
+      "width": 5.0898,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        -1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_bedroom_02_west",
+      "room_id": "imaginarium_bedroom_02",
+      "direction": "west",
+      "segment": [
+        [
+          -2.4703,
+          -3.7519
+        ],
+        [
+          -2.4703,
+          1.5763
+        ]
+      ],
+      "polygon": [
+        [
+          -2.4703,
+          0.0,
+          -3.7519
+        ],
+        [
+          -2.4703,
+          3.95,
+          -3.7519
+        ],
+        [
+          -2.4703,
+          3.95,
+          1.5763
+        ],
+        [
+          -2.4703,
+          0.0,
+          1.5763
+        ]
+      ],
+      "width": 5.3282,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        -1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    }
+  ],
+  "objects": [
+    {
+      "uid": "obj_1",
+      "category": "alarm clock",
+      "label": "alarm clock",
+      "desc": "A mint green vintage alarm clock with white metal bells and Roman numeral face",
+      "pos": [
+        -1.049,
+        0.4535,
+        -3.3007
+      ],
+      "size": [
+        0.1317,
+        0.1742,
+        0.0667
+      ],
+      "rot": [
+        -0.0,
+        0.313914,
+        0.0,
+        0.949451
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_27"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_2",
+      "category": "small potted plant",
+      "label": "small potted plant",
+      "desc": "A grey-green succulent aloe plant in white glossy ceramic bowl",
+      "pos": [
+        1.4769,
+        0.4914,
+        -3.4472
+      ],
+      "size": [
+        0.3354,
+        0.4066,
+        0.2988
+      ],
+      "rot": [
+        -0.001286,
+        -0.417495,
+        -0.002129,
+        0.908676
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_26"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_3",
+      "category": "leather shoe",
+      "label": "leather shoe",
+      "desc": "A brown leather slip-on shoe with visible stitching and gray sole",
+      "pos": [
+        -1.1159,
+        0.0173,
+        -2.2284
+      ],
+      "size": [
+        0.0816,
+        0.1147,
+        0.228
+      ],
+      "rot": [
+        -0.0,
+        -0.616189,
+        -0.0,
+        0.787599
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_22"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_4",
+      "category": "leather shoe",
+      "label": "leather shoe",
+      "desc": "A brown leather slip-on shoe with visible stitching and gray sole",
+      "pos": [
+        -1.1181,
+        0.0173,
+        -2.3928
+      ],
+      "size": [
+        0.0816,
+        0.1147,
+        0.228
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_22"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_5",
+      "category": "desktop photo frame",
+      "label": "desktop photo frame",
+      "desc": "Dark gray framed photo with white matting and wooden easel stand",
+      "pos": [
+        1.7099,
+        0.74,
+        -1.3152
+      ],
+      "size": [
+        0.2008,
+        0.2497,
+        0.1003
+      ],
+      "rot": [
+        -0.0,
+        -0.540684,
+        -0.0,
+        0.841226
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_28"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_6",
+      "category": "small storage box",
+      "label": "small storage box",
+      "desc": "Wooden storage box with rope handles and engraved initials WEC",
+      "pos": [
+        1.9157,
+        2.1226,
+        -0.0505
+      ],
+      "size": [
+        1.1663,
+        0.464,
+        0.5291
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_33"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_7",
+      "category": "food",
+      "label": "food",
+      "desc": "A sesame seed burger with double beef patties, lettuce, tomato, and cheese",
+      "pos": [
+        1.3079,
+        0.7421,
+        -1.7347
+      ],
+      "size": [
+        0.1566,
+        0.0874,
+        0.1542
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_28"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_8",
+      "category": "snack",
+      "label": "snack",
+      "desc": "White cardboard french fries container with red text and illustrated fries",
+      "pos": [
+        1.6172,
+        0.74,
+        -1.5401
+      ],
+      "size": [
+        0.0897,
+        0.1552,
+        0.0872
+      ],
+      "rot": [
+        -1e-06,
+        -0.0,
+        -1e-06,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_28"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_9",
+      "category": "magazine",
+      "label": "magazine",
+      "desc": "A rolled white magazine with architectural yacht designs and technical diagrams",
+      "pos": [
+        -1.1665,
+        0.0759,
+        -2.7403
+      ],
+      "size": [
+        0.2471,
+        0.0543,
+        0.297
+      ],
+      "rot": [
+        0.003515,
+        -0.821739,
+        -0.003122,
+        0.569844
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_11"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_10",
+      "category": "magazine",
+      "label": "magazine",
+      "desc": "Stack of white glossy magazines with interior design cover photo",
+      "pos": [
+        1.4567,
+        0.4535,
+        -3.4227
+      ],
+      "size": [
+        0.2502,
+        0.0386,
+        0.3238
+      ],
+      "rot": [
+        -1e-06,
+        -0.417493,
+        1e-06,
+        0.90868
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_26"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_11",
+      "category": "magazine",
+      "label": "magazine",
+      "desc": "Stack of white glossy magazines with interior design cover photo",
+      "pos": [
+        -1.2109,
+        0.0,
+        -2.6805
+      ],
+      "size": [
+        0.2502,
+        0.0386,
+        0.3238
+      ],
+      "rot": [
+        -0.0,
+        -0.821747,
+        -0.0,
+        0.569853
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_12",
+      "category": "magazine",
+      "label": "magazine",
+      "desc": "Stack of white glossy magazines with interior design cover photo",
+      "pos": [
+        -1.2079,
+        0.038,
+        -2.6883
+      ],
+      "size": [
+        0.2502,
+        0.0386,
+        0.3238
+      ],
+      "rot": [
+        0.000741,
+        -0.821746,
+        -0.001392,
+        0.569852
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_11"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_13",
+      "category": "tv remote control",
+      "label": "tv remote control",
+      "desc": "A gray TV remote control with colorful function buttons",
+      "pos": [
+        1.3294,
+        0.74,
+        -1.217
+      ],
+      "size": [
+        0.0663,
+        0.0251,
+        0.265
+      ],
+      "rot": [
+        -0.0,
+        -0.40288,
+        -0.0,
+        0.915253
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_28"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_14",
+      "category": "fruit basket",
+      "label": "fruit basket",
+      "desc": "White perforated ceramic fruit bowl filled with assorted fresh fruits",
+      "pos": [
+        1.1667,
+        0.7647,
+        -1.4188
+      ],
+      "size": [
+        0.2406,
+        0.1299,
+        0.2285
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_28"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_15",
+      "category": "guitar bass",
+      "label": "guitar bass",
+      "desc": "A wooden acoustic guitar with natural grain finish and dark fretboard",
+      "pos": [
+        2.0978,
+        0.0,
+        0.7261
+      ],
+      "size": [
+        0.4653,
+        1.198,
+        0.1867
+      ],
+      "rot": [
+        -0.223368,
+        -0.460279,
+        -0.120859,
+        0.850672
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_16",
+      "category": "suitcase",
+      "label": "suitcase",
+      "desc": "Vintage brown leather suitcase with travel stickers and metal corners",
+      "pos": [
+        2.0408,
+        2.5866,
+        -0.0338
+      ],
+      "size": [
+        0.6617,
+        0.2444,
+        0.5483
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_33"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_17",
+      "category": "floor lamp",
+      "label": "floor lamp",
+      "desc": "A gray adjustable desk lamp with dual-joint articulating arm and round base",
+      "pos": [
+        1.5858,
+        0.74,
+        -1.0211
+      ],
+      "size": [
+        0.1414,
+        0.5124,
+        0.2689
+      ],
+      "rot": [
+        -0.0,
+        0.997825,
+        0.0,
+        -0.065916
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_28"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_18",
+      "category": "beverage can",
+      "label": "beverage can",
+      "desc": "Red aluminum beverage can with condensation droplets and 0.33L marking",
+      "pos": [
+        1.569,
+        0.74,
+        -1.752
+      ],
+      "size": [
+        0.0893,
+        0.1777,
+        0.0893
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_28"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_19",
+      "category": "shopping bag",
+      "label": "shopping bag",
+      "desc": "Brown kraft paper shopping bag with black rope handles",
+      "pos": [
+        0.3526,
+        0.7067,
+        0.354
+      ],
+      "size": [
+        0.2265,
+        0.34,
+        0.1002
+      ],
+      "rot": [
+        -4.9e-05,
+        -0.640762,
+        5.9e-05,
+        0.76774
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_31"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_20",
+      "category": "military bag",
+      "label": "military bag",
+      "desc": "Olive brown canvas messenger bag with dual buckle straps",
+      "pos": [
+        -1.4944,
+        0.6814,
+        0.3255
+      ],
+      "size": [
+        0.67,
+        0.4535,
+        0.4296
+      ],
+      "rot": [
+        0.0,
+        0.927693,
+        -0.0,
+        -0.373343
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_31"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_21",
+      "category": "double bed",
+      "label": "double bed",
+      "desc": "Modern dark wood double bed with gray floral patterned bedding and upholstered headboard",
+      "pos": [
+        -0.0249,
+        0.0,
+        -2.3028
+      ],
+      "size": [
+        1.8756,
+        1.079,
+        2.6874
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_22",
+      "category": "carpet",
+      "label": "carpet",
+      "desc": "Gray rectangular carpet with subtle textured pattern",
+      "pos": [
+        -0.3685,
+        0.0,
+        -1.1057
+      ],
+      "size": [
+        3.3036,
+        0.0293,
+        2.8719
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_23",
+      "category": "curtain",
+      "label": "curtain",
+      "desc": "A taupe linen tab-top curtain panel with wooden rod and finials",
+      "pos": [
+        2.283,
+        0.2849,
+        -1.9802
+      ],
+      "size": [
+        2.0278,
+        2.689,
+        0.1152
+      ],
+      "rot": [
+        0.0,
+        -0.681998,
+        0.0,
+        0.731354
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_24",
+      "category": "plate",
+      "label": "plate",
+      "desc": "A gray round plate with concentric brown rim bands",
+      "pos": [
+        1.2742,
+        0.74,
+        -1.736
+      ],
+      "size": [
+        0.2292,
+        0.0206,
+        0.2294
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_28"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_25",
+      "category": "backrest chair",
+      "label": "backrest chair",
+      "desc": "Modern armchair with wooden sled base frame and mauve upholstered seat and backrest",
+      "pos": [
+        1.8065,
+        0.0,
+        -2.836
+      ],
+      "size": [
+        0.6269,
+        0.8805,
+        0.5133
+      ],
+      "rot": [
+        -0.0,
+        -0.366501,
+        -0.0,
+        0.930418
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_26",
+      "category": "coffee table",
+      "label": "coffee table",
+      "desc": "A dark walnut round coffee table with three angled legs and cross support",
+      "pos": [
+        1.445,
+        0.0,
+        -3.426
+      ],
+      "size": [
+        0.46,
+        0.4535,
+        0.4362
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_27",
+      "category": "coffee table",
+      "label": "coffee table",
+      "desc": "A dark walnut round coffee table with three angled legs and cross support",
+      "pos": [
+        -1.1277,
+        0.0,
+        -3.426
+      ],
+      "size": [
+        0.46,
+        0.4535,
+        0.4362
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_28",
+      "category": "coffee table",
+      "label": "coffee table",
+      "desc": "Round dark marble top coffee table with black metal legs",
+      "pos": [
+        1.5139,
+        0.0,
+        -1.4439
+      ],
+      "size": [
+        1.1997,
+        0.74,
+        1.1997
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_29",
+      "category": "desktop table lamp",
+      "label": "desktop table lamp",
+      "desc": "A classic table lamp with gray tapered shade and natural wood base",
+      "pos": [
+        -1.1057,
+        0.4449,
+        -3.4752
+      ],
+      "size": [
+        0.3043,
+        0.5902,
+        0.3043
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_27"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_30",
+      "category": "wall mounted lcd tv",
+      "label": "wall mounted lcd tv",
+      "desc": "A large curved screen LCD TV with V-shaped stand",
+      "pos": [
+        -0.5291,
+        0.7068,
+        0.311
+      ],
+      "size": [
+        1.3621,
+        0.8818,
+        0.3098
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_31"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_31",
+      "category": "tv cabinet",
+      "label": "tv cabinet",
+      "desc": "Mid-century modern walnut TV cabinet with gray chevron-patterned side doors and open shelving",
+      "pos": [
+        -0.6349,
+        0.0,
+        0.2536
+      ],
+      "size": [
+        2.4263,
+        0.7068,
+        0.5681
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        -0.0,
+        -0.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_32",
+      "category": "wall mounted picture frame",
+      "label": "wall mounted picture frame",
+      "desc": "Rectangular canvas print featuring a geometric low-poly cat portrait in brown and gray tones",
+      "pos": [
+        0.0351,
+        1.288,
+        -3.6517
+      ],
+      "size": [
+        1.045,
+        1.54,
+        0.02
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_33",
+      "category": "wardrobe",
+      "label": "wardrobe",
+      "desc": "A tall dark brown wooden armoire with double doors and bottom drawer",
+      "pos": [
+        1.8275,
+        0.0,
+        0.0133
+      ],
+      "size": [
+        1.2684,
+        2.1226,
+        0.6371
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_34",
+      "category": "chandelier",
+      "label": "chandelier",
+      "desc": "Black metal cage pendant light with cylindrical cage design",
+      "pos": [
+        1.0006,
+        2.8444,
+        -2.7166
+      ],
+      "size": [
+        0.1612,
+        0.7756,
+        0.1612
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        -0.0,
+        -0.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    }
+  ],
+  "scene_complexity": "S2_medium"
+}

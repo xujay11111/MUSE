@@ -1,0 +1,1299 @@
+{
+  "room_type": "bedroom",
+  "room_id": "imaginarium_bedroom_14",
+  "layout_mode": "single_room",
+  "source": "imaginarium",
+  "room_envelope": {
+    "bounds_bottom": [
+      [
+        -3.9806,
+        0.0,
+        2.5704
+      ],
+      [
+        1.3525,
+        0.0,
+        2.5704
+      ],
+      [
+        1.3525,
+        0.0,
+        -4.0081
+      ],
+      [
+        -3.9806,
+        0.0,
+        -4.0081
+      ]
+    ],
+    "bounds_top": [
+      [
+        -3.9806,
+        3.95,
+        2.5704
+      ],
+      [
+        1.3525,
+        3.95,
+        2.5704
+      ],
+      [
+        1.3525,
+        3.95,
+        -4.0081
+      ],
+      [
+        -3.9806,
+        3.95,
+        -4.0081
+      ]
+    ]
+  },
+  "floor": {
+    "id": "floor",
+    "polygon": [
+      [
+        -3.9806,
+        0.0,
+        2.5704
+      ],
+      [
+        1.3525,
+        0.0,
+        2.5704
+      ],
+      [
+        1.3525,
+        0.0,
+        -4.0081
+      ],
+      [
+        -3.9806,
+        0.0,
+        -4.0081
+      ]
+    ]
+  },
+  "walls": [
+    {
+      "id": "imaginarium_bedroom_14_north",
+      "room_id": "imaginarium_bedroom_14",
+      "direction": "north",
+      "segment": [
+        [
+          -3.9806,
+          2.5704
+        ],
+        [
+          1.3525,
+          2.5704
+        ]
+      ],
+      "polygon": [
+        [
+          -3.9806,
+          0.0,
+          2.5704
+        ],
+        [
+          -3.9806,
+          3.95,
+          2.5704
+        ],
+        [
+          1.3525,
+          3.95,
+          2.5704
+        ],
+        [
+          1.3525,
+          0.0,
+          2.5704
+        ]
+      ],
+      "width": 5.3331,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_bedroom_14_east",
+      "room_id": "imaginarium_bedroom_14",
+      "direction": "east",
+      "segment": [
+        [
+          1.3525,
+          2.5704
+        ],
+        [
+          1.3525,
+          -4.0081
+        ]
+      ],
+      "polygon": [
+        [
+          1.3525,
+          0.0,
+          2.5704
+        ],
+        [
+          1.3525,
+          3.95,
+          2.5704
+        ],
+        [
+          1.3525,
+          3.95,
+          -4.0081
+        ],
+        [
+          1.3525,
+          0.0,
+          -4.0081
+        ]
+      ],
+      "width": 6.5785,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_bedroom_14_south",
+      "room_id": "imaginarium_bedroom_14",
+      "direction": "south",
+      "segment": [
+        [
+          1.3525,
+          -4.0081
+        ],
+        [
+          -3.9806,
+          -4.0081
+        ]
+      ],
+      "polygon": [
+        [
+          1.3525,
+          0.0,
+          -4.0081
+        ],
+        [
+          1.3525,
+          3.95,
+          -4.0081
+        ],
+        [
+          -3.9806,
+          3.95,
+          -4.0081
+        ],
+        [
+          -3.9806,
+          0.0,
+          -4.0081
+        ]
+      ],
+      "width": 5.3331,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        -1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_bedroom_14_west",
+      "room_id": "imaginarium_bedroom_14",
+      "direction": "west",
+      "segment": [
+        [
+          -3.9806,
+          -4.0081
+        ],
+        [
+          -3.9806,
+          2.5704
+        ]
+      ],
+      "polygon": [
+        [
+          -3.9806,
+          0.0,
+          -4.0081
+        ],
+        [
+          -3.9806,
+          3.95,
+          -4.0081
+        ],
+        [
+          -3.9806,
+          3.95,
+          2.5704
+        ],
+        [
+          -3.9806,
+          0.0,
+          2.5704
+        ]
+      ],
+      "width": 6.5785,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        -1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    }
+  ],
+  "objects": [
+    {
+      "uid": "obj_1",
+      "category": "ceiling fan",
+      "label": "ceiling fan",
+      "desc": "A gray four-blade ceiling fan with cylindrical motor housing and central downrod",
+      "pos": [
+        -1.2726,
+        3.2645,
+        -0.792
+      ],
+      "size": [
+        1.4629,
+        0.5163,
+        1.4629
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_2",
+      "category": "keyboard",
+      "label": "keyboard",
+      "desc": "A slim white wireless keyboard with minimalist design",
+      "pos": [
+        0.5153,
+        1.3587,
+        -1.7693
+      ],
+      "size": [
+        0.3255,
+        0.0103,
+        0.1373
+      ],
+      "rot": [
+        -1e-06,
+        -0.707107,
+        7e-06,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_28"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_3",
+      "category": "laptop computer",
+      "label": "laptop computer",
+      "desc": "A light gray laptop with white keyboard and NEXT branding",
+      "pos": [
+        0.8974,
+        1.3587,
+        -1.8135
+      ],
+      "size": [
+        0.383,
+        0.2571,
+        0.2824
+      ],
+      "rot": [
+        -5e-06,
+        -0.707107,
+        -7e-06,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_28"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_4",
+      "category": "floor fan",
+      "label": "floor fan",
+      "desc": "A vintage mint green metal desk fan with protective wire cage and brass-colored blades",
+      "pos": [
+        -1.3411,
+        2.04,
+        -3.5829
+      ],
+      "size": [
+        0.3991,
+        0.5388,
+        0.3172
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_35"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_5",
+      "category": "globe",
+      "label": "globe",
+      "desc": "A light blue and beige desktop globe with gray stand and meridian ring",
+      "pos": [
+        1.0161,
+        1.3587,
+        -2.5316
+      ],
+      "size": [
+        0.4607,
+        0.6682,
+        0.428
+      ],
+      "rot": [
+        -1e-06,
+        -0.707107,
+        7e-06,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_28"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_6",
+      "category": "clock",
+      "label": "clock",
+      "desc": "A minimalist gray round wall clock with simple hour markers",
+      "pos": [
+        -2.7038,
+        2.6725,
+        -3.7641
+      ],
+      "size": [
+        0.6577,
+        0.6577,
+        0.1164
+      ],
+      "rot": [
+        3.9e-05,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_7",
+      "category": "desk",
+      "label": "desk",
+      "desc": "Vintage beige desk with wooden top and dual pedestals with drawers",
+      "pos": [
+        0.7479,
+        0.0,
+        0.4926
+      ],
+      "size": [
+        2.2798,
+        1.0978,
+        1.1612
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_8",
+      "category": "plastic water bucket",
+      "label": "plastic water bucket",
+      "desc": "A large translucent blue water jug with blue cap",
+      "pos": [
+        -1.9105,
+        0.0,
+        -3.0612
+      ],
+      "size": [
+        0.3898,
+        0.7191,
+        0.3898
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_9",
+      "category": "desktop mouse",
+      "label": "desktop mouse",
+      "desc": "A minimalist white wireless mouse with smooth matte finish",
+      "pos": [
+        0.544,
+        1.3587,
+        -1.3616
+      ],
+      "size": [
+        0.0529,
+        0.0285,
+        0.1133
+      ],
+      "rot": [
+        -5e-06,
+        -0.707107,
+        -7e-06,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_27"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_10",
+      "category": "office cardboard box",
+      "label": "office cardboard box",
+      "desc": "Brown cardboard storage box with lid and oval handles",
+      "pos": [
+        -0.4721,
+        2.04,
+        -3.5362
+      ],
+      "size": [
+        0.2995,
+        0.2461,
+        0.4586
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_34"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_11",
+      "category": "office cardboard box",
+      "label": "office cardboard box",
+      "desc": "Gray cardboard storage box with lid and label holder",
+      "pos": [
+        -0.8391,
+        2.04,
+        -3.5662
+      ],
+      "size": [
+        0.3626,
+        0.2543,
+        0.5335
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_34"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_12",
+      "category": "suitcase",
+      "label": "suitcase",
+      "desc": "Olive green vintage suitcase with travel stickers and worn leather handle",
+      "pos": [
+        0.191,
+        2.04,
+        -3.596
+      ],
+      "size": [
+        0.6938,
+        0.5679,
+        0.2392
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_34"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_13",
+      "category": "mouse",
+      "label": "mouse",
+      "desc": "A gray gaming mouse with green logo and textured geometric pattern surface",
+      "pos": [
+        0.4972,
+        1.0977,
+        0.7942
+      ],
+      "size": [
+        0.0617,
+        0.0348,
+        0.116
+      ],
+      "rot": [
+        -5e-06,
+        -0.707107,
+        -7e-06,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_32"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_14",
+      "category": "toilet paper roll",
+      "label": "toilet paper roll",
+      "desc": "A white toilet paper roll with embossed decorative pattern",
+      "pos": [
+        0.6484,
+        1.3587,
+        -1.0555
+      ],
+      "size": [
+        0.1086,
+        0.098,
+        0.1103
+      ],
+      "rot": [
+        -5e-06,
+        -0.707107,
+        -7e-06,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_28"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_15",
+      "category": "computer monitor",
+      "label": "computer monitor",
+      "desc": "Modern gray monitor displaying vibrant neon purple and pink geometric wallpaper",
+      "pos": [
+        0.8671,
+        1.0977,
+        0.4498
+      ],
+      "size": [
+        0.8631,
+        0.6016,
+        0.326
+      ],
+      "rot": [
+        -5e-06,
+        -0.707107,
+        -7e-06,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_7"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_16",
+      "category": "keyboard",
+      "label": "keyboard",
+      "desc": "RGB backlit mechanical gaming keyboard with gradient color lighting effects",
+      "pos": [
+        0.4534,
+        1.0977,
+        0.3412
+      ],
+      "size": [
+        0.3744,
+        0.0311,
+        0.1098
+      ],
+      "rot": [
+        -1e-06,
+        -0.707107,
+        7e-06,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_7"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_17",
+      "category": "gaming chair",
+      "label": "gaming chair",
+      "desc": "Black gaming chair with red racing stripes and high backrest",
+      "pos": [
+        -1.0727,
+        0.0,
+        0.4717
+      ],
+      "size": [
+        0.7923,
+        1.2735,
+        0.7102
+      ],
+      "rot": [
+        -0.0,
+        0.028247,
+        0.0,
+        0.999601
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_18",
+      "category": "computer tower or desktop computer",
+      "label": "computer tower or desktop computer",
+      "desc": "A gray PC tower with RGB cooling fans and mesh ventilation panels",
+      "pos": [
+        1.0576,
+        1.0977,
+        1.1794
+      ],
+      "size": [
+        0.2484,
+        0.5904,
+        0.521
+      ],
+      "rot": [
+        -5e-06,
+        -0.707107,
+        -7e-06,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_7"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_19",
+      "category": "bunk bed",
+      "label": "bunk bed",
+      "desc": "Light wood bunk bed with vertical slat panels and aqua quilted bedding",
+      "pos": [
+        -2.96,
+        0.0,
+        -0.2614
+      ],
+      "size": [
+        2.2338,
+        2.2258,
+        1.8563
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_20",
+      "category": "gaming headset",
+      "label": "gaming headset",
+      "desc": "Light gray over-ear gaming headset with circular ear cups and center button",
+      "pos": [
+        0.4617,
+        1.0977,
+        1.175
+      ],
+      "size": [
+        0.2018,
+        0.08,
+        0.1942
+      ],
+      "rot": [
+        -5e-06,
+        -0.707107,
+        -7e-06,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_7"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_21",
+      "category": "guitar bass",
+      "label": "guitar bass",
+      "desc": "A sunburst brown electric bass guitar with white pickguard and chrome hardware",
+      "pos": [
+        1.2493,
+        1.6586,
+        -1.8151
+      ],
+      "size": [
+        0.5177,
+        1.4997,
+        0.1007
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_22",
+      "category": "guitar bass",
+      "label": "guitar bass",
+      "desc": "A wooden bass guitar with natural wood grain body and dark fretboard",
+      "pos": [
+        1.2894,
+        1.6586,
+        -1.0908
+      ],
+      "size": [
+        0.4052,
+        1.4987,
+        0.0765
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_23",
+      "category": "carpet",
+      "label": "carpet",
+      "desc": "Oval braided rug with muted brown and gray concentric rings",
+      "pos": [
+        -1.9999,
+        0.0,
+        -0.3596
+      ],
+      "size": [
+        1.5994,
+        0.0104,
+        0.9188
+      ],
+      "rot": [
+        -0.0,
+        -0.698906,
+        -0.0,
+        0.715214
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_24",
+      "category": "clothes basket",
+      "label": "clothes basket",
+      "desc": "A gray woven plastic basket with white laundry and handle cutouts",
+      "pos": [
+        -2.4274,
+        0.0,
+        0.4672
+      ],
+      "size": [
+        0.853,
+        0.4605,
+        0.5188
+      ],
+      "rot": [
+        -0.0,
+        0.692259,
+        0.0,
+        0.721649
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_25",
+      "category": "trash bin",
+      "label": "trash bin",
+      "desc": "A simple black plastic cylindrical waste bin with rolled rim",
+      "pos": [
+        -0.0588,
+        0.0,
+        -1.1487
+      ],
+      "size": [
+        0.3486,
+        0.4055,
+        0.3505
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_26",
+      "category": "hanging cloth",
+      "label": "hanging cloth",
+      "desc": "Gray tattered banner with red cross symbol and handwritten text",
+      "pos": [
+        -0.0974,
+        2.6896,
+        -3.811
+      ],
+      "size": [
+        2.0074,
+        0.6818,
+        0.0699
+      ],
+      "rot": [
+        -0.0,
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_27",
+      "category": "desktop mouse pad",
+      "label": "desktop mouse pad",
+      "desc": "A long rectangular dark gray textured mouse pad with slim profile",
+      "pos": [
+        0.5484,
+        1.3587,
+        -1.3405
+      ],
+      "size": [
+        0.3292,
+        0.01,
+        0.2701
+      ],
+      "rot": [
+        -5e-06,
+        -0.707107,
+        -7e-06,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_28"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_28",
+      "category": "desk",
+      "label": "desk",
+      "desc": "A traditional dark walnut writing desk with turned legs and five drawers with round knobs",
+      "pos": [
+        0.7326,
+        0.0,
+        -1.8433
+      ],
+      "size": [
+        2.3855,
+        1.3479,
+        1.2325
+      ],
+      "rot": [
+        -0.0,
+        -0.707081,
+        -0.0,
+        0.707133
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_29",
+      "category": "blueprint",
+      "label": "blueprint",
+      "desc": "Blue architectural blueprint with red markings and corner pins",
+      "pos": [
+        -3.872,
+        2.3714,
+        -0.8977
+      ],
+      "size": [
+        0.6297,
+        0.9237,
+        0.0687
+      ],
+      "rot": [
+        0.5,
+        -0.5,
+        -0.5,
+        0.5
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_30",
+      "category": "map",
+      "label": "map",
+      "desc": "A worn fabric map of the United States with marked locations and pins",
+      "pos": [
+        -3.9121,
+        2.3822,
+        -2.5172
+      ],
+      "size": [
+        1.5334,
+        0.9413,
+        0.0969
+      ],
+      "rot": [
+        0.707107,
+        0.0,
+        -0.707107,
+        0.0
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_31",
+      "category": "speaker",
+      "label": "speaker",
+      "desc": "A vintage wooden bookshelf speaker with dual drivers and dark walnut finish",
+      "pos": [
+        1.1186,
+        1.3587,
+        -0.8143
+      ],
+      "size": [
+        0.254,
+        0.4044,
+        0.292
+      ],
+      "rot": [
+        -5e-06,
+        -0.707107,
+        -7e-06,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_28"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_32",
+      "category": "tablet computer",
+      "label": "tablet computer",
+      "desc": "A slim black tablet computer with minimalist design and thin profile",
+      "pos": [
+        0.448,
+        1.0977,
+        0.7813
+      ],
+      "size": [
+        0.463,
+        0.0142,
+        0.2931
+      ],
+      "rot": [
+        -1e-06,
+        -0.707107,
+        7e-06,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_7"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_33",
+      "category": "wall mounted picture frame",
+      "label": "wall mounted picture frame",
+      "desc": "Rectangular canvas print featuring a geometric low-poly cat portrait in brown and gray tones",
+      "pos": [
+        1.3374,
+        1.6666,
+        0.465
+      ],
+      "size": [
+        1.0779,
+        1.5884,
+        0.0206
+      ],
+      "rot": [
+        0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_34",
+      "category": "storage locker",
+      "label": "storage locker",
+      "desc": "A tall gray wardrobe with three doors and two bottom drawers with silver handles",
+      "pos": [
+        -0.1442,
+        0.0,
+        -3.5263
+      ],
+      "size": [
+        1.8326,
+        2.04,
+        0.5963
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_35",
+      "category": "storage locker",
+      "label": "storage locker",
+      "desc": "A tall gray wardrobe with three doors and two bottom drawers with silver handles",
+      "pos": [
+        -2.0182,
+        0.0,
+        -3.5263
+      ],
+      "size": [
+        1.8326,
+        2.04,
+        0.5963
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_36",
+      "category": "skateboard",
+      "label": "skateboard",
+      "desc": "A dark brown wooden skateboard with reddish-brown wheels and curved kicktails",
+      "pos": [
+        -2.3831,
+        2.1114,
+        -3.8073
+      ],
+      "size": [
+        0.9174,
+        0.1254,
+        0.2324
+      ],
+      "rot": [
+        0.439322,
+        0.0,
+        -0.0,
+        0.89833
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_35"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_37",
+      "category": "basketball",
+      "label": "basketball",
+      "desc": "Orange basketball with black curved seam lines",
+      "pos": [
+        -1.7094,
+        2.04,
+        -3.6605
+      ],
+      "size": [
+        0.2897,
+        0.2893,
+        0.29
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_35"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_38",
+      "category": "office chair",
+      "label": "office chair",
+      "desc": "A dark brown high-back office chair with armrests and silver four-star base",
+      "pos": [
+        -0.2693,
+        0.0,
+        -1.9897
+      ],
+      "size": [
+        0.6151,
+        1.154,
+        0.6151
+      ],
+      "rot": [
+        -0.0,
+        0.222252,
+        0.0,
+        0.974989
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_39",
+      "category": "clothes basket",
+      "label": "clothes basket",
+      "desc": "A brown woven basket with herringbone pattern texture",
+      "pos": [
+        0.4094,
+        0.0,
+        1.9202
+      ],
+      "size": [
+        0.4,
+        0.4565,
+        0.4004
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    }
+  ],
+  "scene_complexity": "S2_medium"
+}

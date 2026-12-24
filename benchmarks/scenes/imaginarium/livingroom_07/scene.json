@@ -1,0 +1,1169 @@
+{
+  "room_type": "living_room",
+  "room_id": "imaginarium_livingroom_07",
+  "layout_mode": "single_room",
+  "source": "imaginarium",
+  "room_envelope": {
+    "bounds_bottom": [
+      [
+        -3.6457,
+        0.0,
+        3.8016
+      ],
+      [
+        1.0717,
+        0.0,
+        3.8016
+      ],
+      [
+        1.0717,
+        0.0,
+        -1.1306
+      ],
+      [
+        -3.6457,
+        0.0,
+        -1.1306
+      ]
+    ],
+    "bounds_top": [
+      [
+        -3.6457,
+        3.9347,
+        3.8016
+      ],
+      [
+        1.0717,
+        3.9347,
+        3.8016
+      ],
+      [
+        1.0717,
+        3.9347,
+        -1.1306
+      ],
+      [
+        -3.6457,
+        3.9347,
+        -1.1306
+      ]
+    ]
+  },
+  "floor": {
+    "id": "floor",
+    "polygon": [
+      [
+        -3.6457,
+        0.0,
+        3.8016
+      ],
+      [
+        1.0717,
+        0.0,
+        3.8016
+      ],
+      [
+        1.0717,
+        0.0,
+        -1.1306
+      ],
+      [
+        -3.6457,
+        0.0,
+        -1.1306
+      ]
+    ]
+  },
+  "walls": [
+    {
+      "id": "imaginarium_livingroom_07_north",
+      "room_id": "imaginarium_livingroom_07",
+      "direction": "north",
+      "segment": [
+        [
+          -3.6457,
+          3.8016
+        ],
+        [
+          1.0717,
+          3.8016
+        ]
+      ],
+      "polygon": [
+        [
+          -3.6457,
+          0.0,
+          3.8016
+        ],
+        [
+          -3.6457,
+          3.9347,
+          3.8016
+        ],
+        [
+          1.0717,
+          3.9347,
+          3.8016
+        ],
+        [
+          1.0717,
+          0.0,
+          3.8016
+        ]
+      ],
+      "width": 4.7174,
+      "height": 3.9347,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_livingroom_07_east",
+      "room_id": "imaginarium_livingroom_07",
+      "direction": "east",
+      "segment": [
+        [
+          1.0717,
+          3.8016
+        ],
+        [
+          1.0717,
+          -1.1306
+        ]
+      ],
+      "polygon": [
+        [
+          1.0717,
+          0.0,
+          3.8016
+        ],
+        [
+          1.0717,
+          3.9347,
+          3.8016
+        ],
+        [
+          1.0717,
+          3.9347,
+          -1.1306
+        ],
+        [
+          1.0717,
+          0.0,
+          -1.1306
+        ]
+      ],
+      "width": 4.9322,
+      "height": 3.9347,
+      "thickness": 0.08,
+      "outward_normal": [
+        1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_livingroom_07_south",
+      "room_id": "imaginarium_livingroom_07",
+      "direction": "south",
+      "segment": [
+        [
+          1.0717,
+          -1.1306
+        ],
+        [
+          -3.6457,
+          -1.1306
+        ]
+      ],
+      "polygon": [
+        [
+          1.0717,
+          0.0,
+          -1.1306
+        ],
+        [
+          1.0717,
+          3.9347,
+          -1.1306
+        ],
+        [
+          -3.6457,
+          3.9347,
+          -1.1306
+        ],
+        [
+          -3.6457,
+          0.0,
+          -1.1306
+        ]
+      ],
+      "width": 4.7174,
+      "height": 3.9347,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        -1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_livingroom_07_west",
+      "room_id": "imaginarium_livingroom_07",
+      "direction": "west",
+      "segment": [
+        [
+          -3.6457,
+          -1.1306
+        ],
+        [
+          -3.6457,
+          3.8016
+        ]
+      ],
+      "polygon": [
+        [
+          -3.6457,
+          0.0,
+          -1.1306
+        ],
+        [
+          -3.6457,
+          3.9347,
+          -1.1306
+        ],
+        [
+          -3.6457,
+          3.9347,
+          3.8016
+        ],
+        [
+          -3.6457,
+          0.0,
+          3.8016
+        ]
+      ],
+      "width": 4.9322,
+      "height": 3.9347,
+      "thickness": 0.08,
+      "outward_normal": [
+        -1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    }
+  ],
+  "objects": [
+    {
+      "uid": "obj_1",
+      "category": "wall mounted picture frame",
+      "label": "wall mounted picture frame",
+      "desc": "Rose gold metal frame displaying delicate pink pressed flower artwork",
+      "pos": [
+        -2.847,
+        0.3672,
+        -0.3607
+      ],
+      "size": [
+        0.1147,
+        0.1477,
+        0.1003
+      ],
+      "rot": [
+        -2e-06,
+        1.0,
+        8e-06,
+        0.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_33"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_2",
+      "category": "small potted plant",
+      "label": "small potted plant",
+      "desc": "Cream calla lilies in a clear glass cylinder vase with green stems",
+      "pos": [
+        -1.0407,
+        0.3912,
+        0.5262
+      ],
+      "size": [
+        0.1845,
+        0.432,
+        0.181
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        1e-06,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_31"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_3",
+      "category": "small potted plant",
+      "label": "small potted plant",
+      "desc": "Vibrant green rosemary plant in white ceramic pot with saucer",
+      "pos": [
+        0.6458,
+        0.6636,
+        2.2432
+      ],
+      "size": [
+        0.2573,
+        0.4399,
+        0.256
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_34"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_4",
+      "category": "floor lamp",
+      "label": "floor lamp",
+      "desc": "Modern floor lamp with dark gray drum shade and crossed angular metal base",
+      "pos": [
+        -2.1434,
+        0.0,
+        3.0485
+      ],
+      "size": [
+        0.4408,
+        1.5256,
+        0.4408
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_5",
+      "category": "large potted plant",
+      "label": "large potted plant",
+      "desc": "Tall prickly pear cactus in white ribbed planter with dark legs",
+      "pos": [
+        0.5706,
+        0.0,
+        3.0164
+      ],
+      "size": [
+        0.8746,
+        1.6033,
+        0.5967
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_6",
+      "category": "large potted plant",
+      "label": "large potted plant",
+      "desc": "Tall green bushy plant with dense elongated leaves in gray textured pot",
+      "pos": [
+        0.0932,
+        0.0,
+        -0.2612
+      ],
+      "size": [
+        0.8034,
+        1.3877,
+        0.8388
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        1e-06,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_7",
+      "category": "desktop photo frame",
+      "label": "desktop photo frame",
+      "desc": "Dark gray framed photo with white matting and wooden easel stand",
+      "pos": [
+        -2.6682,
+        0.3672,
+        -0.4004
+      ],
+      "size": [
+        0.1527,
+        0.1898,
+        0.0762
+      ],
+      "rot": [
+        -2e-06,
+        1.0,
+        8e-06,
+        0.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_33"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_8",
+      "category": "packaging waste",
+      "label": "packaging waste",
+      "desc": "White cardboard pizza box with illustrated pizza graphics on lid",
+      "pos": [
+        -1.0307,
+        0.4765,
+        0.9348
+      ],
+      "size": [
+        0.4061,
+        0.3825,
+        0.4449
+      ],
+      "rot": [
+        -0.016508,
+        0.091048,
+        0.007427,
+        0.995682
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_31"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_9",
+      "category": "packaging waste",
+      "label": "packaging waste",
+      "desc": "A gray cardboard pizza box with illustrated pizza topping design on top",
+      "pos": [
+        -1.0606,
+        0.3912,
+        0.8898
+      ],
+      "size": [
+        0.3967,
+        0.0798,
+        0.4352
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        1e-06,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_31"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_10",
+      "category": "book",
+      "label": "book",
+      "desc": "A gray metal bookend holding multiple books and magazines upright",
+      "pos": [
+        0.5412,
+        0.1465,
+        0.8517
+      ],
+      "size": [
+        0.1283,
+        0.1797,
+        0.2553
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_34"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_11",
+      "category": "snack",
+      "label": "snack",
+      "desc": "A rolled-top brown paper bag with textured kraft surface",
+      "pos": [
+        -0.8705,
+        0.3912,
+        0.3892
+      ],
+      "size": [
+        0.0923,
+        0.2205,
+        0.2173
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        1e-06,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_31"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_12",
+      "category": "food",
+      "label": "food",
+      "desc": "Three pale pink marshmallow treats on a white plate",
+      "pos": [
+        -1.1057,
+        0.3912,
+        0.1656
+      ],
+      "size": [
+        0.1867,
+        0.0706,
+        0.1867
+      ],
+      "rot": [
+        -1e-06,
+        0.0,
+        1e-06,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_31"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_13",
+      "category": "snack",
+      "label": "snack",
+      "desc": "White bowl filled with round orange-colored fruits or snacks",
+      "pos": [
+        -1.3176,
+        0.3912,
+        0.3804
+      ],
+      "size": [
+        0.2536,
+        0.1464,
+        0.2527
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        1e-06,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_31"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_14",
+      "category": "beverage",
+      "label": "beverage",
+      "desc": "A creamy peach smoothie with orange slice garnish and straw",
+      "pos": [
+        -0.8808,
+        0.3912,
+        0.1532
+      ],
+      "size": [
+        0.0733,
+        0.1902,
+        0.1643
+      ],
+      "rot": [
+        -0.0,
+        0.226216,
+        1e-06,
+        0.974077
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_31"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_15",
+      "category": "small potted plant",
+      "label": "small potted plant",
+      "desc": "Green succulent in white textured ceramic pot",
+      "pos": [
+        0.5382,
+        0.1465,
+        1.1495
+      ],
+      "size": [
+        0.2294,
+        0.2241,
+        0.1774
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_34"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_16",
+      "category": "tv remote control",
+      "label": "tv remote control",
+      "desc": "A gray TV remote control with colorful function buttons",
+      "pos": [
+        -1.4953,
+        0.3912,
+        0.6346
+      ],
+      "size": [
+        0.0663,
+        0.0251,
+        0.265
+      ],
+      "rot": [
+        0.0,
+        0.772848,
+        1e-06,
+        0.634591
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_31"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_17",
+      "category": "cable",
+      "label": "cable",
+      "desc": "A long gray power cable with three-prong plug, neatly coiled",
+      "pos": [
+        0.6141,
+        0.1418,
+        1.8351
+      ],
+      "size": [
+        0.5288,
+        0.079,
+        0.2511
+      ],
+      "rot": [
+        0.0,
+        0.949494,
+        -0.0,
+        -0.313784
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_34"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_18",
+      "category": "household vacuum cleaner",
+      "label": "household vacuum cleaner",
+      "desc": "A gray and white upright vacuum cleaner with blue fabric dust bag",
+      "pos": [
+        0.355,
+        0.0,
+        3.3276
+      ],
+      "size": [
+        0.5167,
+        1.4867,
+        0.6141
+      ],
+      "rot": [
+        0.0,
+        0.967906,
+        -0.0,
+        -0.251314
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_19",
+      "category": "desktop projector",
+      "label": "desktop projector",
+      "desc": "A light gray desktop projector with ribbed texture and circular lens",
+      "pos": [
+        0.5427,
+        0.1445,
+        1.5569
+      ],
+      "size": [
+        0.2903,
+        0.1038,
+        0.2274
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_34"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_20",
+      "category": "carpet",
+      "label": "carpet",
+      "desc": "Traditional Persian-style carpet with black and beige medallion pattern",
+      "pos": [
+        -1.1997,
+        0.0,
+        0.9119
+      ],
+      "size": [
+        3.7824,
+        0.01,
+        3.1717
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_21",
+      "category": "water cup",
+      "label": "water cup",
+      "desc": "A gray ceramic cup with smooth matte finish and curved handle",
+      "pos": [
+        -1.4157,
+        0.3912,
+        0.7782
+      ],
+      "size": [
+        0.1003,
+        0.0466,
+        0.0813
+      ],
+      "rot": [
+        -1e-06,
+        -0.851211,
+        0.0,
+        0.524824
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_31"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_22",
+      "category": "wall mounted picture frame",
+      "label": "wall mounted picture frame",
+      "desc": "Dark gray framed photograph showing figures in an interior scene with white matting",
+      "pos": [
+        -0.0999,
+        1.2831,
+        3.6395
+      ],
+      "size": [
+        0.6098,
+        1.0577,
+        0.0394
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        -0.0,
+        -0.0
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_23",
+      "category": "beverage can",
+      "label": "beverage can",
+      "desc": "Orange gradient beverage can with green 'ORANGE' text and water droplets",
+      "pos": [
+        -2.4507,
+        0.3672,
+        -0.3781
+      ],
+      "size": [
+        0.0893,
+        0.1777,
+        0.0893
+      ],
+      "rot": [
+        -2e-06,
+        1.0,
+        8e-06,
+        0.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_33"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_24",
+      "category": "beverage can",
+      "label": "beverage can",
+      "desc": "A blue aluminum beverage can with white text and water droplets",
+      "pos": [
+        -2.3532,
+        0.3672,
+        -0.4898
+      ],
+      "size": [
+        0.0893,
+        0.1777,
+        0.0893
+      ],
+      "rot": [
+        -2e-06,
+        1.0,
+        8e-06,
+        0.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_33"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_25",
+      "category": "single sofa chair",
+      "label": "single sofa chair",
+      "desc": "A dark brown upholstered armchair with rolled arms and decorative feet",
+      "pos": [
+        -1.1605,
+        0.0,
+        2.2854
+      ],
+      "size": [
+        1.0731,
+        0.9749,
+        0.8511
+      ],
+      "rot": [
+        0.0,
+        0.999903,
+        0.0,
+        0.013925
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_26",
+      "category": "multi person sofa",
+      "label": "multi person sofa",
+      "desc": "Dark brown three-seater sofa with rolled arms and cushioned seats",
+      "pos": [
+        -2.616,
+        0.0,
+        0.9304
+      ],
+      "size": [
+        2.3716,
+        0.9749,
+        0.857
+      ],
+      "rot": [
+        0.0,
+        0.751861,
+        0.0,
+        0.659321
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_27",
+      "category": "curtain",
+      "label": "curtain",
+      "desc": "A taupe linen tab-top curtain panel with wooden rod and finials",
+      "pos": [
+        -1.3211,
+        0.4635,
+        3.5914
+      ],
+      "size": [
+        1.4475,
+        1.9194,
+        0.0822
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_28",
+      "category": "chandelier",
+      "label": "chandelier",
+      "desc": "A minimalist pendant light with gray concrete cone shade and dark cord",
+      "pos": [
+        -0.8954,
+        1.9022,
+        0.1886
+      ],
+      "size": [
+        0.1003,
+        0.6881,
+        0.1001
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_29",
+      "category": "chandelier",
+      "label": "chandelier",
+      "desc": "A minimalist pendant light with gray concrete cone shade and dark cord",
+      "pos": [
+        -0.6682,
+        1.9022,
+        2.079
+      ],
+      "size": [
+        0.1003,
+        0.6881,
+        0.1001
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_30",
+      "category": "wall mounted air conditioner indoor unit",
+      "label": "wall mounted air conditioner indoor unit",
+      "desc": "A sleek gray wall-mounted air conditioner unit with Air cool branding and energy label",
+      "pos": [
+        0.967,
+        2.0902,
+        2.7188
+      ],
+      "size": [
+        0.8087,
+        0.283,
+        0.2096
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_31",
+      "category": "coffee table",
+      "label": "coffee table",
+      "desc": "Round dark marble top coffee table with black metal legs",
+      "pos": [
+        -1.0049,
+        0.0,
+        0.6125
+      ],
+      "size": [
+        1.1997,
+        0.3912,
+        1.1997
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        1e-06,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_32",
+      "category": "wall mounted lcd tv",
+      "label": "wall mounted lcd tv",
+      "desc": "A large curved screen LCD TV with V-shaped stand",
+      "pos": [
+        0.6477,
+        0.6636,
+        1.1742
+      ],
+      "size": [
+        1.5088,
+        0.9768,
+        0.3432
+      ],
+      "rot": [
+        -0.0,
+        -0.707106,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_34"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_33",
+      "category": "tv cabinet",
+      "label": "tv cabinet",
+      "desc": "A dark charcoal TV cabinet with single drawer and round knob on caster wheels",
+      "pos": [
+        -2.5904,
+        0.0,
+        -0.4079
+      ],
+      "size": [
+        0.7649,
+        0.3672,
+        0.3594
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_34",
+      "category": "tv cabinet",
+      "label": "tv cabinet",
+      "desc": "Long mid-century modern TV cabinet with geometric patterned doors and open shelving in gray and brown",
+      "pos": [
+        0.671,
+        0.0,
+        1.3655
+      ],
+      "size": [
+        2.4444,
+        0.6636,
+        0.5642
+      ],
+      "rot": [
+        0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    }
+  ],
+  "scene_complexity": "S2_medium"
+}

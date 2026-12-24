@@ -1,0 +1,1576 @@
+{
+  "room_type": "dining_room",
+  "room_id": "imaginarium_diningroom_15",
+  "layout_mode": "single_room",
+  "source": "imaginarium",
+  "room_envelope": {
+    "bounds_bottom": [
+      [
+        -2.7318,
+        0.0,
+        0.0942
+      ],
+      [
+        2.8293,
+        0.0,
+        0.0942
+      ],
+      [
+        2.8293,
+        0.0,
+        -4.2612
+      ],
+      [
+        -2.7318,
+        0.0,
+        -4.2612
+      ]
+    ],
+    "bounds_top": [
+      [
+        -2.7318,
+        3.95,
+        0.0942
+      ],
+      [
+        2.8293,
+        3.95,
+        0.0942
+      ],
+      [
+        2.8293,
+        3.95,
+        -4.2612
+      ],
+      [
+        -2.7318,
+        3.95,
+        -4.2612
+      ]
+    ]
+  },
+  "floor": {
+    "id": "floor",
+    "polygon": [
+      [
+        -2.7318,
+        0.0,
+        0.0942
+      ],
+      [
+        2.8293,
+        0.0,
+        0.0942
+      ],
+      [
+        2.8293,
+        0.0,
+        -4.2612
+      ],
+      [
+        -2.7318,
+        0.0,
+        -4.2612
+      ]
+    ]
+  },
+  "walls": [
+    {
+      "id": "imaginarium_diningroom_15_north",
+      "room_id": "imaginarium_diningroom_15",
+      "direction": "north",
+      "segment": [
+        [
+          -2.7318,
+          0.0942
+        ],
+        [
+          2.8293,
+          0.0942
+        ]
+      ],
+      "polygon": [
+        [
+          -2.7318,
+          0.0,
+          0.0942
+        ],
+        [
+          -2.7318,
+          3.95,
+          0.0942
+        ],
+        [
+          2.8293,
+          3.95,
+          0.0942
+        ],
+        [
+          2.8293,
+          0.0,
+          0.0942
+        ]
+      ],
+      "width": 5.5611,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_diningroom_15_east",
+      "room_id": "imaginarium_diningroom_15",
+      "direction": "east",
+      "segment": [
+        [
+          2.8293,
+          0.0942
+        ],
+        [
+          2.8293,
+          -4.2612
+        ]
+      ],
+      "polygon": [
+        [
+          2.8293,
+          0.0,
+          0.0942
+        ],
+        [
+          2.8293,
+          3.95,
+          0.0942
+        ],
+        [
+          2.8293,
+          3.95,
+          -4.2612
+        ],
+        [
+          2.8293,
+          0.0,
+          -4.2612
+        ]
+      ],
+      "width": 4.3554,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_diningroom_15_south",
+      "room_id": "imaginarium_diningroom_15",
+      "direction": "south",
+      "segment": [
+        [
+          2.8293,
+          -4.2612
+        ],
+        [
+          -2.7318,
+          -4.2612
+        ]
+      ],
+      "polygon": [
+        [
+          2.8293,
+          0.0,
+          -4.2612
+        ],
+        [
+          2.8293,
+          3.95,
+          -4.2612
+        ],
+        [
+          -2.7318,
+          3.95,
+          -4.2612
+        ],
+        [
+          -2.7318,
+          0.0,
+          -4.2612
+        ]
+      ],
+      "width": 5.5611,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        -1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_diningroom_15_west",
+      "room_id": "imaginarium_diningroom_15",
+      "direction": "west",
+      "segment": [
+        [
+          -2.7318,
+          -4.2612
+        ],
+        [
+          -2.7318,
+          0.0942
+        ]
+      ],
+      "polygon": [
+        [
+          -2.7318,
+          0.0,
+          -4.2612
+        ],
+        [
+          -2.7318,
+          3.95,
+          -4.2612
+        ],
+        [
+          -2.7318,
+          3.95,
+          0.0942
+        ],
+        [
+          -2.7318,
+          0.0,
+          0.0942
+        ]
+      ],
+      "width": 4.3554,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        -1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    }
+  ],
+  "objects": [
+    {
+      "uid": "obj_1",
+      "category": "coffee table",
+      "label": "coffee table",
+      "desc": "Round mahogany coffee table with carved pedestal base and curved cross feet",
+      "pos": [
+        -0.1341,
+        0.0396,
+        -1.5148
+      ],
+      "size": [
+        1.5134,
+        0.7144,
+        1.5149
+      ],
+      "rot": [
+        0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_27"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_2",
+      "category": "kettle",
+      "label": "kettle",
+      "desc": "A white minimalist electric kettle with wooden handle and lid knob on square base",
+      "pos": [
+        0.5905,
+        0.9118,
+        -3.364
+      ],
+      "size": [
+        0.231,
+        0.1617,
+        0.1401
+      ],
+      "rot": [
+        -6.9e-05,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_5"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_3",
+      "category": "small potted plant",
+      "label": "small potted plant",
+      "desc": "Cream calla lilies in a clear glass cylinder vase with green stems",
+      "pos": [
+        -0.1691,
+        0.754,
+        -1.4985
+      ],
+      "size": [
+        0.1845,
+        0.432,
+        0.181
+      ],
+      "rot": [
+        0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_1"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_4",
+      "category": "large potted plant",
+      "label": "large potted plant",
+      "desc": "Tropical green palm plant with broad leaves in white ribbed ceramic pot",
+      "pos": [
+        1.3942,
+        0.0,
+        -3.1863
+      ],
+      "size": [
+        1.5134,
+        2.3105,
+        1.4735
+      ],
+      "rot": [
+        0.0,
+        -0.841677,
+        -0.0,
+        0.539982
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_5",
+      "category": "wine cabinet",
+      "label": "wine cabinet",
+      "desc": "Dark gray wooden hutch cabinet with glass doors and arched crown",
+      "pos": [
+        -0.1322,
+        0.0,
+        -3.417
+      ],
+      "size": [
+        2.0218,
+        2.2351,
+        0.6698
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_6",
+      "category": "small bowl",
+      "label": "small bowl",
+      "desc": "Two stacked shallow wooden bowls with natural grain texture",
+      "pos": [
+        -0.46,
+        0.754,
+        -1.3633
+      ],
+      "size": [
+        0.1647,
+        0.056,
+        0.1634
+      ],
+      "rot": [
+        0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_1"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_7",
+      "category": "plate",
+      "label": "plate",
+      "desc": "A stack of five white ceramic plates with visible ridged edges",
+      "pos": [
+        -0.9049,
+        0.9118,
+        -3.3364
+      ],
+      "size": [
+        0.2005,
+        0.0687,
+        0.2005
+      ],
+      "rot": [
+        -6.9e-05,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_5"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_8",
+      "category": "plate",
+      "label": "plate",
+      "desc": "A stack of five white ceramic plates with visible ridged edges",
+      "pos": [
+        -0.9071,
+        0.9661,
+        -3.3393
+      ],
+      "size": [
+        0.2005,
+        0.0687,
+        0.2005
+      ],
+      "rot": [
+        -6.9e-05,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_7"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_9",
+      "category": "wine glass",
+      "label": "wine glass",
+      "desc": "A frosted white coupe-style wine glass with wide shallow bowl and round stem base",
+      "pos": [
+        -0.1848,
+        0.9118,
+        -3.4735
+      ],
+      "size": [
+        0.0932,
+        0.1398,
+        0.0932
+      ],
+      "rot": [
+        -6.9e-05,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_5"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_10",
+      "category": "plate",
+      "label": "plate",
+      "desc": "A light gray round flat plate with smooth matte surface",
+      "pos": [
+        -0.606,
+        0.754,
+        -1.1275
+      ],
+      "size": [
+        0.1595,
+        0.0199,
+        0.1595
+      ],
+      "rot": [
+        0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_1"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_11",
+      "category": "plate",
+      "label": "plate",
+      "desc": "A light gray round flat plate with smooth matte surface",
+      "pos": [
+        -0.7408,
+        0.754,
+        -1.5462
+      ],
+      "size": [
+        0.1595,
+        0.0199,
+        0.1595
+      ],
+      "rot": [
+        0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_1"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_12",
+      "category": "plate",
+      "label": "plate",
+      "desc": "A light gray round flat plate with smooth matte surface",
+      "pos": [
+        -0.0962,
+        0.754,
+        -0.9261
+      ],
+      "size": [
+        0.1595,
+        0.0199,
+        0.1595
+      ],
+      "rot": [
+        0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_1"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_13",
+      "category": "plate",
+      "label": "plate",
+      "desc": "A light gray round flat plate with smooth matte surface",
+      "pos": [
+        0.4336,
+        0.754,
+        -1.5669
+      ],
+      "size": [
+        0.1595,
+        0.0199,
+        0.1595
+      ],
+      "rot": [
+        0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_1"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_14",
+      "category": "plate",
+      "label": "plate",
+      "desc": "A light gray round flat plate with smooth matte surface",
+      "pos": [
+        0.2155,
+        0.754,
+        -1.9696
+      ],
+      "size": [
+        0.1595,
+        0.0199,
+        0.1595
+      ],
+      "rot": [
+        0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_1"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_15",
+      "category": "plate",
+      "label": "plate",
+      "desc": "A light gray round flat plate with smooth matte surface",
+      "pos": [
+        -0.1844,
+        0.754,
+        -2.0831
+      ],
+      "size": [
+        0.1595,
+        0.0199,
+        0.1595
+      ],
+      "rot": [
+        0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_1"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_16",
+      "category": "plate",
+      "label": "plate",
+      "desc": "A light gray round flat plate with smooth matte surface",
+      "pos": [
+        -0.5526,
+        0.754,
+        -1.9414
+      ],
+      "size": [
+        0.1595,
+        0.0199,
+        0.1595
+      ],
+      "rot": [
+        0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_1"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_17",
+      "category": "soup spoon",
+      "label": "soup spoon",
+      "desc": "A simple silver-gray metallic soup spoon with smooth oval bowl",
+      "pos": [
+        -0.5329,
+        0.754,
+        -1.0327
+      ],
+      "size": [
+        0.0334,
+        0.01,
+        0.1503
+      ],
+      "rot": [
+        -0.0,
+        -0.307765,
+        0.0,
+        0.951462
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_1"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_18",
+      "category": "soup spoon",
+      "label": "soup spoon",
+      "desc": "A simple silver-gray metallic soup spoon with smooth oval bowl",
+      "pos": [
+        0.0219,
+        0.754,
+        -0.9088
+      ],
+      "size": [
+        0.0334,
+        0.01,
+        0.1503
+      ],
+      "rot": [
+        0.0,
+        0.083245,
+        0.0,
+        0.996529
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_1"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_19",
+      "category": "soup spoon",
+      "label": "soup spoon",
+      "desc": "A simple silver-gray metallic soup spoon with smooth oval bowl",
+      "pos": [
+        -0.7541,
+        0.754,
+        -1.4365
+      ],
+      "size": [
+        0.0334,
+        0.01,
+        0.1503
+      ],
+      "rot": [
+        -0.0,
+        -0.800474,
+        0.0,
+        0.599368
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_1"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_20",
+      "category": "soup spoon",
+      "label": "soup spoon",
+      "desc": "A simple silver-gray metallic soup spoon with smooth oval bowl",
+      "pos": [
+        -0.6284,
+        0.754,
+        -1.861
+      ],
+      "size": [
+        0.0334,
+        0.01,
+        0.1503
+      ],
+      "rot": [
+        0.0,
+        0.867539,
+        -0.0,
+        -0.497369
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_1"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_21",
+      "category": "soup spoon",
+      "label": "soup spoon",
+      "desc": "A simple silver-gray metallic soup spoon with smooth oval bowl",
+      "pos": [
+        -0.3214,
+        0.754,
+        -2.0662
+      ],
+      "size": [
+        0.0334,
+        0.01,
+        0.1503
+      ],
+      "rot": [
+        0.0,
+        0.982053,
+        -0.0,
+        -0.188606
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_1"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_22",
+      "category": "soup spoon",
+      "label": "soup spoon",
+      "desc": "A simple silver-gray metallic soup spoon with smooth oval bowl",
+      "pos": [
+        0.1565,
+        0.754,
+        -2.0751
+      ],
+      "size": [
+        0.0334,
+        0.01,
+        0.1503
+      ],
+      "rot": [
+        0.0,
+        0.924148,
+        0.0,
+        0.382034
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_1"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_23",
+      "category": "soup spoon",
+      "label": "soup spoon",
+      "desc": "A simple silver-gray metallic soup spoon with smooth oval bowl",
+      "pos": [
+        0.4554,
+        0.754,
+        -1.7103
+      ],
+      "size": [
+        0.0334,
+        0.01,
+        0.1503
+      ],
+      "rot": [
+        0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_1"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_24",
+      "category": "wine cabinet",
+      "label": "wine cabinet",
+      "desc": "Dark wood grain wine cabinet with two frosted glass panel doors",
+      "pos": [
+        -1.7574,
+        0.0,
+        -3.4642
+      ],
+      "size": [
+        1.0487,
+        2.0019,
+        0.7719
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_25",
+      "category": "landline phone",
+      "label": "landline phone",
+      "desc": "Vintage rotary dial telephone with burgundy wood finish and ornate silver floral medallion",
+      "pos": [
+        0.1607,
+        0.9118,
+        -3.2662
+      ],
+      "size": [
+        0.4305,
+        0.2999,
+        0.2501
+      ],
+      "rot": [
+        -6.9e-05,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_5"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_26",
+      "category": "wine rack",
+      "label": "wine rack",
+      "desc": "A gray metal wine rack with decorative scrollwork holding six wine bottles",
+      "pos": [
+        0.6963,
+        0.0057,
+        -0.9338
+      ],
+      "size": [
+        0.3625,
+        0.477,
+        0.3818
+      ],
+      "rot": [
+        0.013332,
+        0.894266,
+        0.004455,
+        0.447315
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_27",
+      "category": "carpet",
+      "label": "carpet",
+      "desc": "An oval gray carpet with ornate dark floral medallion pattern",
+      "pos": [
+        -0.0958,
+        0.0,
+        -1.61
+      ],
+      "size": [
+        1.8579,
+        0.01,
+        1.2016
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_28",
+      "category": "wine glass",
+      "label": "wine glass",
+      "desc": "A dark gray matte wine glass with round base",
+      "pos": [
+        -0.6203,
+        0.754,
+        -1.2854
+      ],
+      "size": [
+        0.0667,
+        0.1485,
+        0.0667
+      ],
+      "rot": [
+        1e-06,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_1"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_29",
+      "category": "wine glass",
+      "label": "wine glass",
+      "desc": "A dark gray matte wine glass with round base",
+      "pos": [
+        -0.6347,
+        0.754,
+        -1.6663
+      ],
+      "size": [
+        0.0667,
+        0.1485,
+        0.0667
+      ],
+      "rot": [
+        0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_1"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_30",
+      "category": "wine glass",
+      "label": "wine glass",
+      "desc": "A dark gray matte wine glass with round base",
+      "pos": [
+        -0.4197,
+        0.754,
+        -1.9549
+      ],
+      "size": [
+        0.0667,
+        0.1485,
+        0.0667
+      ],
+      "rot": [
+        0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_1"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_31",
+      "category": "wine glass",
+      "label": "wine glass",
+      "desc": "A dark gray matte wine glass with round base",
+      "pos": [
+        -0.0676,
+        0.754,
+        -1.9926
+      ],
+      "size": [
+        0.0667,
+        0.1485,
+        0.0667
+      ],
+      "rot": [
+        0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_1"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_32",
+      "category": "wine glass",
+      "label": "wine glass",
+      "desc": "A dark gray matte wine glass with round base",
+      "pos": [
+        0.2889,
+        0.754,
+        -1.822
+      ],
+      "size": [
+        0.0667,
+        0.1485,
+        0.0667
+      ],
+      "rot": [
+        0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_1"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_33",
+      "category": "wine glass",
+      "label": "wine glass",
+      "desc": "A dark gray matte wine glass with round base",
+      "pos": [
+        0.418,
+        0.754,
+        -1.3816
+      ],
+      "size": [
+        0.0667,
+        0.1485,
+        0.0667
+      ],
+      "rot": [
+        0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_1"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_34",
+      "category": "wine glass",
+      "label": "wine glass",
+      "desc": "A dark gray matte wine glass with round base",
+      "pos": [
+        -0.2771,
+        0.754,
+        -0.982
+      ],
+      "size": [
+        0.0667,
+        0.1485,
+        0.0667
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_1"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_35",
+      "category": "wine bottle",
+      "label": "wine bottle",
+      "desc": "A tall dark brown frosted glass wine bottle with cork stopper",
+      "pos": [
+        0.1959,
+        0.754,
+        -1.1521
+      ],
+      "size": [
+        0.1252,
+        0.4819,
+        0.1252
+      ],
+      "rot": [
+        0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_1"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_36",
+      "category": "plate",
+      "label": "plate",
+      "desc": "A gray round plate with concentric brown rim bands",
+      "pos": [
+        -0.4139,
+        0.754,
+        -1.6746
+      ],
+      "size": [
+        0.2292,
+        0.0206,
+        0.2294
+      ],
+      "rot": [
+        0.0,
+        0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_1"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_37",
+      "category": "plate",
+      "label": "plate",
+      "desc": "A gray round plate with concentric brown rim bands",
+      "pos": [
+        0.0992,
+        0.754,
+        -1.5962
+      ],
+      "size": [
+        0.2292,
+        0.0206,
+        0.2294
+      ],
+      "rot": [
+        0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_1"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_38",
+      "category": "plate",
+      "label": "plate",
+      "desc": "A gray round plate with concentric brown rim bands",
+      "pos": [
+        -0.1907,
+        0.754,
+        -1.2768
+      ],
+      "size": [
+        0.2292,
+        0.0206,
+        0.2294
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_1"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_39",
+      "category": "wine bottle",
+      "label": "wine bottle",
+      "desc": "Green glass wine bottle with red cap and white label",
+      "pos": [
+        -0.703,
+        0.9118,
+        -3.2798
+      ],
+      "size": [
+        0.0814,
+        0.2637,
+        0.0814
+      ],
+      "rot": [
+        -6.9e-05,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_5"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_40",
+      "category": "wine bottle",
+      "label": "wine bottle",
+      "desc": "Green glass wine bottle with red cap and white label",
+      "pos": [
+        -0.5844,
+        0.9118,
+        -3.2507
+      ],
+      "size": [
+        0.0814,
+        0.2637,
+        0.0814
+      ],
+      "rot": [
+        -6.9e-05,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_5"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_41",
+      "category": "wine bottle",
+      "label": "wine bottle",
+      "desc": "Green glass wine bottle with red cap and white label",
+      "pos": [
+        -0.449,
+        0.9118,
+        -3.2321
+      ],
+      "size": [
+        0.0814,
+        0.2637,
+        0.0814
+      ],
+      "rot": [
+        -6.9e-05,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_5"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_42",
+      "category": "chandelier",
+      "label": "chandelier",
+      "desc": "Modern dark gray metal chandelier with double-layered radiating wire design",
+      "pos": [
+        -0.1598,
+        2.1665,
+        -1.6889
+      ],
+      "size": [
+        0.5988,
+        0.7739,
+        0.576
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_43",
+      "category": "casino chair",
+      "label": "casino chair",
+      "desc": "Dark wood carved-back chair with striped upholstered seat",
+      "pos": [
+        -0.7836,
+        0.0,
+        -0.8534
+      ],
+      "size": [
+        0.4904,
+        0.9846,
+        0.581
+      ],
+      "rot": [
+        0.0,
+        0.944071,
+        0.0,
+        0.329742
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_44",
+      "category": "casino chair",
+      "label": "casino chair",
+      "desc": "Dark wood carved-back chair with striped upholstered seat",
+      "pos": [
+        -1.1256,
+        0.0,
+        -1.5899
+      ],
+      "size": [
+        0.4904,
+        0.9846,
+        0.581
+      ],
+      "rot": [
+        0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_45",
+      "category": "casino chair",
+      "label": "casino chair",
+      "desc": "Dark wood carved-back chair with striped upholstered seat",
+      "pos": [
+        -0.0346,
+        0.0,
+        -0.6651
+      ],
+      "size": [
+        0.4904,
+        0.9846,
+        0.581
+      ],
+      "rot": [
+        0.0,
+        0.99919,
+        -0.0,
+        -0.040253
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_46",
+      "category": "casino chair",
+      "label": "casino chair",
+      "desc": "Dark wood carved-back chair with striped upholstered seat",
+      "pos": [
+        -0.8393,
+        0.0,
+        -2.2512
+      ],
+      "size": [
+        0.4904,
+        0.9846,
+        0.581
+      ],
+      "rot": [
+        0.0,
+        0.394685,
+        0.0,
+        0.918817
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_47",
+      "category": "casino chair",
+      "label": "casino chair",
+      "desc": "Dark wood carved-back chair with striped upholstered seat",
+      "pos": [
+        -0.2029,
+        0.0,
+        -2.7007
+      ],
+      "size": [
+        0.4904,
+        0.9846,
+        0.581
+      ],
+      "rot": [
+        -0.0,
+        -0.033472,
+        0.0,
+        0.99944
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_48",
+      "category": "casino chair",
+      "label": "casino chair",
+      "desc": "Dark wood carved-back chair with striped upholstered seat",
+      "pos": [
+        0.4883,
+        0.0,
+        -2.329
+      ],
+      "size": [
+        0.4904,
+        0.9846,
+        0.581
+      ],
+      "rot": [
+        -0.0,
+        -0.360714,
+        0.0,
+        0.932677
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_49",
+      "category": "casino chair",
+      "label": "casino chair",
+      "desc": "Dark wood carved-back chair with striped upholstered seat",
+      "pos": [
+        0.7654,
+        0.0,
+        -1.6054
+      ],
+      "size": [
+        0.4904,
+        0.9846,
+        0.581
+      ],
+      "rot": [
+        -0.0,
+        -0.739757,
+        0.0,
+        0.672874
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    }
+  ],
+  "scene_complexity": "S2_medium"
+}

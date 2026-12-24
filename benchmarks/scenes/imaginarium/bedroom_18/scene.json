@@ -1,0 +1,1014 @@
+{
+  "room_type": "bedroom",
+  "room_id": "imaginarium_bedroom_18",
+  "layout_mode": "single_room",
+  "source": "imaginarium",
+  "room_envelope": {
+    "bounds_bottom": [
+      [
+        -4.0227,
+        0.0,
+        0.9618
+      ],
+      [
+        2.1408,
+        0.0,
+        0.9618
+      ],
+      [
+        2.1408,
+        0.0,
+        -3.9
+      ],
+      [
+        -4.0227,
+        0.0,
+        -3.9
+      ]
+    ],
+    "bounds_top": [
+      [
+        -4.0227,
+        3.95,
+        0.9618
+      ],
+      [
+        2.1408,
+        3.95,
+        0.9618
+      ],
+      [
+        2.1408,
+        3.95,
+        -3.9
+      ],
+      [
+        -4.0227,
+        3.95,
+        -3.9
+      ]
+    ]
+  },
+  "floor": {
+    "id": "floor",
+    "polygon": [
+      [
+        -4.0227,
+        0.0,
+        0.9618
+      ],
+      [
+        2.1408,
+        0.0,
+        0.9618
+      ],
+      [
+        2.1408,
+        0.0,
+        -3.9
+      ],
+      [
+        -4.0227,
+        0.0,
+        -3.9
+      ]
+    ]
+  },
+  "walls": [
+    {
+      "id": "imaginarium_bedroom_18_north",
+      "room_id": "imaginarium_bedroom_18",
+      "direction": "north",
+      "segment": [
+        [
+          -4.0227,
+          0.9618
+        ],
+        [
+          2.1408,
+          0.9618
+        ]
+      ],
+      "polygon": [
+        [
+          -4.0227,
+          0.0,
+          0.9618
+        ],
+        [
+          -4.0227,
+          3.95,
+          0.9618
+        ],
+        [
+          2.1408,
+          3.95,
+          0.9618
+        ],
+        [
+          2.1408,
+          0.0,
+          0.9618
+        ]
+      ],
+      "width": 6.1635,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_bedroom_18_east",
+      "room_id": "imaginarium_bedroom_18",
+      "direction": "east",
+      "segment": [
+        [
+          2.1408,
+          0.9618
+        ],
+        [
+          2.1408,
+          -3.9
+        ]
+      ],
+      "polygon": [
+        [
+          2.1408,
+          0.0,
+          0.9618
+        ],
+        [
+          2.1408,
+          3.95,
+          0.9618
+        ],
+        [
+          2.1408,
+          3.95,
+          -3.9
+        ],
+        [
+          2.1408,
+          0.0,
+          -3.9
+        ]
+      ],
+      "width": 4.8618,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_bedroom_18_south",
+      "room_id": "imaginarium_bedroom_18",
+      "direction": "south",
+      "segment": [
+        [
+          2.1408,
+          -3.9
+        ],
+        [
+          -4.0227,
+          -3.9
+        ]
+      ],
+      "polygon": [
+        [
+          2.1408,
+          0.0,
+          -3.9
+        ],
+        [
+          2.1408,
+          3.95,
+          -3.9
+        ],
+        [
+          -4.0227,
+          3.95,
+          -3.9
+        ],
+        [
+          -4.0227,
+          0.0,
+          -3.9
+        ]
+      ],
+      "width": 6.1635,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        -1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_bedroom_18_west",
+      "room_id": "imaginarium_bedroom_18",
+      "direction": "west",
+      "segment": [
+        [
+          -4.0227,
+          -3.9
+        ],
+        [
+          -4.0227,
+          0.9618
+        ]
+      ],
+      "polygon": [
+        [
+          -4.0227,
+          0.0,
+          -3.9
+        ],
+        [
+          -4.0227,
+          3.95,
+          -3.9
+        ],
+        [
+          -4.0227,
+          3.95,
+          0.9618
+        ],
+        [
+          -4.0227,
+          0.0,
+          0.9618
+        ]
+      ],
+      "width": 4.8618,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        -1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    }
+  ],
+  "objects": [
+    {
+      "uid": "obj_1",
+      "category": "handbag",
+      "label": "handbag",
+      "desc": "White quilted leather handbag with gold GG logo and chain strap",
+      "pos": [
+        -3.5125,
+        0.6824,
+        -3.1377
+      ],
+      "size": [
+        0.3262,
+        0.2076,
+        0.1356
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_27"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_2",
+      "category": "handbag",
+      "label": "handbag",
+      "desc": "Two-tone handbag with taupe leather top and white bottom compartment",
+      "pos": [
+        -3.5052,
+        1.5554,
+        -3.0697
+      ],
+      "size": [
+        0.3587,
+        0.3372,
+        0.1694
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_27"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_3",
+      "category": "handbag",
+      "label": "handbag",
+      "desc": "Gray quilted leather handbag with gold chain strap and CC logo",
+      "pos": [
+        -3.5596,
+        1.1255,
+        -2.9648
+      ],
+      "size": [
+        0.2837,
+        0.2345,
+        0.2094
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_27"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_4",
+      "category": "handbag",
+      "label": "handbag",
+      "desc": "Brown monogram canvas duffle bag with leather handles and trim",
+      "pos": [
+        -0.1397,
+        0.773,
+        -0.2022
+      ],
+      "size": [
+        0.634,
+        0.4871,
+        0.294
+      ],
+      "rot": [
+        -0.0,
+        -0.323043,
+        -0.0,
+        0.946384
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_26"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_5",
+      "category": "handbag",
+      "label": "handbag",
+      "desc": "Beige leather doctor bag with top handles and metal clasp",
+      "pos": [
+        -3.536,
+        1.1255,
+        -3.2466
+      ],
+      "size": [
+        0.2306,
+        0.2825,
+        0.1447
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_27"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_6",
+      "category": "handbag",
+      "label": "handbag",
+      "desc": "A white leather tote bag with gold chain straps and circular logo charm",
+      "pos": [
+        -3.4967,
+        1.9767,
+        -3.046
+      ],
+      "size": [
+        0.3917,
+        0.2322,
+        0.1524
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_27"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_7",
+      "category": "wall mounted picture frame",
+      "label": "wall mounted picture frame",
+      "desc": "Rose gold metal frame displaying delicate pink pressed flower artwork",
+      "pos": [
+        -0.5433,
+        0.7834,
+        -0.1417
+      ],
+      "size": [
+        0.1147,
+        0.1477,
+        0.1003
+      ],
+      "rot": [
+        -0.0,
+        0.472601,
+        0.0,
+        0.881277
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_26"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_8",
+      "category": "curtain",
+      "label": "curtain",
+      "desc": "Layered curtain with brown side panels and translucent white center drapes",
+      "pos": [
+        -2.7325,
+        0.0209,
+        -3.7186
+      ],
+      "size": [
+        1.9607,
+        3.5944,
+        0.1241
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_9",
+      "category": "hanging cloth",
+      "label": "hanging cloth",
+      "desc": "A wooden coat hanger holds a reddish-brown long-sleeved shirt.",
+      "pos": [
+        -3.5631,
+        0.997,
+        -1.2669
+      ],
+      "size": [
+        0.6092,
+        0.8393,
+        0.1595
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_27"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_10",
+      "category": "folded fabric",
+      "label": "folded fabric",
+      "desc": "Folded traditional woven fabric with ornate geometric and medallion patterns in earth tones",
+      "pos": [
+        -3.6695,
+        1.898,
+        -1.3489
+      ],
+      "size": [
+        0.6109,
+        0.1587,
+        0.5464
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_27"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_11",
+      "category": "gift box",
+      "label": "gift box",
+      "desc": "Red chevron patterned gift box with white satin ribbon bow",
+      "pos": [
+        -3.5521,
+        2.3846,
+        -2.7991
+      ],
+      "size": [
+        0.7027,
+        0.3357,
+        0.447
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_27"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_12",
+      "category": "gift box",
+      "label": "gift box",
+      "desc": "Round red gift box with green plaid pattern and satin bow",
+      "pos": [
+        -3.5226,
+        2.3846,
+        -2.1794
+      ],
+      "size": [
+        0.472,
+        0.2769,
+        0.4709
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_27"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_13",
+      "category": "teacup",
+      "label": "teacup",
+      "desc": "White porcelain teacup and saucer with gray floral pattern and gold trim",
+      "pos": [
+        0.5242,
+        0.7834,
+        -0.0765
+      ],
+      "size": [
+        0.149,
+        0.0704,
+        0.1554
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_26"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_14",
+      "category": "tea set",
+      "label": "tea set",
+      "desc": "White porcelain tea set with grey floral pattern on wooden tray",
+      "pos": [
+        0.9067,
+        0.7834,
+        -0.2895
+      ],
+      "size": [
+        0.4676,
+        0.179,
+        0.2718
+      ],
+      "rot": [
+        -1e-06,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_26"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_15",
+      "category": "discarded cloth bag",
+      "label": "discarded cloth bag",
+      "desc": "Weathered brown leather tool bag with worn texture and metal buckles",
+      "pos": [
+        -3.656,
+        2.3846,
+        -1.5376
+      ],
+      "size": [
+        0.7539,
+        0.3551,
+        0.3045
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_27"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_16",
+      "category": "carpet",
+      "label": "carpet",
+      "desc": "A brown rectangular carpet with ornate floral pattern",
+      "pos": [
+        -0.1226,
+        0.0,
+        -0.4896
+      ],
+      "size": [
+        2.8573,
+        0.046,
+        2.0028
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_17",
+      "category": "wall mounted picture frame",
+      "label": "wall mounted picture frame",
+      "desc": "Black framed picture displaying ornate temple architecture with dramatic sky",
+      "pos": [
+        -0.0161,
+        1.6063,
+        -3.8515
+      ],
+      "size": [
+        1.824,
+        0.9833,
+        0.0661
+      ],
+      "rot": [
+        3.9e-05,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_18",
+      "category": "double bed",
+      "label": "double bed",
+      "desc": "A modern gray upholstered double bed with layered bedding and multiple pillows",
+      "pos": [
+        0.0291,
+        0.0,
+        -2.6716
+      ],
+      "size": [
+        2.2476,
+        0.9881,
+        2.3776
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_19",
+      "category": "desktop ornament",
+      "label": "desktop ornament",
+      "desc": "Two-tone ceramic reed diffuser with natural rattan sticks",
+      "pos": [
+        0.2424,
+        0.7834,
+        -0.312
+      ],
+      "size": [
+        0.083,
+        0.2702,
+        0.083
+      ],
+      "rot": [
+        -1e-06,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_26"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_20",
+      "category": "vase plant",
+      "label": "vase plant",
+      "desc": "Beige ceramic vase with green eucalyptus branches",
+      "pos": [
+        -0.8511,
+        0.8371,
+        -0.127
+      ],
+      "size": [
+        0.3272,
+        0.4936,
+        0.2152
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_26"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_21",
+      "category": "storage locker",
+      "label": "storage locker",
+      "desc": "A dark brown wooden nightstand with two drawers and round knobs",
+      "pos": [
+        -1.4297,
+        0.0,
+        -3.6563
+      ],
+      "size": [
+        0.5653,
+        0.66,
+        0.4147
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_22",
+      "category": "storage locker",
+      "label": "storage locker",
+      "desc": "A dark brown wooden nightstand with two drawers and round knobs",
+      "pos": [
+        1.4081,
+        0.0,
+        -3.6563
+      ],
+      "size": [
+        0.5653,
+        0.66,
+        0.4147
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_23",
+      "category": "desktop tissue box",
+      "label": "desktop tissue box",
+      "desc": "White rectangular tissue box with floral pattern and tissues",
+      "pos": [
+        0.3869,
+        0.7834,
+        -0.3583
+      ],
+      "size": [
+        0.2,
+        0.1249,
+        0.1
+      ],
+      "rot": [
+        -0.0,
+        -0.694141,
+        -0.0,
+        0.719839
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_26"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_24",
+      "category": "desktop table lamp",
+      "label": "desktop table lamp",
+      "desc": "Elegant cream marble table lamp with curved vase-shaped base and beige drum shade",
+      "pos": [
+        -1.4315,
+        0.66,
+        -3.6843
+      ],
+      "size": [
+        0.316,
+        0.4734,
+        0.316
+      ],
+      "rot": [
+        -1e-06,
+        0.0,
+        1e-06,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_21"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_25",
+      "category": "desktop table lamp",
+      "label": "desktop table lamp",
+      "desc": "Elegant cream marble table lamp with curved vase-shaped base and beige drum shade",
+      "pos": [
+        1.4063,
+        0.66,
+        -3.6843
+      ],
+      "size": [
+        0.316,
+        0.4734,
+        0.316
+      ],
+      "rot": [
+        -1e-06,
+        0.0,
+        1e-06,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_22"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_26",
+      "category": "tv cabinet",
+      "label": "tv cabinet",
+      "desc": "Mid-century modern walnut TV cabinet with gray chevron-patterned side doors and open shelving",
+      "pos": [
+        0.0476,
+        0.0767,
+        -0.2201
+      ],
+      "size": [
+        2.4263,
+        0.7068,
+        0.5681
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_16"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_27",
+      "category": "wardrobe",
+      "label": "wardrobe",
+      "desc": "A large dark gray wardrobe with central sliding doors, open shelving, and multiple drawers",
+      "pos": [
+        -3.5229,
+        0.0,
+        -2.1618
+      ],
+      "size": [
+        2.5321,
+        2.3846,
+        0.6176
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_28",
+      "category": "single sofa chair",
+      "label": "single sofa chair",
+      "desc": "A beige woven bean bag chair with mustard yellow cushion",
+      "pos": [
+        -2.2382,
+        0.0,
+        -2.7074
+      ],
+      "size": [
+        0.9082,
+        0.7409,
+        1.0373
+      ],
+      "rot": [
+        -0.0,
+        0.511343,
+        0.0,
+        0.859377
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    }
+  ],
+  "scene_complexity": "S1_simple"
+}

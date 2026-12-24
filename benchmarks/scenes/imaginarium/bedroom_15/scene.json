@@ -1,0 +1,980 @@
+{
+  "room_type": "bedroom",
+  "room_id": "imaginarium_bedroom_15",
+  "layout_mode": "single_room",
+  "source": "imaginarium",
+  "room_envelope": {
+    "bounds_bottom": [
+      [
+        -1.4062,
+        0.0,
+        0.8956
+      ],
+      [
+        4.0423,
+        0.0,
+        0.8956
+      ],
+      [
+        4.0423,
+        0.0,
+        -4.1851
+      ],
+      [
+        -1.4062,
+        0.0,
+        -4.1851
+      ]
+    ],
+    "bounds_top": [
+      [
+        -1.4062,
+        3.95,
+        0.8956
+      ],
+      [
+        4.0423,
+        3.95,
+        0.8956
+      ],
+      [
+        4.0423,
+        3.95,
+        -4.1851
+      ],
+      [
+        -1.4062,
+        3.95,
+        -4.1851
+      ]
+    ]
+  },
+  "floor": {
+    "id": "floor",
+    "polygon": [
+      [
+        -1.4062,
+        0.0,
+        0.8956
+      ],
+      [
+        4.0423,
+        0.0,
+        0.8956
+      ],
+      [
+        4.0423,
+        0.0,
+        -4.1851
+      ],
+      [
+        -1.4062,
+        0.0,
+        -4.1851
+      ]
+    ]
+  },
+  "walls": [
+    {
+      "id": "imaginarium_bedroom_15_north",
+      "room_id": "imaginarium_bedroom_15",
+      "direction": "north",
+      "segment": [
+        [
+          -1.4062,
+          0.8956
+        ],
+        [
+          4.0423,
+          0.8956
+        ]
+      ],
+      "polygon": [
+        [
+          -1.4062,
+          0.0,
+          0.8956
+        ],
+        [
+          -1.4062,
+          3.95,
+          0.8956
+        ],
+        [
+          4.0423,
+          3.95,
+          0.8956
+        ],
+        [
+          4.0423,
+          0.0,
+          0.8956
+        ]
+      ],
+      "width": 5.4484,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_bedroom_15_east",
+      "room_id": "imaginarium_bedroom_15",
+      "direction": "east",
+      "segment": [
+        [
+          4.0423,
+          0.8956
+        ],
+        [
+          4.0423,
+          -4.1851
+        ]
+      ],
+      "polygon": [
+        [
+          4.0423,
+          0.0,
+          0.8956
+        ],
+        [
+          4.0423,
+          3.95,
+          0.8956
+        ],
+        [
+          4.0423,
+          3.95,
+          -4.1851
+        ],
+        [
+          4.0423,
+          0.0,
+          -4.1851
+        ]
+      ],
+      "width": 5.0806,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_bedroom_15_south",
+      "room_id": "imaginarium_bedroom_15",
+      "direction": "south",
+      "segment": [
+        [
+          4.0423,
+          -4.1851
+        ],
+        [
+          -1.4062,
+          -4.1851
+        ]
+      ],
+      "polygon": [
+        [
+          4.0423,
+          0.0,
+          -4.1851
+        ],
+        [
+          4.0423,
+          3.95,
+          -4.1851
+        ],
+        [
+          -1.4062,
+          3.95,
+          -4.1851
+        ],
+        [
+          -1.4062,
+          0.0,
+          -4.1851
+        ]
+      ],
+      "width": 5.4484,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        -1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_bedroom_15_west",
+      "room_id": "imaginarium_bedroom_15",
+      "direction": "west",
+      "segment": [
+        [
+          -1.4062,
+          -4.1851
+        ],
+        [
+          -1.4062,
+          0.8956
+        ]
+      ],
+      "polygon": [
+        [
+          -1.4062,
+          0.0,
+          -4.1851
+        ],
+        [
+          -1.4062,
+          3.95,
+          -4.1851
+        ],
+        [
+          -1.4062,
+          3.95,
+          0.8956
+        ],
+        [
+          -1.4062,
+          0.0,
+          0.8956
+        ]
+      ],
+      "width": 5.0806,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        -1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    }
+  ],
+  "objects": [
+    {
+      "uid": "obj_1",
+      "category": "desktop table lamp",
+      "label": "desktop table lamp",
+      "desc": "A modern green tiered table lamp with chrome base and pull chain",
+      "pos": [
+        3.5252,
+        0.764,
+        -1.7552
+      ],
+      "size": [
+        0.2617,
+        0.3665,
+        0.2678
+      ],
+      "rot": [
+        -0.0,
+        -0.707081,
+        -0.0,
+        0.707133
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_25"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_2",
+      "category": "photograph",
+      "label": "photograph",
+      "desc": "Rose gold metal frame displaying delicate pink pressed flower artwork",
+      "pos": [
+        3.6102,
+        0.764,
+        -1.6305
+      ],
+      "size": [
+        0.1147,
+        0.1477,
+        0.1003
+      ],
+      "rot": [
+        -0.0,
+        -0.317213,
+        -0.0,
+        0.948354
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_25"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_3",
+      "category": "cardboard box",
+      "label": "cardboard box",
+      "desc": "An open cardboard box with recycling symbols and corrugated texture",
+      "pos": [
+        3.6387,
+        2.3447,
+        -2.4782
+      ],
+      "size": [
+        0.6431,
+        0.2938,
+        0.6471
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_21"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_4",
+      "category": "large potted plant",
+      "label": "large potted plant",
+      "desc": "A fiddle leaf fig tree in a terracotta ribbed pot",
+      "pos": [
+        3.5309,
+        0.0,
+        -0.2458
+      ],
+      "size": [
+        0.5713,
+        1.1325,
+        0.5319
+      ],
+      "rot": [
+        -0.0,
+        0.500458,
+        0.0,
+        0.865761
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_5",
+      "category": "wall mounted picture frame",
+      "label": "wall mounted picture frame",
+      "desc": "A framed cityscape photograph with light trails and skyscrapers at night",
+      "pos": [
+        3.887,
+        1.4477,
+        -1.2952
+      ],
+      "size": [
+        0.9251,
+        0.6939,
+        0.0335
+      ],
+      "rot": [
+        -9e-06,
+        -0.707107,
+        -8e-06,
+        0.707107
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_6",
+      "category": "packaging box",
+      "label": "packaging box",
+      "desc": "Red Christmas lights packaging box with colorful bulb illustrations",
+      "pos": [
+        3.525,
+        0.764,
+        -1.1261
+      ],
+      "size": [
+        0.4818,
+        0.072,
+        0.3026
+      ],
+      "rot": [
+        -0.0,
+        -0.707081,
+        -0.0,
+        0.707133
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_25"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_7",
+      "category": "children toy",
+      "label": "children toy",
+      "desc": "A brown wooden geometric deer toy with angular body and antlers",
+      "pos": [
+        0.5901,
+        0.0,
+        -2.2875
+      ],
+      "size": [
+        0.6223,
+        1.0223,
+        0.4673
+      ],
+      "rot": [
+        -0.0,
+        -0.168649,
+        0.0,
+        0.985676
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_18"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_8",
+      "category": "children toy",
+      "label": "children toy",
+      "desc": "A white snowman toy with gray hat, green striped scarf, orange earmuffs and candy cane",
+      "pos": [
+        1.1489,
+        0.0065,
+        -1.552
+      ],
+      "size": [
+        0.1285,
+        0.269,
+        0.1286
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_18"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_9",
+      "category": "office cardboard box",
+      "label": "office cardboard box",
+      "desc": "Brown cardboard storage box with lid and oval handles",
+      "pos": [
+        3.6443,
+        2.1009,
+        -2.7505
+      ],
+      "size": [
+        0.2995,
+        0.2461,
+        0.4586
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_21"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_10",
+      "category": "office cardboard box",
+      "label": "office cardboard box",
+      "desc": "Gray cardboard storage box with lid and label holder",
+      "pos": [
+        3.6724,
+        2.1009,
+        -2.3398
+      ],
+      "size": [
+        0.3626,
+        0.2543,
+        0.5335
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_21"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_11",
+      "category": "children easel",
+      "label": "children easel",
+      "desc": "A wooden children's easel with dual paper sheets, paint tray, and colorful artwork",
+      "pos": [
+        0.3405,
+        0.0,
+        -0.2792
+      ],
+      "size": [
+        0.607,
+        1.2807,
+        0.7581
+      ],
+      "rot": [
+        -0.0,
+        0.40485,
+        0.0,
+        0.914383
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_12",
+      "category": "children toy",
+      "label": "children toy",
+      "desc": "Natural wood building blocks in various geometric shapes stacked together",
+      "pos": [
+        1.7422,
+        0.3896,
+        -0.689
+      ],
+      "size": [
+        0.2245,
+        0.2421,
+        0.2174
+      ],
+      "rot": [
+        -0.001811,
+        -0.463746,
+        0.003459,
+        0.885959
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_26"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_13",
+      "category": "children toy",
+      "label": "children toy",
+      "desc": "Rainbow colored wooden xylophone with seven pastel bars",
+      "pos": [
+        0.5831,
+        0.0002,
+        -0.2408
+      ],
+      "size": [
+        0.2881,
+        0.0132,
+        0.0783
+      ],
+      "rot": [
+        -0.000582,
+        0.372865,
+        -0.000266,
+        0.927885
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_14",
+      "category": "bunk bed",
+      "label": "bunk bed",
+      "desc": "Pink and white bunk bed with ladder and decorative patterned bedding",
+      "pos": [
+        0.226,
+        0.0,
+        -3.3408
+      ],
+      "size": [
+        2.1415,
+        2.0929,
+        1.5285
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_15",
+      "category": "children tricycle",
+      "label": "children tricycle",
+      "desc": "A dark gray balance bike with brown leather seat and pneumatic tires",
+      "pos": [
+        3.0718,
+        0.0321,
+        -0.1827
+      ],
+      "size": [
+        1.1497,
+        0.6796,
+        0.4894
+      ],
+      "rot": [
+        0.03214,
+        0.83437,
+        -0.027437,
+        0.549583
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_16",
+      "category": "toy car",
+      "label": "toy car",
+      "desc": "A cream and coral pink children's tricycle with four wheels and handlebar grips",
+      "pos": [
+        2.0667,
+        0.0,
+        -2.2168
+      ],
+      "size": [
+        0.6723,
+        0.4271,
+        0.4103
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_17",
+      "category": "toy car",
+      "label": "toy car",
+      "desc": "A wooden toy race car with black rubber wheels and open cockpit",
+      "pos": [
+        1.9206,
+        0.3885,
+        -0.4589
+      ],
+      "size": [
+        0.2065,
+        0.0653,
+        0.0863
+      ],
+      "rot": [
+        -0.009396,
+        0.899539,
+        0.004562,
+        -0.436715
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_26"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_18",
+      "category": "carpet",
+      "label": "carpet",
+      "desc": "Traditional Persian-style carpet with geometric medallion pattern in beige and brown tones with fringed edges",
+      "pos": [
+        0.2612,
+        0.0,
+        -2.3527
+      ],
+      "size": [
+        2.4347,
+        0.01,
+        1.6074
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_19",
+      "category": "snack",
+      "label": "snack",
+      "desc": "Brown paper coffee bag with gray label reading 'Coffee Pod Hot Chocolate'",
+      "pos": [
+        3.8084,
+        0.764,
+        -1.4886
+      ],
+      "size": [
+        0.2361,
+        0.347,
+        0.1095
+      ],
+      "rot": [
+        -0.0,
+        -0.707081,
+        -0.0,
+        0.707133
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_25"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_20",
+      "category": "bar stool",
+      "label": "bar stool",
+      "desc": "Gray upholstered bar stool with vertical channel tufting and metal legs",
+      "pos": [
+        2.8512,
+        0.0,
+        -1.2853
+      ],
+      "size": [
+        0.493,
+        0.9107,
+        0.4647
+      ],
+      "rot": [
+        -0.0,
+        0.338562,
+        0.0,
+        0.940944
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_21",
+      "category": "wardrobe",
+      "label": "wardrobe",
+      "desc": "A tall olive-brown wooden wardrobe with double doors and two bottom drawers",
+      "pos": [
+        3.6598,
+        0.0,
+        -2.443
+      ],
+      "size": [
+        1.0022,
+        2.1009,
+        0.6209
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_22",
+      "category": "wall mounted picture frame",
+      "label": "wall mounted picture frame",
+      "desc": "Rectangular canvas print featuring a geometric low-poly cat portrait in brown and gray tones",
+      "pos": [
+        1.9592,
+        1.2786,
+        -3.8331
+      ],
+      "size": [
+        1.045,
+        1.54,
+        0.02
+      ],
+      "rot": [
+        -0.0,
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_23",
+      "category": "multi person sofa",
+      "label": "multi person sofa",
+      "desc": "Taupe fabric sofa with floral and solid cushions on metal legs",
+      "pos": [
+        2.3595,
+        0.0,
+        -3.2856
+      ],
+      "size": [
+        2.0753,
+        0.8442,
+        0.8457
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_24",
+      "category": "chandelier",
+      "label": "chandelier",
+      "desc": "A pendant lamp with layered wooden petal shade in warm tones",
+      "pos": [
+        0.9903,
+        2.9797,
+        -1.9355
+      ],
+      "size": [
+        0.3902,
+        0.8703,
+        0.3922
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_25",
+      "category": "vanity table",
+      "label": "vanity table",
+      "desc": "A light gray French-style vanity table with curved cabriole legs and multiple drawers",
+      "pos": [
+        3.6396,
+        0.0,
+        -1.3477
+      ],
+      "size": [
+        1.1683,
+        0.9956,
+        0.5207
+      ],
+      "rot": [
+        -0.0,
+        -0.707081,
+        -0.0,
+        0.707133
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_26",
+      "category": "desk bookshelf",
+      "label": "desk bookshelf",
+      "desc": "A compact gray rounded bookshelf with retro TV-shaped frame and colorful books",
+      "pos": [
+        1.8268,
+        0.0,
+        -0.6315
+      ],
+      "size": [
+        0.5647,
+        0.3898,
+        0.2818
+      ],
+      "rot": [
+        -0.0,
+        -0.46375,
+        0.0,
+        0.885966
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_27",
+      "category": "beach ball",
+      "label": "beach ball",
+      "desc": "A blue and gray striped beach ball with vertical panels",
+      "pos": [
+        2.2629,
+        0.4336,
+        -3.2428
+      ],
+      "size": [
+        0.5775,
+        0.5996,
+        0.5775
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_23"
+      },
+      "editable": true
+    }
+  ],
+  "scene_complexity": "S1_simple"
+}

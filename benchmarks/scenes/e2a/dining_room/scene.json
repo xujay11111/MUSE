@@ -1,0 +1,813 @@
+{
+  "room_type": "dining_room",
+  "room_id": "e2a_dining_room",
+  "layout_mode": "single_room",
+  "source": "e2a",
+  "room_envelope": {
+    "bounds_bottom": [
+      [
+        -5.5117,
+        0.0,
+        0.9678
+      ],
+      [
+        1.5382,
+        0.0,
+        0.9678
+      ],
+      [
+        1.5382,
+        0.0,
+        -5.093
+      ],
+      [
+        -5.5117,
+        0.0,
+        -5.093
+      ]
+    ],
+    "bounds_top": [
+      [
+        -5.5117,
+        3.0,
+        0.9678
+      ],
+      [
+        1.5382,
+        3.0,
+        0.9678
+      ],
+      [
+        1.5382,
+        3.0,
+        -5.093
+      ],
+      [
+        -5.5117,
+        3.0,
+        -5.093
+      ]
+    ]
+  },
+  "floor": {
+    "id": "floor",
+    "polygon": [
+      [
+        -5.5117,
+        0.0,
+        0.9678
+      ],
+      [
+        1.5382,
+        0.0,
+        0.9678
+      ],
+      [
+        1.5382,
+        0.0,
+        -5.093
+      ],
+      [
+        -5.5117,
+        0.0,
+        -5.093
+      ]
+    ]
+  },
+  "walls": [
+    {
+      "id": "e2a_dining_room_north",
+      "room_id": "e2a_dining_room",
+      "direction": "north",
+      "segment": [
+        [
+          -5.5117,
+          0.9678
+        ],
+        [
+          1.5382,
+          0.9678
+        ]
+      ],
+      "polygon": [
+        [
+          -5.5117,
+          0.0,
+          0.9678
+        ],
+        [
+          -5.5117,
+          3.0,
+          0.9678
+        ],
+        [
+          1.5382,
+          3.0,
+          0.9678
+        ],
+        [
+          1.5382,
+          0.0,
+          0.9678
+        ]
+      ],
+      "width": 7.0499,
+      "height": 3.0,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "e2a_dining_room_east",
+      "room_id": "e2a_dining_room",
+      "direction": "east",
+      "segment": [
+        [
+          1.5382,
+          0.9678
+        ],
+        [
+          1.5382,
+          -5.093
+        ]
+      ],
+      "polygon": [
+        [
+          1.5382,
+          0.0,
+          0.9678
+        ],
+        [
+          1.5382,
+          3.0,
+          0.9678
+        ],
+        [
+          1.5382,
+          3.0,
+          -5.093
+        ],
+        [
+          1.5382,
+          0.0,
+          -5.093
+        ]
+      ],
+      "width": 6.0608,
+      "height": 3.0,
+      "thickness": 0.08,
+      "outward_normal": [
+        1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "e2a_dining_room_south",
+      "room_id": "e2a_dining_room",
+      "direction": "south",
+      "segment": [
+        [
+          1.5382,
+          -5.093
+        ],
+        [
+          -5.5117,
+          -5.093
+        ]
+      ],
+      "polygon": [
+        [
+          1.5382,
+          0.0,
+          -5.093
+        ],
+        [
+          1.5382,
+          3.0,
+          -5.093
+        ],
+        [
+          -5.5117,
+          3.0,
+          -5.093
+        ],
+        [
+          -5.5117,
+          0.0,
+          -5.093
+        ]
+      ],
+      "width": 7.0499,
+      "height": 3.0,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        -1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "e2a_dining_room_west",
+      "room_id": "e2a_dining_room",
+      "direction": "west",
+      "segment": [
+        [
+          -5.5117,
+          -5.093
+        ],
+        [
+          -5.5117,
+          0.9678
+        ]
+      ],
+      "polygon": [
+        [
+          -5.5117,
+          0.0,
+          -5.093
+        ],
+        [
+          -5.5117,
+          3.0,
+          -5.093
+        ],
+        [
+          -5.5117,
+          3.0,
+          0.9678
+        ],
+        [
+          -5.5117,
+          0.0,
+          0.9678
+        ]
+      ],
+      "width": 6.0608,
+      "height": 3.0,
+      "thickness": 0.08,
+      "outward_normal": [
+        -1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    }
+  ],
+  "objects": [
+    {
+      "uid": "obj_2",
+      "category": "table lamp",
+      "label": "table lamp",
+      "desc": "table lamp",
+      "pos": [
+        -0.9943,
+        1.0761,
+        -4.2263
+      ],
+      "size": [
+        0.3787,
+        0.6299,
+        0.3788
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_3",
+      "category": "area rug",
+      "label": "area rug",
+      "desc": "area rug",
+      "pos": [
+        -1.3536,
+        0.0,
+        -1.9532
+      ],
+      "size": [
+        3.7548,
+        0.0198,
+        3.7708
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_4",
+      "category": "table lamp",
+      "label": "table lamp",
+      "desc": "table lamp",
+      "pos": [
+        0.1598,
+        1.0882,
+        -4.231
+      ],
+      "size": [
+        0.3787,
+        0.6299,
+        0.3788
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_5",
+      "category": "chandelier",
+      "label": "chandelier",
+      "desc": "chandelier",
+      "pos": [
+        -1.3519,
+        2.03,
+        -2.0266
+      ],
+      "size": [
+        1.1721,
+        0.95,
+        1.0851
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_6",
+      "category": "potted plant",
+      "label": "potted plant",
+      "desc": "potted plant",
+      "pos": [
+        -3.7535,
+        0.6327,
+        0.1027
+      ],
+      "size": [
+        0.293,
+        0.4375,
+        0.3432
+      ],
+      "rot": [
+        0.0,
+        0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_7",
+      "category": "round dining table",
+      "label": "round dining table",
+      "desc": "round dining table",
+      "pos": [
+        -1.35,
+        0.0146,
+        -2.003
+      ],
+      "size": [
+        1.6835,
+        0.8158,
+        1.705
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_8",
+      "category": "potted plant",
+      "label": "potted plant",
+      "desc": "potted plant",
+      "pos": [
+        0.8602,
+        0.0105,
+        -4.1568
+      ],
+      "size": [
+        0.3432,
+        0.4374,
+        0.2954
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_9",
+      "category": "dining chair",
+      "label": "dining chair",
+      "desc": "dining chair",
+      "pos": [
+        -1.3538,
+        0.0203,
+        -2.9927
+      ],
+      "size": [
+        0.5139,
+        0.8411,
+        0.5689
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_10",
+      "category": "tall display shelf",
+      "label": "tall display shelf",
+      "desc": "tall display shelf",
+      "pos": [
+        -3.7785,
+        0.002,
+        0.1143
+      ],
+      "size": [
+        0.3727,
+        2.3899,
+        0.8115
+      ],
+      "rot": [
+        0.0,
+        0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_11",
+      "category": "dining chair",
+      "label": "dining chair",
+      "desc": "dining chair",
+      "pos": [
+        -0.3495,
+        0.0203,
+        -1.9682
+      ],
+      "size": [
+        0.5679,
+        0.8411,
+        0.5139
+      ],
+      "rot": [
+        0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_12",
+      "category": "dining chair",
+      "label": "dining chair",
+      "desc": "dining chair",
+      "pos": [
+        -1.3524,
+        0.0203,
+        -1.0202
+      ],
+      "size": [
+        0.5139,
+        0.8411,
+        0.5679
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        -0.0,
+        -0.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_13",
+      "category": "dining chair",
+      "label": "dining chair",
+      "desc": "dining chair",
+      "pos": [
+        -2.3801,
+        0.0203,
+        -1.9656
+      ],
+      "size": [
+        0.5679,
+        0.8411,
+        0.5139
+      ],
+      "rot": [
+        0.0,
+        0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_14",
+      "category": "tall display shelf",
+      "label": "tall display shelf",
+      "desc": "tall display shelf",
+      "pos": [
+        -3.7926,
+        0.002,
+        -3.6607
+      ],
+      "size": [
+        0.3711,
+        2.3903,
+        0.8114
+      ],
+      "rot": [
+        0.0,
+        0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_15",
+      "category": "tall display shelf",
+      "label": "tall display shelf",
+      "desc": "tall display shelf",
+      "pos": [
+        -3.2067,
+        0.002,
+        -4.3504
+      ],
+      "size": [
+        0.8114,
+        2.3903,
+        0.3711
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_16",
+      "category": "potted plant",
+      "label": "potted plant",
+      "desc": "potted plant",
+      "pos": [
+        -3.7685,
+        0.6279,
+        -3.6935
+      ],
+      "size": [
+        0.2954,
+        0.4374,
+        0.3432
+      ],
+      "rot": [
+        0.0,
+        0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_17",
+      "category": "sideboard cabinet",
+      "label": "sideboard cabinet",
+      "desc": "sideboard cabinet",
+      "pos": [
+        -0.422,
+        0.002,
+        -4.2219
+      ],
+      "size": [
+        1.8428,
+        1.0795,
+        0.5638
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_18",
+      "category": "decorative plate",
+      "label": "decorative plate",
+      "desc": "decorative plate",
+      "pos": [
+        -0.4177,
+        0.4625,
+        -4.1784
+      ],
+      "size": [
+        0.356,
+        0.0717,
+        0.3561
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_19",
+      "category": "decorative plate",
+      "label": "decorative plate",
+      "desc": "decorative plate",
+      "pos": [
+        -1.3488,
+        0.8366,
+        -2.0092
+      ],
+      "size": [
+        0.356,
+        0.0717,
+        0.3561
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_20",
+      "category": "decorative tray",
+      "label": "decorative tray",
+      "desc": "decorative tray",
+      "pos": [
+        -0.4336,
+        1.3396,
+        -4.477
+      ],
+      "size": [
+        0.6894,
+        0.5935,
+        0.1089
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_21",
+      "category": "decorative plate",
+      "label": "decorative plate",
+      "desc": "decorative plate",
+      "pos": [
+        -0.4294,
+        1.0974,
+        -4.1997
+      ],
+      "size": [
+        0.356,
+        0.0717,
+        0.3561
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_22",
+      "category": "sheer curtains",
+      "label": "sheer curtains",
+      "desc": "sheer curtains",
+      "pos": [
+        -3.9046,
+        0.2577,
+        -1.7558
+      ],
+      "size": [
+        0.2645,
+        2.6923,
+        3.1602
+      ],
+      "rot": [
+        0.0,
+        0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    }
+  ],
+  "scene_complexity": "S1_simple",
+  "calibration_scale_factor": 1.35
+}

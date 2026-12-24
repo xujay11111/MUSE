@@ -1,0 +1,709 @@
+{
+  "room_type": "bedroom",
+  "room_id": "e2a_kids_room",
+  "layout_mode": "single_room",
+  "source": "e2a",
+  "room_envelope": {
+    "bounds_bottom": [
+      [
+        -4.3756,
+        0.0,
+        1.2741
+      ],
+      [
+        1.2865,
+        0.0,
+        1.2741
+      ],
+      [
+        1.2865,
+        0.0,
+        -4.3887
+      ],
+      [
+        -4.3756,
+        0.0,
+        -4.3887
+      ]
+    ],
+    "bounds_top": [
+      [
+        -4.3756,
+        2.8,
+        1.2741
+      ],
+      [
+        1.2865,
+        2.8,
+        1.2741
+      ],
+      [
+        1.2865,
+        2.8,
+        -4.3887
+      ],
+      [
+        -4.3756,
+        2.8,
+        -4.3887
+      ]
+    ]
+  },
+  "floor": {
+    "id": "floor",
+    "polygon": [
+      [
+        -4.3756,
+        0.0,
+        1.2741
+      ],
+      [
+        1.2865,
+        0.0,
+        1.2741
+      ],
+      [
+        1.2865,
+        0.0,
+        -4.3887
+      ],
+      [
+        -4.3756,
+        0.0,
+        -4.3887
+      ]
+    ]
+  },
+  "walls": [
+    {
+      "id": "e2a_kids_room_north",
+      "room_id": "e2a_kids_room",
+      "direction": "north",
+      "segment": [
+        [
+          -4.3756,
+          1.2741
+        ],
+        [
+          1.2865,
+          1.2741
+        ]
+      ],
+      "polygon": [
+        [
+          -4.3756,
+          0.0,
+          1.2741
+        ],
+        [
+          -4.3756,
+          2.8,
+          1.2741
+        ],
+        [
+          1.2865,
+          2.8,
+          1.2741
+        ],
+        [
+          1.2865,
+          0.0,
+          1.2741
+        ]
+      ],
+      "width": 5.6621,
+      "height": 2.8,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "e2a_kids_room_east",
+      "room_id": "e2a_kids_room",
+      "direction": "east",
+      "segment": [
+        [
+          1.2865,
+          1.2741
+        ],
+        [
+          1.2865,
+          -4.3887
+        ]
+      ],
+      "polygon": [
+        [
+          1.2865,
+          0.0,
+          1.2741
+        ],
+        [
+          1.2865,
+          2.8,
+          1.2741
+        ],
+        [
+          1.2865,
+          2.8,
+          -4.3887
+        ],
+        [
+          1.2865,
+          0.0,
+          -4.3887
+        ]
+      ],
+      "width": 5.6628,
+      "height": 2.8,
+      "thickness": 0.08,
+      "outward_normal": [
+        1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "e2a_kids_room_south",
+      "room_id": "e2a_kids_room",
+      "direction": "south",
+      "segment": [
+        [
+          1.2865,
+          -4.3887
+        ],
+        [
+          -4.3756,
+          -4.3887
+        ]
+      ],
+      "polygon": [
+        [
+          1.2865,
+          0.0,
+          -4.3887
+        ],
+        [
+          1.2865,
+          2.8,
+          -4.3887
+        ],
+        [
+          -4.3756,
+          2.8,
+          -4.3887
+        ],
+        [
+          -4.3756,
+          0.0,
+          -4.3887
+        ]
+      ],
+      "width": 5.6621,
+      "height": 2.8,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        -1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "e2a_kids_room_west",
+      "room_id": "e2a_kids_room",
+      "direction": "west",
+      "segment": [
+        [
+          -4.3756,
+          -4.3887
+        ],
+        [
+          -4.3756,
+          1.2741
+        ]
+      ],
+      "polygon": [
+        [
+          -4.3756,
+          0.0,
+          -4.3887
+        ],
+        [
+          -4.3756,
+          2.8,
+          -4.3887
+        ],
+        [
+          -4.3756,
+          2.8,
+          1.2741
+        ],
+        [
+          -4.3756,
+          0.0,
+          1.2741
+        ]
+      ],
+      "width": 5.6628,
+      "height": 2.8,
+      "thickness": 0.08,
+      "outward_normal": [
+        -1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    }
+  ],
+  "objects": [
+    {
+      "uid": "obj_2",
+      "category": "wall chalkboard",
+      "label": "wall chalkboard",
+      "desc": "wall chalkboard",
+      "pos": [
+        -0.1139,
+        1.0768,
+        -3.6678
+      ],
+      "size": [
+        1.4675,
+        0.7019,
+        0.1099
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_3",
+      "category": "house frame bed",
+      "label": "house frame bed",
+      "desc": "house frame bed",
+      "pos": [
+        -3.07,
+        0.0,
+        -0.2095
+      ],
+      "size": [
+        1.2926,
+        2.009,
+        1.896
+      ],
+      "rot": [
+        0.0,
+        0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_4",
+      "category": "play tent",
+      "label": "play tent",
+      "desc": "play tent",
+      "pos": [
+        -0.0904,
+        0.0292,
+        -0.1365
+      ],
+      "size": [
+        0.741,
+        0.992,
+        0.793
+      ],
+      "rot": [
+        0.0,
+        0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_5",
+      "category": "kids chair",
+      "label": "kids chair",
+      "desc": "kids chair",
+      "pos": [
+        -2.8649,
+        0.0,
+        -2.2023
+      ],
+      "size": [
+        0.4059,
+        0.7443,
+        0.3868
+      ],
+      "rot": [
+        0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_6",
+      "category": "play tent",
+      "label": "play tent",
+      "desc": "play tent",
+      "pos": [
+        -3.2459,
+        0.0,
+        -3.2348
+      ],
+      "size": [
+        0.9164,
+        0.8502,
+        0.9252
+      ],
+      "rot": [
+        0.0,
+        0.894934,
+        -0.0,
+        -0.446198
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_7",
+      "category": "bean bag chair",
+      "label": "bean bag chair",
+      "desc": "bean bag chair",
+      "pos": [
+        0.2186,
+        0.0186,
+        -2.6659
+      ],
+      "size": [
+        0.7621,
+        0.4105,
+        0.7588
+      ],
+      "rot": [
+        0.0,
+        -0.430492,
+        -0.0,
+        0.902594
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_8",
+      "category": "round play table",
+      "label": "round play table",
+      "desc": "round play table",
+      "pos": [
+        -3.3459,
+        0.0,
+        -2.166
+      ],
+      "size": [
+        0.7544,
+        0.9438,
+        0.9814
+      ],
+      "rot": [
+        0.0,
+        0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_9",
+      "category": "round play table",
+      "label": "round play table",
+      "desc": "round play table",
+      "pos": [
+        -1.5078,
+        0.0606,
+        -1.0685
+      ],
+      "size": [
+        0.7555,
+        0.5757,
+        0.7549
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_10",
+      "category": "toy storage",
+      "label": "toy storage",
+      "desc": "toy storage",
+      "pos": [
+        -2.1107,
+        0.0,
+        -3.5434
+      ],
+      "size": [
+        1.4939,
+        0.5438,
+        0.3645
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_11",
+      "category": "wall shelf",
+      "label": "wall shelf",
+      "desc": "wall shelf",
+      "pos": [
+        -0.1417,
+        0.0,
+        -3.5043
+      ],
+      "size": [
+        1.7638,
+        0.6468,
+        0.4188
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_12",
+      "category": "wall shelf",
+      "label": "wall shelf",
+      "desc": "wall shelf",
+      "pos": [
+        -3.6457,
+        1.8826,
+        -0.3222
+      ],
+      "size": [
+        0.1891,
+        0.3239,
+        0.9001
+      ],
+      "rot": [
+        0.0,
+        0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_13",
+      "category": "wall shelf",
+      "label": "wall shelf",
+      "desc": "wall shelf",
+      "pos": [
+        -3.6457,
+        1.4777,
+        -2.1673
+      ],
+      "size": [
+        0.1891,
+        0.3239,
+        0.9001
+      ],
+      "rot": [
+        0.0,
+        0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_14",
+      "category": "wall shelf",
+      "label": "wall shelf",
+      "desc": "wall shelf",
+      "pos": [
+        -3.6457,
+        1.1317,
+        -2.7948
+      ],
+      "size": [
+        0.1891,
+        0.3239,
+        0.9001
+      ],
+      "rot": [
+        0.0,
+        0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_15",
+      "category": "round rug",
+      "label": "round rug",
+      "desc": "round rug",
+      "pos": [
+        -2.9254,
+        0.0162,
+        -2.1255
+      ],
+      "size": [
+        1.5497,
+        0.0165,
+        1.5495
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_16",
+      "category": "round rug",
+      "label": "round rug",
+      "desc": "round rug",
+      "pos": [
+        -0.0647,
+        0.0142,
+        -0.1406
+      ],
+      "size": [
+        1.3617,
+        0.0165,
+        1.4845
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_17",
+      "category": "round rug",
+      "label": "round rug",
+      "desc": "round rug",
+      "pos": [
+        -0.0596,
+        0.0109,
+        -2.3768
+      ],
+      "size": [
+        1.5777,
+        0.0165,
+        1.5444
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_18",
+      "category": "round rug",
+      "label": "round rug",
+      "desc": "round rug",
+      "pos": [
+        -1.4995,
+        0.0412,
+        -1.1093
+      ],
+      "size": [
+        1.5073,
+        0.0165,
+        1.5066
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    }
+  ],
+  "scene_complexity": "S1_simple",
+  "calibration_scale_factor": 1.65
+}

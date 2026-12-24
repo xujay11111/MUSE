@@ -1,0 +1,951 @@
+{
+  "room_type": "bedroom",
+  "room_id": "imaginarium_bedroom_13",
+  "layout_mode": "single_room",
+  "source": "imaginarium",
+  "room_envelope": {
+    "bounds_bottom": [
+      [
+        -3.9,
+        0.0,
+        1.444
+      ],
+      [
+        2.0308,
+        0.0,
+        1.444
+      ],
+      [
+        2.0308,
+        0.0,
+        -3.9803
+      ],
+      [
+        -3.9,
+        0.0,
+        -3.9803
+      ]
+    ],
+    "bounds_top": [
+      [
+        -3.9,
+        3.95,
+        1.444
+      ],
+      [
+        2.0308,
+        3.95,
+        1.444
+      ],
+      [
+        2.0308,
+        3.95,
+        -3.9803
+      ],
+      [
+        -3.9,
+        3.95,
+        -3.9803
+      ]
+    ]
+  },
+  "floor": {
+    "id": "floor",
+    "polygon": [
+      [
+        -3.9,
+        0.0,
+        1.444
+      ],
+      [
+        2.0308,
+        0.0,
+        1.444
+      ],
+      [
+        2.0308,
+        0.0,
+        -3.9803
+      ],
+      [
+        -3.9,
+        0.0,
+        -3.9803
+      ]
+    ]
+  },
+  "walls": [
+    {
+      "id": "imaginarium_bedroom_13_north",
+      "room_id": "imaginarium_bedroom_13",
+      "direction": "north",
+      "segment": [
+        [
+          -3.9,
+          1.444
+        ],
+        [
+          2.0308,
+          1.444
+        ]
+      ],
+      "polygon": [
+        [
+          -3.9,
+          0.0,
+          1.444
+        ],
+        [
+          -3.9,
+          3.95,
+          1.444
+        ],
+        [
+          2.0308,
+          3.95,
+          1.444
+        ],
+        [
+          2.0308,
+          0.0,
+          1.444
+        ]
+      ],
+      "width": 5.9308,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_bedroom_13_east",
+      "room_id": "imaginarium_bedroom_13",
+      "direction": "east",
+      "segment": [
+        [
+          2.0308,
+          1.444
+        ],
+        [
+          2.0308,
+          -3.9803
+        ]
+      ],
+      "polygon": [
+        [
+          2.0308,
+          0.0,
+          1.444
+        ],
+        [
+          2.0308,
+          3.95,
+          1.444
+        ],
+        [
+          2.0308,
+          3.95,
+          -3.9803
+        ],
+        [
+          2.0308,
+          0.0,
+          -3.9803
+        ]
+      ],
+      "width": 5.4242,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_bedroom_13_south",
+      "room_id": "imaginarium_bedroom_13",
+      "direction": "south",
+      "segment": [
+        [
+          2.0308,
+          -3.9803
+        ],
+        [
+          -3.9,
+          -3.9803
+        ]
+      ],
+      "polygon": [
+        [
+          2.0308,
+          0.0,
+          -3.9803
+        ],
+        [
+          2.0308,
+          3.95,
+          -3.9803
+        ],
+        [
+          -3.9,
+          3.95,
+          -3.9803
+        ],
+        [
+          -3.9,
+          0.0,
+          -3.9803
+        ]
+      ],
+      "width": 5.9308,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        -1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_bedroom_13_west",
+      "room_id": "imaginarium_bedroom_13",
+      "direction": "west",
+      "segment": [
+        [
+          -3.9,
+          -3.9803
+        ],
+        [
+          -3.9,
+          1.444
+        ]
+      ],
+      "polygon": [
+        [
+          -3.9,
+          0.0,
+          -3.9803
+        ],
+        [
+          -3.9,
+          3.95,
+          -3.9803
+        ],
+        [
+          -3.9,
+          3.95,
+          1.444
+        ],
+        [
+          -3.9,
+          0.0,
+          1.444
+        ]
+      ],
+      "width": 5.4242,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        -1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    }
+  ],
+  "objects": [
+    {
+      "uid": "obj_1",
+      "category": "large potted plant",
+      "label": "large potted plant",
+      "desc": "A golden-brown palm plant with feathery fronds in white ribbed pot",
+      "pos": [
+        1.2582,
+        0.0,
+        -3.2078
+      ],
+      "size": [
+        1.1791,
+        1.4006,
+        1.2604
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_2",
+      "category": "desktop table lamp",
+      "label": "desktop table lamp",
+      "desc": "Modern table lamp with natural wood base and tapered beige linen shade",
+      "pos": [
+        -3.5424,
+        0.5272,
+        -0.9293
+      ],
+      "size": [
+        0.3072,
+        0.6422,
+        0.3066
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_26"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_3",
+      "category": "scattered paper",
+      "label": "scattered paper",
+      "desc": "A tilted photograph showing a city skyline at sunset with pink and purple clouds",
+      "pos": [
+        -2.4362,
+        2.2877,
+        -3.8303
+      ],
+      "size": [
+        1.595,
+        1.1175,
+        0.1121
+      ],
+      "rot": [
+        3.9e-05,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_4",
+      "category": "curtain",
+      "label": "curtain",
+      "desc": "Layered curtain with brown side panels and translucent white center drapes",
+      "pos": [
+        1.8559,
+        0.1611,
+        -1.2569
+      ],
+      "size": [
+        4.5017,
+        3.3152,
+        0.1241
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_5",
+      "category": "single sofa chair",
+      "label": "single sofa chair",
+      "desc": "A curved beige upholstered armchair with modern sculptural design",
+      "pos": [
+        -0.6064,
+        0.0,
+        -0.2494
+      ],
+      "size": [
+        1.0878,
+        0.6849,
+        0.9865
+      ],
+      "rot": [
+        -0.0,
+        0.431308,
+        0.0,
+        0.902205
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_6",
+      "category": "carpet",
+      "label": "carpet",
+      "desc": "A beige rectangular carpet with geometric zigzag diamond pattern",
+      "pos": [
+        -0.5838,
+        0.0,
+        -2.0133
+      ],
+      "size": [
+        3.2899,
+        0.0299,
+        2.2431
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_7",
+      "category": "beverage",
+      "label": "beverage",
+      "desc": "A creamy peach smoothie with orange slice garnish and straw",
+      "pos": [
+        0.6559,
+        0.5228,
+        0.0381
+      ],
+      "size": [
+        0.0733,
+        0.1902,
+        0.1643
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_20"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_8",
+      "category": "office cardboard box",
+      "label": "office cardboard box",
+      "desc": "Brown cardboard storage box with lid and oval handles",
+      "pos": [
+        -3.4064,
+        0.2543,
+        -0.4925
+      ],
+      "size": [
+        0.2995,
+        0.2461,
+        0.4586
+      ],
+      "rot": [
+        -0.0,
+        0.714386,
+        0.0,
+        0.699752
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_9"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_9",
+      "category": "office cardboard box",
+      "label": "office cardboard box",
+      "desc": "Gray cardboard storage box with lid and label holder",
+      "pos": [
+        -3.3857,
+        0.0,
+        -0.4726
+      ],
+      "size": [
+        0.3626,
+        0.2543,
+        0.5335
+      ],
+      "rot": [
+        -0.0,
+        0.714386,
+        0.0,
+        0.699752
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_10",
+      "category": "fruit basket",
+      "label": "fruit basket",
+      "desc": "White perforated ceramic fruit bowl filled with assorted fresh fruits",
+      "pos": [
+        0.3701,
+        0.5475,
+        -0.0859
+      ],
+      "size": [
+        0.2406,
+        0.1299,
+        0.2285
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_20"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_11",
+      "category": "guitar",
+      "label": "guitar",
+      "desc": "Natural wood acoustic guitar with cutaway body and dark fretboard",
+      "pos": [
+        -2.4327,
+        0.4146,
+        -1.0964
+      ],
+      "size": [
+        0.3331,
+        0.1081,
+        0.9618
+      ],
+      "rot": [
+        0.48735,
+        0.086283,
+        -0.151485,
+        0.855627
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_12",
+      "category": "wardrobe",
+      "label": "wardrobe",
+      "desc": "Modern light gray wardrobe with sliding doors, open shelving, and dark accent strip",
+      "pos": [
+        -0.9106,
+        0.0,
+        -3.6413
+      ],
+      "size": [
+        3.474,
+        2.1851,
+        0.5177
+      ],
+      "rot": [
+        -0.0,
+        3.9e-05,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_13",
+      "category": "food",
+      "label": "food",
+      "desc": "A sandwich with lettuce and filling on white bread, served on a round wooden board",
+      "pos": [
+        0.4608,
+        0.5228,
+        0.1207
+      ],
+      "size": [
+        0.3034,
+        0.0644,
+        0.3034
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_20"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_14",
+      "category": "clock",
+      "label": "clock",
+      "desc": "A minimalist white wall clock with gray numerals and no hands",
+      "pos": [
+        -0.4896,
+        2.5225,
+        -3.8492
+      ],
+      "size": [
+        0.5786,
+        0.5805,
+        0.0484
+      ],
+      "rot": [
+        3.9e-05,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_15",
+      "category": "bottled milk",
+      "label": "bottled milk",
+      "desc": "Tall glass bottle with beige liquid and blue-bordered label",
+      "pos": [
+        0.7305,
+        0.5228,
+        -0.2248
+      ],
+      "size": [
+        0.0509,
+        0.2025,
+        0.051
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_20"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_16",
+      "category": "beverage can",
+      "label": "beverage can",
+      "desc": "Red aluminum beverage can with condensation droplets and 0.33L marking",
+      "pos": [
+        -2.2543,
+        0.3727,
+        0.305
+      ],
+      "size": [
+        0.0893,
+        0.1777,
+        0.0893
+      ],
+      "rot": [
+        -1e-06,
+        -0.312749,
+        1.2e-05,
+        0.949836
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_25"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_17",
+      "category": "snack",
+      "label": "snack",
+      "desc": "A red and white snack package with meat product imagery",
+      "pos": [
+        -2.1207,
+        0.3727,
+        0.4553
+      ],
+      "size": [
+        0.0706,
+        0.042,
+        0.1622
+      ],
+      "rot": [
+        4.6e-05,
+        -0.312749,
+        3e-06,
+        0.949836
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_25"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_18",
+      "category": "backrest chair",
+      "label": "backrest chair",
+      "desc": "Mid-century modern wooden armchair with gray upholstered seat and backrest",
+      "pos": [
+        -0.7255,
+        0.3889,
+        -0.28
+      ],
+      "size": [
+        0.4789,
+        0.2804,
+        0.2196
+      ],
+      "rot": [
+        -0.005492,
+        0.034143,
+        -0.996853,
+        0.071333
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_5"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_19",
+      "category": "wardrobe",
+      "label": "wardrobe",
+      "desc": "A tall gray two-door wardrobe with two bottom drawers and bronze knobs",
+      "pos": [
+        -3.2249,
+        0.0,
+        -3.5614
+      ],
+      "size": [
+        1.0022,
+        2.1009,
+        0.6209
+      ],
+      "rot": [
+        -0.0,
+        3.9e-05,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_20",
+      "category": "coffee table",
+      "label": "coffee table",
+      "desc": "Square wooden coffee table with dark metal pedestal base",
+      "pos": [
+        0.4929,
+        0.0,
+        -0.0534
+      ],
+      "size": [
+        0.6842,
+        0.5228,
+        0.6842
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_21",
+      "category": "wall mounted picture frame",
+      "label": "wall mounted picture frame",
+      "desc": "A black and white portrait photograph of a seated man in dark t-shirt",
+      "pos": [
+        -3.885,
+        1.4573,
+        -2.6663
+      ],
+      "size": [
+        0.7839,
+        1.2032,
+        0.03
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_22",
+      "category": "map",
+      "label": "map",
+      "desc": "A folded vintage map with blue ocean and beige landmass details",
+      "pos": [
+        -3.8748,
+        1.2863,
+        -1.582
+      ],
+      "size": [
+        0.9269,
+        0.9252,
+        0.0504
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_23",
+      "category": "chandelier",
+      "label": "chandelier",
+      "desc": "Black metal cage pendant light with cylindrical cage design",
+      "pos": [
+        -0.9669,
+        2.9193,
+        -0.307
+      ],
+      "size": [
+        0.1936,
+        0.9317,
+        0.1936
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        -0.0,
+        -0.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_24",
+      "category": "double bed",
+      "label": "double bed",
+      "desc": "Modern metal frame double bed with gray bedding and beige pillows",
+      "pos": [
+        -2.6502,
+        0.0,
+        -1.9449
+      ],
+      "size": [
+        1.9376,
+        0.8877,
+        2.134
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_25",
+      "category": "bookshelf",
+      "label": "bookshelf",
+      "desc": "A compact gray rounded bookshelf with retro TV-shaped frame and colorful books",
+      "pos": [
+        -2.2033,
+        0.0,
+        0.3668
+      ],
+      "size": [
+        0.5647,
+        0.3898,
+        0.2818
+      ],
+      "rot": [
+        -0.0,
+        -0.312749,
+        -0.0,
+        0.949836
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_26",
+      "category": "bedside table",
+      "label": "bedside table",
+      "desc": "A dark walnut two-drawer nightstand with diamond-shaped wooden handles and decorative inlay borders",
+      "pos": [
+        -3.5206,
+        0.0,
+        -0.9254
+      ],
+      "size": [
+        0.5484,
+        0.5272,
+        0.4209
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    }
+  ],
+  "scene_complexity": "S1_simple"
+}

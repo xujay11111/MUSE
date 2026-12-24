@@ -1,0 +1,1197 @@
+{
+  "room_type": "living_room",
+  "room_id": "imaginarium_livingroom_02",
+  "layout_mode": "single_room",
+  "source": "imaginarium",
+  "room_envelope": {
+    "bounds_bottom": [
+      [
+        -4.0521,
+        0.0,
+        2.6922
+      ],
+      [
+        0.2227,
+        0.0,
+        2.6922
+      ],
+      [
+        0.2227,
+        0.0,
+        -2.5395
+      ],
+      [
+        -4.0521,
+        0.0,
+        -2.5395
+      ]
+    ],
+    "bounds_top": [
+      [
+        -4.0521,
+        3.95,
+        2.6922
+      ],
+      [
+        0.2227,
+        3.95,
+        2.6922
+      ],
+      [
+        0.2227,
+        3.95,
+        -2.5395
+      ],
+      [
+        -4.0521,
+        3.95,
+        -2.5395
+      ]
+    ]
+  },
+  "floor": {
+    "id": "floor",
+    "polygon": [
+      [
+        -4.0521,
+        0.0,
+        2.6922
+      ],
+      [
+        0.2227,
+        0.0,
+        2.6922
+      ],
+      [
+        0.2227,
+        0.0,
+        -2.5395
+      ],
+      [
+        -4.0521,
+        0.0,
+        -2.5395
+      ]
+    ]
+  },
+  "walls": [
+    {
+      "id": "imaginarium_livingroom_02_north",
+      "room_id": "imaginarium_livingroom_02",
+      "direction": "north",
+      "segment": [
+        [
+          -4.0521,
+          2.6922
+        ],
+        [
+          0.2227,
+          2.6922
+        ]
+      ],
+      "polygon": [
+        [
+          -4.0521,
+          0.0,
+          2.6922
+        ],
+        [
+          -4.0521,
+          3.95,
+          2.6922
+        ],
+        [
+          0.2227,
+          3.95,
+          2.6922
+        ],
+        [
+          0.2227,
+          0.0,
+          2.6922
+        ]
+      ],
+      "width": 4.2748,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_livingroom_02_east",
+      "room_id": "imaginarium_livingroom_02",
+      "direction": "east",
+      "segment": [
+        [
+          0.2227,
+          2.6922
+        ],
+        [
+          0.2227,
+          -2.5395
+        ]
+      ],
+      "polygon": [
+        [
+          0.2227,
+          0.0,
+          2.6922
+        ],
+        [
+          0.2227,
+          3.95,
+          2.6922
+        ],
+        [
+          0.2227,
+          3.95,
+          -2.5395
+        ],
+        [
+          0.2227,
+          0.0,
+          -2.5395
+        ]
+      ],
+      "width": 5.2317,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_livingroom_02_south",
+      "room_id": "imaginarium_livingroom_02",
+      "direction": "south",
+      "segment": [
+        [
+          0.2227,
+          -2.5395
+        ],
+        [
+          -4.0521,
+          -2.5395
+        ]
+      ],
+      "polygon": [
+        [
+          0.2227,
+          0.0,
+          -2.5395
+        ],
+        [
+          0.2227,
+          3.95,
+          -2.5395
+        ],
+        [
+          -4.0521,
+          3.95,
+          -2.5395
+        ],
+        [
+          -4.0521,
+          0.0,
+          -2.5395
+        ]
+      ],
+      "width": 4.2748,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        -1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_livingroom_02_west",
+      "room_id": "imaginarium_livingroom_02",
+      "direction": "west",
+      "segment": [
+        [
+          -4.0521,
+          -2.5395
+        ],
+        [
+          -4.0521,
+          2.6922
+        ]
+      ],
+      "polygon": [
+        [
+          -4.0521,
+          0.0,
+          -2.5395
+        ],
+        [
+          -4.0521,
+          3.95,
+          -2.5395
+        ],
+        [
+          -4.0521,
+          3.95,
+          2.6922
+        ],
+        [
+          -4.0521,
+          0.0,
+          2.6922
+        ]
+      ],
+      "width": 5.2317,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        -1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    }
+  ],
+  "objects": [
+    {
+      "uid": "obj_1",
+      "category": "book",
+      "label": "book",
+      "desc": "A finance book with gray and white cover featuring road landscape imagery",
+      "pos": [
+        -3.224,
+        1.6955,
+        -2.2309
+      ],
+      "size": [
+        0.1958,
+        0.0256,
+        0.2979
+      ],
+      "rot": [
+        -8.2e-05,
+        0.0,
+        0.001561,
+        0.999999
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_3"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_2",
+      "category": "book",
+      "label": "book",
+      "desc": "A white modern architecture book with minimalist geometric cover design",
+      "pos": [
+        -3.2169,
+        1.6706,
+        -2.2013
+      ],
+      "size": [
+        0.2103,
+        0.0253,
+        0.3012
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_3"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_3",
+      "category": "display cabinet",
+      "label": "display cabinet",
+      "desc": "Tall open shelving unit with light wood shelves and gray metal frame",
+      "pos": [
+        -3.2138,
+        0.0,
+        -2.2515
+      ],
+      "size": [
+        0.9404,
+        2.3686,
+        0.4114
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_4",
+      "category": "plant pot stand",
+      "label": "plant pot stand",
+      "desc": "A beige ceramic vase with chevron textured pattern and tapered form",
+      "pos": [
+        -3.2629,
+        2.3686,
+        -2.204
+      ],
+      "size": [
+        0.1388,
+        0.3229,
+        0.1373
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_3"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_5",
+      "category": "desktop photo frame",
+      "label": "desktop photo frame",
+      "desc": "Dark gray framed photo with white matting and wooden easel stand",
+      "pos": [
+        -2.9494,
+        2.0284,
+        -2.1323
+      ],
+      "size": [
+        0.2008,
+        0.2497,
+        0.1003
+      ],
+      "rot": [
+        0.0,
+        0.188953,
+        -0.0,
+        0.981986
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_3"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_6",
+      "category": "globe",
+      "label": "globe",
+      "desc": "A light blue and beige desktop globe with gray stand and meridian ring",
+      "pos": [
+        -3.4654,
+        1.1416,
+        -2.2498
+      ],
+      "size": [
+        0.2434,
+        0.353,
+        0.2261
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_3"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_7",
+      "category": "cardboard box",
+      "label": "cardboard box",
+      "desc": "A sealed brown cardboard shipping box with printed labels and recycling symbols",
+      "pos": [
+        -2.9621,
+        0.9133,
+        -2.2286
+      ],
+      "size": [
+        0.3532,
+        0.3092,
+        0.3534
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_3"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_8",
+      "category": "scattered paper",
+      "label": "scattered paper",
+      "desc": "Folded newspaper with visible headlines and printed text",
+      "pos": [
+        -1.4233,
+        0.4702,
+        0.772
+      ],
+      "size": [
+        0.3085,
+        0.0279,
+        0.2634
+      ],
+      "rot": [
+        4e-05,
+        -0.707107,
+        3.6e-05,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_33"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_9",
+      "category": "cup",
+      "label": "cup",
+      "desc": "A dark gray matte ceramic cup with matching saucer",
+      "pos": [
+        -1.6203,
+        0.4702,
+        1.1294
+      ],
+      "size": [
+        0.1569,
+        0.0617,
+        0.1569
+      ],
+      "rot": [
+        3.9e-05,
+        -0.707107,
+        3.5e-05,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_33"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_10",
+      "category": "large potted plant",
+      "label": "large potted plant",
+      "desc": "Tropical plant with large green leaves in terracotta ribbed pot",
+      "pos": [
+        -3.2489,
+        0.0,
+        -1.4967
+      ],
+      "size": [
+        0.9516,
+        1.5418,
+        1.1313
+      ],
+      "rot": [
+        0.0,
+        0.325512,
+        -0.0,
+        0.945538
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_11",
+      "category": "large potted plant",
+      "label": "large potted plant",
+      "desc": "A fiddle leaf fig tree in a terracotta ribbed pot",
+      "pos": [
+        -0.2601,
+        0.0,
+        -2.0712
+      ],
+      "size": [
+        0.9601,
+        1.903,
+        0.8937
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_12",
+      "category": "plate",
+      "label": "plate",
+      "desc": "Three nested matte black ceramic plates with smooth concentric design",
+      "pos": [
+        -2.9967,
+        1.3699,
+        -2.2363
+      ],
+      "size": [
+        0.237,
+        0.0318,
+        0.2371
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_3"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_13",
+      "category": "snack",
+      "label": "snack",
+      "desc": "White bowl filled with round orange-colored fruits or snacks",
+      "pos": [
+        -1.7385,
+        0.4702,
+        0.4738
+      ],
+      "size": [
+        0.2536,
+        0.1464,
+        0.2527
+      ],
+      "rot": [
+        4e-05,
+        -0.707107,
+        3.6e-05,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_33"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_14",
+      "category": "small potted plant",
+      "label": "small potted plant",
+      "desc": "Green succulent in white textured ceramic pot",
+      "pos": [
+        -3.5305,
+        1.6706,
+        -2.2154
+      ],
+      "size": [
+        0.2294,
+        0.2241,
+        0.1774
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_3"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_15",
+      "category": "teapot",
+      "label": "teapot",
+      "desc": "A simple white ceramic teapot with rounded body and curved spout",
+      "pos": [
+        -1.892,
+        0.4702,
+        1.0742
+      ],
+      "size": [
+        0.1848,
+        0.1502,
+        0.3078
+      ],
+      "rot": [
+        4.9e-05,
+        -0.422979,
+        1.9e-05,
+        0.90614
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_33"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_16",
+      "category": "desktop pen holder",
+      "label": "desktop pen holder",
+      "desc": "A gray rectangular pen holder with embossed circular logo",
+      "pos": [
+        -3.3186,
+        0.7965,
+        0.9819
+      ],
+      "size": [
+        0.0884,
+        0.2016,
+        0.0989
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_35"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_17",
+      "category": "sculpture",
+      "label": "sculpture",
+      "desc": "A terracotta angel figurine with carved wings and flowing robe",
+      "pos": [
+        -2.962,
+        2.3686,
+        -2.1861
+      ],
+      "size": [
+        0.2322,
+        0.3598,
+        0.1647
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_3"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_18",
+      "category": "large potted plant",
+      "label": "large potted plant",
+      "desc": "Tropical monstera plant in white ribbed cylindrical ceramic planter",
+      "pos": [
+        -3.5604,
+        2.3686,
+        -2.2464
+      ],
+      "size": [
+        0.3784,
+        0.5645,
+        0.296
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_3"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_19",
+      "category": "large potted plant",
+      "label": "large potted plant",
+      "desc": "Tropical monstera plant in white ribbed cylindrical ceramic planter",
+      "pos": [
+        -3.4077,
+        0.0,
+        1.6249
+      ],
+      "size": [
+        0.7369,
+        1.0992,
+        0.5763
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_20",
+      "category": "fruit basket",
+      "label": "fruit basket",
+      "desc": "White perforated ceramic fruit bowl filled with assorted fresh fruits",
+      "pos": [
+        -2.0231,
+        0.4949,
+        0.7501
+      ],
+      "size": [
+        0.2406,
+        0.1299,
+        0.2285
+      ],
+      "rot": [
+        4e-05,
+        -0.707107,
+        3.6e-05,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_33"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_21",
+      "category": "teacup",
+      "label": "teacup",
+      "desc": "White porcelain teacup and saucer with gray floral pattern and gold trim",
+      "pos": [
+        -1.4121,
+        0.4702,
+        0.4032
+      ],
+      "size": [
+        0.149,
+        0.0704,
+        0.1554
+      ],
+      "rot": [
+        4e-05,
+        -0.707107,
+        3.6e-05,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_33"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_22",
+      "category": "wine glass",
+      "label": "wine glass",
+      "desc": "A clear glass wine glass with wide bowl and slender stem",
+      "pos": [
+        -0.6276,
+        0.5184,
+        1.0869
+      ],
+      "size": [
+        0.0449,
+        0.1151,
+        0.0449
+      ],
+      "rot": [
+        -0.000625,
+        0.999999,
+        -0.001135,
+        1e-06
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_23"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_23",
+      "category": "food cart",
+      "label": "food cart",
+      "desc": "A three-tier walnut wood cart with black metal frame and wheels",
+      "pos": [
+        -0.4261,
+        0.0011,
+        1.2386
+      ],
+      "size": [
+        0.7482,
+        0.5728,
+        0.5288
+      ],
+      "rot": [
+        -0.000665,
+        0.999999,
+        -0.001266,
+        1e-06
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_24",
+      "category": "hair dryer",
+      "label": "hair dryer",
+      "desc": "Black hair dryer with pink accents and ergonomic handle",
+      "pos": [
+        -0.545,
+        0.519,
+        1.3396
+      ],
+      "size": [
+        0.3392,
+        0.066,
+        0.1472
+      ],
+      "rot": [
+        -0.000503,
+        0.994496,
+        -0.001194,
+        0.104762
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_23"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_25",
+      "category": "gaming headset",
+      "label": "gaming headset",
+      "desc": "Light gray over-ear gaming headset with circular ear cups and center button",
+      "pos": [
+        -0.2903,
+        0.519,
+        1.1567
+      ],
+      "size": [
+        0.2018,
+        0.08,
+        0.1942
+      ],
+      "rot": [
+        0.001163,
+        -0.819589,
+        0.000572,
+        0.572951
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_23"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_26",
+      "category": "carpet",
+      "label": "carpet",
+      "desc": "A green Persian-style carpet with ornate floral medallion and fringed edges",
+      "pos": [
+        -1.4178,
+        0.0,
+        0.2086
+      ],
+      "size": [
+        4.0671,
+        0.0138,
+        2.9715
+      ],
+      "rot": [
+        0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_27",
+      "category": "trash bin",
+      "label": "trash bin",
+      "desc": "A simple black plastic cylindrical waste bin with rolled rim",
+      "pos": [
+        -2.3259,
+        0.0,
+        1.1838
+      ],
+      "size": [
+        0.2407,
+        0.28,
+        0.242
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_28",
+      "category": "wall mounted picture frame",
+      "label": "wall mounted picture frame",
+      "desc": "Black framed picture displaying ornate temple architecture with dramatic sky",
+      "pos": [
+        -1.586,
+        1.5684,
+        -2.5096
+      ],
+      "size": [
+        1.6477,
+        0.8883,
+        0.0598
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_29",
+      "category": "low stool",
+      "label": "low stool",
+      "desc": "Round gray fabric ottoman with vertical seam detail",
+      "pos": [
+        -1.3549,
+        0.0,
+        1.8724
+      ],
+      "size": [
+        0.579,
+        0.4,
+        0.5769
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_30",
+      "category": "multi person sofa",
+      "label": "multi person sofa",
+      "desc": "A dark brown three-seater sofa with rolled arms and tapered legs",
+      "pos": [
+        -1.7449,
+        0.0,
+        -1.3803
+      ],
+      "size": [
+        2.3561,
+        1.0523,
+        0.9177
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_31",
+      "category": "single sofa chair",
+      "label": "single sofa chair",
+      "desc": "A dark brown leather armchair with rolled arms and wooden legs",
+      "pos": [
+        -0.3327,
+        0.0,
+        0.356
+      ],
+      "size": [
+        1.0195,
+        1.0347,
+        0.973
+      ],
+      "rot": [
+        0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_32",
+      "category": "speaker",
+      "label": "speaker",
+      "desc": "Tall floor-standing speaker with walnut wood sides and three black drivers",
+      "pos": [
+        -0.2123,
+        0.0,
+        -0.9088
+      ],
+      "size": [
+        0.2886,
+        1.128,
+        0.361
+      ],
+      "rot": [
+        0.0,
+        -0.296823,
+        -0.0,
+        0.954932
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_33",
+      "category": "coffee table",
+      "label": "coffee table",
+      "desc": "Round dark marble top coffee table with black metal legs",
+      "pos": [
+        -1.7659,
+        0.0001,
+        0.6526
+      ],
+      "size": [
+        1.1997,
+        0.4701,
+        1.1997
+      ],
+      "rot": [
+        6.2e-05,
+        -0.707107,
+        2.1e-05,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_34",
+      "category": "wall mounted lcd tv",
+      "label": "wall mounted lcd tv",
+      "desc": "A large curved screen LCD TV with V-shaped stand",
+      "pos": [
+        -3.4782,
+        0.7965,
+        0.2832
+      ],
+      "size": [
+        1.3621,
+        0.8818,
+        0.3098
+      ],
+      "rot": [
+        -0.0,
+        0.629656,
+        0.0,
+        0.776874
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_35"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_35",
+      "category": "tv cabinet",
+      "label": "tv cabinet",
+      "desc": "Dark walnut TV cabinet with herringbone pattern drawers and open shelving",
+      "pos": [
+        -3.4742,
+        0.0,
+        0.1038
+      ],
+      "size": [
+        2.2455,
+        0.7965,
+        0.4882
+      ],
+      "rot": [
+        0.0,
+        0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    }
+  ],
+  "scene_complexity": "S2_medium"
+}

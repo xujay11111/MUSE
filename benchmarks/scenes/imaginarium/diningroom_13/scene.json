@@ -1,0 +1,1767 @@
+{
+  "room_type": "dining_room",
+  "room_id": "imaginarium_diningroom_13",
+  "layout_mode": "single_room",
+  "source": "imaginarium",
+  "room_envelope": {
+    "bounds_bottom": [
+      [
+        -3.2218,
+        0.0,
+        2.5834
+      ],
+      [
+        2.777,
+        0.0,
+        2.5834
+      ],
+      [
+        2.777,
+        0.0,
+        -3.6536
+      ],
+      [
+        -3.2218,
+        0.0,
+        -3.6536
+      ]
+    ],
+    "bounds_top": [
+      [
+        -3.2218,
+        3.95,
+        2.5834
+      ],
+      [
+        2.777,
+        3.95,
+        2.5834
+      ],
+      [
+        2.777,
+        3.95,
+        -3.6536
+      ],
+      [
+        -3.2218,
+        3.95,
+        -3.6536
+      ]
+    ]
+  },
+  "floor": {
+    "id": "floor",
+    "polygon": [
+      [
+        -3.2218,
+        0.0,
+        2.5834
+      ],
+      [
+        2.777,
+        0.0,
+        2.5834
+      ],
+      [
+        2.777,
+        0.0,
+        -3.6536
+      ],
+      [
+        -3.2218,
+        0.0,
+        -3.6536
+      ]
+    ]
+  },
+  "walls": [
+    {
+      "id": "imaginarium_diningroom_13_north",
+      "room_id": "imaginarium_diningroom_13",
+      "direction": "north",
+      "segment": [
+        [
+          -3.2218,
+          2.5834
+        ],
+        [
+          2.777,
+          2.5834
+        ]
+      ],
+      "polygon": [
+        [
+          -3.2218,
+          0.0,
+          2.5834
+        ],
+        [
+          -3.2218,
+          3.95,
+          2.5834
+        ],
+        [
+          2.777,
+          3.95,
+          2.5834
+        ],
+        [
+          2.777,
+          0.0,
+          2.5834
+        ]
+      ],
+      "width": 5.9988,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_diningroom_13_east",
+      "room_id": "imaginarium_diningroom_13",
+      "direction": "east",
+      "segment": [
+        [
+          2.777,
+          2.5834
+        ],
+        [
+          2.777,
+          -3.6536
+        ]
+      ],
+      "polygon": [
+        [
+          2.777,
+          0.0,
+          2.5834
+        ],
+        [
+          2.777,
+          3.95,
+          2.5834
+        ],
+        [
+          2.777,
+          3.95,
+          -3.6536
+        ],
+        [
+          2.777,
+          0.0,
+          -3.6536
+        ]
+      ],
+      "width": 6.237,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_diningroom_13_south",
+      "room_id": "imaginarium_diningroom_13",
+      "direction": "south",
+      "segment": [
+        [
+          2.777,
+          -3.6536
+        ],
+        [
+          -3.2218,
+          -3.6536
+        ]
+      ],
+      "polygon": [
+        [
+          2.777,
+          0.0,
+          -3.6536
+        ],
+        [
+          2.777,
+          3.95,
+          -3.6536
+        ],
+        [
+          -3.2218,
+          3.95,
+          -3.6536
+        ],
+        [
+          -3.2218,
+          0.0,
+          -3.6536
+        ]
+      ],
+      "width": 5.9988,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        -1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_diningroom_13_west",
+      "room_id": "imaginarium_diningroom_13",
+      "direction": "west",
+      "segment": [
+        [
+          -3.2218,
+          -3.6536
+        ],
+        [
+          -3.2218,
+          2.5834
+        ]
+      ],
+      "polygon": [
+        [
+          -3.2218,
+          0.0,
+          -3.6536
+        ],
+        [
+          -3.2218,
+          3.95,
+          -3.6536
+        ],
+        [
+          -3.2218,
+          3.95,
+          2.5834
+        ],
+        [
+          -3.2218,
+          0.0,
+          2.5834
+        ]
+      ],
+      "width": 6.237,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        -1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    }
+  ],
+  "objects": [
+    {
+      "uid": "obj_1",
+      "category": "food",
+      "label": "food",
+      "desc": "A golden-brown flaky croissant with layered pastry texture",
+      "pos": [
+        -1.5212,
+        1.088,
+        -1.6708
+      ],
+      "size": [
+        0.2,
+        0.062,
+        0.0755
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        1e-06,
+        -0.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_46"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_2",
+      "category": "small potted plant",
+      "label": "small potted plant",
+      "desc": "Abundant white daisies with yellow centers in a rustic beige fabric pot",
+      "pos": [
+        -0.7671,
+        1.0859,
+        -0.9762
+      ],
+      "size": [
+        0.3219,
+        0.3465,
+        0.2938
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        1e-06,
+        -0.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_53"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_3",
+      "category": "plate",
+      "label": "plate",
+      "desc": "A shallow white marble plate with natural gray veining",
+      "pos": [
+        -2.0794,
+        1.0926,
+        -0.6622
+      ],
+      "size": [
+        0.1897,
+        0.02,
+        0.1732
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_53"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_4",
+      "category": "shoe cabinet",
+      "label": "shoe cabinet",
+      "desc": "Modern shoe cabinet with concrete gray top and natural wood grain drawer front",
+      "pos": [
+        2.1001,
+        0.0,
+        -2.2937
+      ],
+      "size": [
+        1.0,
+        0.85,
+        0.6
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_5",
+      "category": "large potted plant",
+      "label": "large potted plant",
+      "desc": "A golden-brown palm plant with feathery fronds in white ribbed pot",
+      "pos": [
+        2.1074,
+        0.0,
+        1.4667
+      ],
+      "size": [
+        1.1791,
+        1.4006,
+        1.2604
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_6",
+      "category": "food",
+      "label": "food",
+      "desc": "A sesame seed burger with double beef patties, lettuce, tomato, and cheese",
+      "pos": [
+        -1.5861,
+        1.088,
+        -0.3051
+      ],
+      "size": [
+        0.1566,
+        0.0874,
+        0.1542
+      ],
+      "rot": [
+        -1e-06,
+        -0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_49"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_7",
+      "category": "cup",
+      "label": "cup",
+      "desc": "A dark gray textured cylindrical cup with ribbed surface",
+      "pos": [
+        -1.3965,
+        1.0751,
+        -1.5449
+      ],
+      "size": [
+        0.0585,
+        0.0949,
+        0.0609
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        1e-06,
+        -0.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_54"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_8",
+      "category": "cup",
+      "label": "cup",
+      "desc": "A dark gray textured cylindrical cup with ribbed surface",
+      "pos": [
+        -1.3632,
+        1.0859,
+        -0.4277
+      ],
+      "size": [
+        0.0585,
+        0.0949,
+        0.0609
+      ],
+      "rot": [
+        -1e-06,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_53"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_9",
+      "category": "cup",
+      "label": "cup",
+      "desc": "A dark gray textured cylindrical cup with ribbed surface",
+      "pos": [
+        -0.2569,
+        1.0859,
+        -1.5689
+      ],
+      "size": [
+        0.0585,
+        0.0949,
+        0.0609
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        1e-06,
+        -0.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_54"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_10",
+      "category": "cup",
+      "label": "cup",
+      "desc": "A dark gray textured cylindrical cup with ribbed surface",
+      "pos": [
+        -2.0136,
+        1.0859,
+        -1.5906
+      ],
+      "size": [
+        0.0585,
+        0.0949,
+        0.0609
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        1e-06,
+        -0.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_54"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_11",
+      "category": "cup",
+      "label": "cup",
+      "desc": "A dark gray textured cylindrical cup with ribbed surface",
+      "pos": [
+        -2.0583,
+        1.0859,
+        -0.8275
+      ],
+      "size": [
+        0.0585,
+        0.0949,
+        0.0609
+      ],
+      "rot": [
+        -1e-06,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_53"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_12",
+      "category": "opened takeout container",
+      "label": "opened takeout container",
+      "desc": "White burger box with red stripe and illustrated hamburger on lid",
+      "pos": [
+        -1.3347,
+        1.0859,
+        -0.1724
+      ],
+      "size": [
+        0.2193,
+        0.2219,
+        0.2
+      ],
+      "rot": [
+        -1e-06,
+        -0.394743,
+        -0.0,
+        0.918791
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_53"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_13",
+      "category": "takeout food container",
+      "label": "takeout food container",
+      "desc": "White cardboard burger box with red stripe and printed burger illustration",
+      "pos": [
+        -2.1023,
+        1.0859,
+        -0.357
+      ],
+      "size": [
+        0.1977,
+        0.1333,
+        0.2006
+      ],
+      "rot": [
+        -1e-06,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_53"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_14",
+      "category": "carpet",
+      "label": "carpet",
+      "desc": "A beige rectangular carpet with geometric zigzag diamond pattern",
+      "pos": [
+        -0.8246,
+        0.0,
+        -0.9361
+      ],
+      "size": [
+        3.3323,
+        0.0371,
+        2.7845
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_15",
+      "category": "wall outlet",
+      "label": "wall outlet",
+      "desc": "White triple wall outlet panel with European-style sockets",
+      "pos": [
+        2.4402,
+        1.2041,
+        -1.4955
+      ],
+      "size": [
+        0.2795,
+        0.1008,
+        0.0382
+      ],
+      "rot": [
+        -0.0,
+        -0.754681,
+        0.0,
+        0.656092
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_16",
+      "category": "tv remote control",
+      "label": "tv remote control",
+      "desc": "A gray TV remote control with colorful function buttons",
+      "pos": [
+        2.1178,
+        0.6711,
+        0.3505
+      ],
+      "size": [
+        0.0663,
+        0.0251,
+        0.265
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_56"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_17",
+      "category": "fruit basket",
+      "label": "fruit basket",
+      "desc": "White perforated ceramic fruit bowl filled with assorted fresh fruits",
+      "pos": [
+        -1.1496,
+        1.1106,
+        -0.7455
+      ],
+      "size": [
+        0.2406,
+        0.1299,
+        0.2285
+      ],
+      "rot": [
+        -1e-06,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_53"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_18",
+      "category": "soup spoon",
+      "label": "soup spoon",
+      "desc": "A simple silver-gray metallic soup spoon with smooth oval bowl",
+      "pos": [
+        -1.6983,
+        1.0859,
+        -1.6476
+      ],
+      "size": [
+        0.0334,
+        0.01,
+        0.1503
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        1e-06,
+        -0.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_54"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_19",
+      "category": "soup spoon",
+      "label": "soup spoon",
+      "desc": "A simple silver-gray metallic soup spoon with smooth oval bowl",
+      "pos": [
+        -0.7109,
+        1.0859,
+        -1.7396
+      ],
+      "size": [
+        0.0334,
+        0.01,
+        0.1503
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        1e-06,
+        -0.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_54"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_20",
+      "category": "soup spoon",
+      "label": "soup spoon",
+      "desc": "A simple silver-gray metallic soup spoon with smooth oval bowl",
+      "pos": [
+        -0.6001,
+        1.0859,
+        -0.2098
+      ],
+      "size": [
+        0.0334,
+        0.01,
+        0.1503
+      ],
+      "rot": [
+        -1e-06,
+        -0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_53"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_21",
+      "category": "soup spoon",
+      "label": "soup spoon",
+      "desc": "A simple silver-gray metallic soup spoon with smooth oval bowl",
+      "pos": [
+        -1.7365,
+        1.0859,
+        -0.2684
+      ],
+      "size": [
+        0.0334,
+        0.01,
+        0.1503
+      ],
+      "rot": [
+        -1e-06,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_53"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_22",
+      "category": "soup spoon",
+      "label": "soup spoon",
+      "desc": "A natural wooden soup spoon with elongated handle and oval bowl",
+      "pos": [
+        -2.0891,
+        1.0859,
+        -0.5201
+      ],
+      "size": [
+        0.0396,
+        0.0127,
+        0.2002
+      ],
+      "rot": [
+        -0.0,
+        -0.70436,
+        -0.0,
+        0.709843
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_53"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_23",
+      "category": "vegetable",
+      "label": "vegetable",
+      "desc": "A large ripe red tomato with green leafy stem and calyx",
+      "pos": [
+        -2.1024,
+        1.0992,
+        -0.6734
+      ],
+      "size": [
+        0.0761,
+        0.0674,
+        0.0739
+      ],
+      "rot": [
+        -0.157016,
+        0.939961,
+        -0.028023,
+        0.301719
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_3"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_24",
+      "category": "food",
+      "label": "food",
+      "desc": "A golden-brown braided bread loaf with diagonal scoring on wooden serving board",
+      "pos": [
+        -1.719,
+        1.0859,
+        -1.2604
+      ],
+      "size": [
+        0.3334,
+        0.0614,
+        0.1924
+      ],
+      "rot": [
+        0.0,
+        0.966414,
+        1e-06,
+        -0.25699
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_54"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_25",
+      "category": "food",
+      "label": "food",
+      "desc": "Decorative blue and white plate with assorted open-faced sandwiches and garnishes",
+      "pos": [
+        -0.7674,
+        1.0859,
+        -0.4962
+      ],
+      "size": [
+        0.3014,
+        0.041,
+        0.3014
+      ],
+      "rot": [
+        -1e-06,
+        -0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_53"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_26",
+      "category": "food",
+      "label": "food",
+      "desc": "A sandwich with lettuce and filling on white bread, served on a round wooden board",
+      "pos": [
+        -0.8895,
+        1.0859,
+        -1.4909
+      ],
+      "size": [
+        0.3034,
+        0.0644,
+        0.3034
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        1e-06,
+        -0.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_54"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_27",
+      "category": "food",
+      "label": "food",
+      "desc": "A sandwich with lettuce and filling on white bread, served on a round wooden board",
+      "pos": [
+        -2.0901,
+        1.0859,
+        -1.3715
+      ],
+      "size": [
+        0.3034,
+        0.0644,
+        0.3034
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        1e-06,
+        -0.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_54"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_28",
+      "category": "beverage",
+      "label": "beverage",
+      "desc": "Gray beverage can with wooden lid and guitar graphic design",
+      "pos": [
+        -0.4157,
+        1.0859,
+        -0.4559
+      ],
+      "size": [
+        0.0491,
+        0.1266,
+        0.0491
+      ],
+      "rot": [
+        -1e-06,
+        -0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_53"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_29",
+      "category": "beverage bottle",
+      "label": "beverage bottle",
+      "desc": "Dark cola bottle with red cap and blue-red label",
+      "pos": [
+        -0.5073,
+        1.0859,
+        -1.2942
+      ],
+      "size": [
+        0.0731,
+        0.2472,
+        0.0732
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        1e-06,
+        -0.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_54"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_30",
+      "category": "shopping bag",
+      "label": "shopping bag",
+      "desc": "White paper shopping bag with purple interior and brown handles",
+      "pos": [
+        2.2153,
+        0.659,
+        -1.4846
+      ],
+      "size": [
+        0.3649,
+        0.3423,
+        0.1188
+      ],
+      "rot": [
+        -0.0,
+        -0.371683,
+        0.0,
+        0.92836
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_56"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_31",
+      "category": "fruit",
+      "label": "fruit",
+      "desc": "White bowl filled with fresh apricots",
+      "pos": [
+        -1.3691,
+        1.0859,
+        -1.231
+      ],
+      "size": [
+        0.2536,
+        0.1464,
+        0.2527
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_54"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_32",
+      "category": "food can",
+      "label": "food can",
+      "desc": "Blue and red labeled tuna fish can with pull-tab lid",
+      "pos": [
+        -1.5911,
+        1.1465,
+        -0.726
+      ],
+      "size": [
+        0.08,
+        0.0436,
+        0.08
+      ],
+      "rot": [
+        0.004012,
+        -1e-06,
+        0.000308,
+        0.999992
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_44"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_33",
+      "category": "food can",
+      "label": "food can",
+      "desc": "Small red tuna can in olive oil with gray lid",
+      "pos": [
+        -1.7027,
+        1.1474,
+        -0.813
+      ],
+      "size": [
+        0.08,
+        0.0436,
+        0.08
+      ],
+      "rot": [
+        0.003623,
+        0.0,
+        -6.8e-05,
+        0.999993
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_44"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_34",
+      "category": "empty can",
+      "label": "empty can",
+      "desc": "An opened brown metal bean can with pull-tab lid",
+      "pos": [
+        -1.5607,
+        1.1481,
+        -0.8835
+      ],
+      "size": [
+        0.08,
+        0.2015,
+        0.08
+      ],
+      "rot": [
+        -0.00123,
+        0.946761,
+        -0.003409,
+        -0.321918
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_44"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_35",
+      "category": "food can",
+      "label": "food can",
+      "desc": "An opened red tomato sauce can with peeled-back metal lid",
+      "pos": [
+        -1.2819,
+        1.0859,
+        -1.746
+      ],
+      "size": [
+        0.08,
+        0.2015,
+        0.08
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        1e-06,
+        -0.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_54"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_36",
+      "category": "backrest chair",
+      "label": "backrest chair",
+      "desc": "Dark brown wooden chair with vertical slat backrest",
+      "pos": [
+        -1.4798,
+        0.0086,
+        -2.2196
+      ],
+      "size": [
+        0.5468,
+        1.1915,
+        0.5319
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_14"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_37",
+      "category": "backrest chair",
+      "label": "backrest chair",
+      "desc": "Dark brown wooden chair with vertical slat backrest",
+      "pos": [
+        -0.069,
+        0.0086,
+        0.3017
+      ],
+      "size": [
+        0.5468,
+        1.1915,
+        0.5319
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_14"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_38",
+      "category": "backrest chair",
+      "label": "backrest chair",
+      "desc": "Dark brown wooden chair with vertical slat backrest",
+      "pos": [
+        -1.499,
+        0.0086,
+        0.3017
+      ],
+      "size": [
+        0.5468,
+        1.1915,
+        0.5319
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_14"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_39",
+      "category": "backrest chair",
+      "label": "backrest chair",
+      "desc": "Dark brown wooden chair with vertical slat backrest",
+      "pos": [
+        -2.3918,
+        0.0,
+        -1.4503
+      ],
+      "size": [
+        0.5468,
+        1.1915,
+        0.5319
+      ],
+      "rot": [
+        -0.0,
+        0.415339,
+        0.0,
+        0.909667
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_40",
+      "category": "backrest chair",
+      "label": "backrest chair",
+      "desc": "Dark brown wooden chair with vertical slat backrest",
+      "pos": [
+        -2.3851,
+        0.0,
+        -0.5154
+      ],
+      "size": [
+        0.5468,
+        1.1915,
+        0.5319
+      ],
+      "rot": [
+        -0.0,
+        0.670583,
+        0.0,
+        0.741835
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_41",
+      "category": "backrest chair",
+      "label": "backrest chair",
+      "desc": "Dark brown wooden chair with vertical slat backrest",
+      "pos": [
+        -0.069,
+        0.0086,
+        -2.2196
+      ],
+      "size": [
+        0.5468,
+        1.1915,
+        0.5319
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_14"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_42",
+      "category": "curtain",
+      "label": "curtain",
+      "desc": "A taupe linen tab-top curtain panel with wooden rod and finials",
+      "pos": [
+        2.3069,
+        0.7138,
+        1.4096
+      ],
+      "size": [
+        1.4475,
+        1.9194,
+        0.0822
+      ],
+      "rot": [
+        0.0,
+        0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_43",
+      "category": "vase plant",
+      "label": "vase plant",
+      "desc": "Beige ceramic vase with green eucalyptus branches",
+      "pos": [
+        1.9996,
+        0.85,
+        -2.5551
+      ],
+      "size": [
+        0.3272,
+        0.4936,
+        0.2152
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_4"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_44",
+      "category": "takeout food container",
+      "label": "takeout food container",
+      "desc": "A flat brown cardboard takeout container with two circular ventilation holes",
+      "pos": [
+        -1.6236,
+        1.0859,
+        -0.7736
+      ],
+      "size": [
+        0.3725,
+        0.0626,
+        0.359
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_53"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_45",
+      "category": "wall mounted picture frame",
+      "label": "wall mounted picture frame",
+      "desc": "A dark wooden framed black and white photograph of a windswept tree on a hillside",
+      "pos": [
+        2.4256,
+        1.8853,
+        -2.0568
+      ],
+      "size": [
+        0.7014,
+        0.5366,
+        0.0352
+      ],
+      "rot": [
+        0.0,
+        -0.707106,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_46",
+      "category": "plate",
+      "label": "plate",
+      "desc": "A gray round plate with concentric brown rim bands",
+      "pos": [
+        -1.5256,
+        1.0859,
+        -1.6665
+      ],
+      "size": [
+        0.2292,
+        0.0206,
+        0.2294
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        1e-06,
+        -0.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_54"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_47",
+      "category": "plate",
+      "label": "plate",
+      "desc": "A gray round plate with concentric brown rim bands",
+      "pos": [
+        -0.4798,
+        1.0859,
+        -1.6402
+      ],
+      "size": [
+        0.2292,
+        0.0206,
+        0.2294
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        1e-06,
+        -0.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_54"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_48",
+      "category": "plate",
+      "label": "plate",
+      "desc": "A gray round plate with concentric brown rim bands",
+      "pos": [
+        -0.3858,
+        1.0859,
+        -0.2742
+      ],
+      "size": [
+        0.2292,
+        0.0206,
+        0.2294
+      ],
+      "rot": [
+        -1e-06,
+        -0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_53"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_49",
+      "category": "plate",
+      "label": "plate",
+      "desc": "A gray round plate with concentric brown rim bands",
+      "pos": [
+        -1.5684,
+        1.0859,
+        -0.2997
+      ],
+      "size": [
+        0.2292,
+        0.0206,
+        0.2294
+      ],
+      "rot": [
+        -1e-06,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_53"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_50",
+      "category": "refrigerator",
+      "label": "refrigerator",
+      "desc": "A tall dark gray French door refrigerator with bottom freezer drawers and digital display panel",
+      "pos": [
+        1.2159,
+        0.0,
+        -3.252
+      ],
+      "size": [
+        1.1211,
+        2.2957,
+        0.7784
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_51",
+      "category": "chandelier",
+      "label": "chandelier",
+      "desc": "A minimalist pendant light with gray concrete cone shade and dark cord",
+      "pos": [
+        -1.1049,
+        2.1877,
+        -1.006
+      ],
+      "size": [
+        0.1412,
+        0.9687,
+        0.141
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_52",
+      "category": "gramophone",
+      "label": "gramophone",
+      "desc": "Vintage wooden gramophone with cream-colored flared horn and brass accents",
+      "pos": [
+        2.129,
+        0.8376,
+        -2.0285
+      ],
+      "size": [
+        0.5938,
+        0.7946,
+        0.5377
+      ],
+      "rot": [
+        0.0,
+        0.288504,
+        -0.0,
+        0.957479
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_4"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_53",
+      "category": "office desk",
+      "label": "office desk",
+      "desc": "A large industrial-style office desk with dark green metal frame and weathered wooden top",
+      "pos": [
+        -1.1207,
+        0.0086,
+        -0.4808
+      ],
+      "size": [
+        2.3542,
+        1.0773,
+        1.0035
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_14"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_54",
+      "category": "office desk",
+      "label": "office desk",
+      "desc": "A large industrial-style office desk with dark green metal frame and weathered wooden top",
+      "pos": [
+        -1.1207,
+        0.0086,
+        -1.4843
+      ],
+      "size": [
+        2.3542,
+        1.0773,
+        1.0035
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_14"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_55",
+      "category": "wall mounted lcd tv",
+      "label": "wall mounted lcd tv",
+      "desc": "A large curved screen LCD TV with V-shaped stand",
+      "pos": [
+        2.1618,
+        0.6559,
+        -0.5412
+      ],
+      "size": [
+        1.3621,
+        0.8818,
+        0.3098
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_56"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_56",
+      "category": "tv cabinet",
+      "label": "tv cabinet",
+      "desc": "Long mid-century modern TV cabinet with geometric patterned doors and open shelving in gray and brown",
+      "pos": [
+        2.1472,
+        0.0,
+        -0.5634
+      ],
+      "size": [
+        2.4444,
+        0.6636,
+        0.5642
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    }
+  ],
+  "scene_complexity": "S2_medium"
+}

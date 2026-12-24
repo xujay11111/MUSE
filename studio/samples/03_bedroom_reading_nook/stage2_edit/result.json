@@ -1,0 +1,667 @@
+{
+  "case": "03_bedroom_reading_nook",
+  "stage": "stage2_edit",
+  "mode": "offline_sample",
+  "result": {
+    "user_request": "Add a compact reading bookshelf and a warm floor lamp in the front-right corner without disturbing the bed or nightstand.",
+    "design_brief": {
+      "original_request": "Add a compact reading bookshelf and a warm floor lamp in the front-right corner without disturbing the bed or nightstand.",
+      "room_type": "bedroom",
+      "requirements": [
+        {
+          "id": "req_1",
+          "type": "hard",
+          "text": "preserve queen bed and nightstand",
+          "priority": 0
+        },
+        {
+          "id": "req_2",
+          "type": "hard",
+          "text": "add compact reading bookshelf and warm floor lamp",
+          "priority": 1
+        }
+      ]
+    },
+    "initial_scene": {
+      "room_type": "bedroom",
+      "room_envelope": {
+        "bounds_bottom": [
+          [
+            2.8,
+            0.0,
+            2.5
+          ],
+          [
+            2.8,
+            0.0,
+            -2.5
+          ],
+          [
+            -2.8,
+            0.0,
+            -2.5
+          ],
+          [
+            -2.8,
+            0.0,
+            2.5
+          ]
+        ],
+        "bounds_top": [
+          [
+            2.8,
+            2.8,
+            2.5
+          ],
+          [
+            2.8,
+            2.8,
+            -2.5
+          ],
+          [
+            -2.8,
+            2.8,
+            -2.5
+          ],
+          [
+            -2.8,
+            2.8,
+            2.5
+          ]
+        ]
+      },
+      "objects": [
+        {
+          "uid": "bed_1",
+          "desc": "queen platform bed",
+          "size": [
+            1.8,
+            0.6,
+            2.1
+          ],
+          "pos": [
+            0.0,
+            0.0,
+            -0.95
+          ],
+          "rot": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "uid": "nightstand_1",
+          "desc": "wood bedside nightstand",
+          "size": [
+            0.55,
+            0.58,
+            0.48
+          ],
+          "pos": [
+            -1.35,
+            0.0,
+            -1.65
+          ],
+          "rot": [
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    "final_scene": {
+      "room_type": "bedroom",
+      "room_envelope": {
+        "bounds_bottom": [
+          [
+            2.8,
+            0.0,
+            2.5
+          ],
+          [
+            2.8,
+            0.0,
+            -2.5
+          ],
+          [
+            -2.8,
+            0.0,
+            -2.5
+          ],
+          [
+            -2.8,
+            0.0,
+            2.5
+          ]
+        ],
+        "bounds_top": [
+          [
+            2.8,
+            2.8,
+            2.5
+          ],
+          [
+            2.8,
+            2.8,
+            -2.5
+          ],
+          [
+            -2.8,
+            2.8,
+            -2.5
+          ],
+          [
+            -2.8,
+            2.8,
+            2.5
+          ]
+        ]
+      },
+      "objects": [
+        {
+          "uid": "bed_1",
+          "desc": "queen platform bed",
+          "size": [
+            1.8,
+            0.6,
+            2.1
+          ],
+          "pos": [
+            0.0,
+            0.0,
+            -0.95
+          ],
+          "rot": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "uid": "nightstand_1",
+          "desc": "wood bedside nightstand",
+          "size": [
+            0.55,
+            0.58,
+            0.48
+          ],
+          "pos": [
+            -1.35,
+            0.0,
+            -1.65
+          ],
+          "rot": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "uid": "bookshelf_1",
+          "desc": "compact reading bookshelf",
+          "size": [
+            0.85,
+            1.5,
+            0.35
+          ],
+          "pos": [
+            1.95,
+            0.0,
+            1.35
+          ],
+          "rot": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "uid": "lamp_1",
+          "desc": "warm floor lamp",
+          "size": [
+            0.38,
+            1.55,
+            0.38
+          ],
+          "pos": [
+            1.25,
+            0.0,
+            1.65
+          ],
+          "rot": [
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    "turns": [
+      {
+        "turn_index": 1,
+        "planner_tool_calls": [
+          {
+            "tool": "add_object",
+            "arguments": {
+              "desc": "compact reading bookshelf",
+              "pos": [
+                1.95,
+                0.0,
+                1.35
+              ],
+              "size": [
+                0.85,
+                1.5,
+                0.35
+              ]
+            }
+          },
+          {
+            "tool": "add_object",
+            "arguments": {
+              "desc": "warm floor lamp",
+              "pos": [
+                1.25,
+                0.0,
+                1.65
+              ],
+              "size": [
+                0.38,
+                1.55,
+                0.38
+              ]
+            }
+          }
+        ],
+        "executor_run_result": {
+          "resolved_scene": {
+            "room_type": "bedroom",
+            "room_envelope": {
+              "bounds_bottom": [
+                [
+                  2.8,
+                  0.0,
+                  2.5
+                ],
+                [
+                  2.8,
+                  0.0,
+                  -2.5
+                ],
+                [
+                  -2.8,
+                  0.0,
+                  -2.5
+                ],
+                [
+                  -2.8,
+                  0.0,
+                  2.5
+                ]
+              ],
+              "bounds_top": [
+                [
+                  2.8,
+                  2.8,
+                  2.5
+                ],
+                [
+                  2.8,
+                  2.8,
+                  -2.5
+                ],
+                [
+                  -2.8,
+                  2.8,
+                  -2.5
+                ],
+                [
+                  -2.8,
+                  2.8,
+                  2.5
+                ]
+              ]
+            },
+            "objects": [
+              {
+                "uid": "bed_1",
+                "desc": "queen platform bed",
+                "size": [
+                  1.8,
+                  0.6,
+                  2.1
+                ],
+                "pos": [
+                  0.0,
+                  0.0,
+                  -0.95
+                ],
+                "rot": [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              },
+              {
+                "uid": "nightstand_1",
+                "desc": "wood bedside nightstand",
+                "size": [
+                  0.55,
+                  0.58,
+                  0.48
+                ],
+                "pos": [
+                  -1.35,
+                  0.0,
+                  -1.65
+                ],
+                "rot": [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              },
+              {
+                "uid": "bookshelf_1",
+                "desc": "compact reading bookshelf",
+                "size": [
+                  0.85,
+                  1.5,
+                  0.35
+                ],
+                "pos": [
+                  1.95,
+                  0.0,
+                  1.35
+                ],
+                "rot": [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              },
+              {
+                "uid": "lamp_1",
+                "desc": "warm floor lamp",
+                "size": [
+                  0.38,
+                  1.55,
+                  0.38
+                ],
+                "pos": [
+                  1.25,
+                  0.0,
+                  1.65
+                ],
+                "rot": [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              }
+            ]
+          },
+          "changed_ids": [
+            "bookshelf_1",
+            "lamp_1"
+          ],
+          "status": "success"
+        },
+        "feedback": {
+          "requirement_status": [
+            {
+              "id": "req_1",
+              "status": "satisfied",
+              "reason": "verified by hard requirement verifier"
+            },
+            {
+              "id": "req_2",
+              "status": "satisfied",
+              "reason": "verified by hard requirement verifier"
+            }
+          ],
+          "issues": [],
+          "suggested_next_focus_requirement_id": "",
+          "should_terminate": true,
+          "terminate_reason": "All primary requirements are satisfied."
+        },
+        "working_memory_before": {
+          "turn_index": 0,
+          "current_focus_requirement_id": "req_2",
+          "completed_requirement_ids": [
+            "req_1"
+          ],
+          "pending_requirement_ids": [
+            "req_2"
+          ],
+          "protected_ids": [
+            "bed_1",
+            "nightstand_1"
+          ],
+          "transform_protected_ids": [
+            "bed_1",
+            "nightstand_1"
+          ],
+          "target_ids": [],
+          "recent_actions": [],
+          "scene_summary": {
+            "anchor_objects": [
+              "bed_1",
+              "nightstand_1"
+            ],
+            "summary": [
+              "bed_1 protected in working memory",
+              "nightstand_1 protected in working memory"
+            ]
+          },
+          "active_issues": [
+            {
+              "id": "issue_req_2",
+              "category": "count",
+              "severity": "high",
+              "requirement_id": "req_2",
+              "message": "reading nook items missing"
+            }
+          ]
+        },
+        "working_memory_after": {
+          "turn_index": 1,
+          "current_focus_requirement_id": "",
+          "completed_requirement_ids": [
+            "req_1",
+            "req_2"
+          ],
+          "pending_requirement_ids": [],
+          "protected_ids": [
+            "bed_1",
+            "nightstand_1"
+          ],
+          "transform_protected_ids": [
+            "bed_1",
+            "nightstand_1"
+          ],
+          "target_ids": [
+            "bookshelf_1",
+            "lamp_1"
+          ],
+          "recent_actions": [
+            {
+              "turn_index": 1,
+              "action": "add_object x2 (bookshelf_1, lamp_1)",
+              "changed_ids": [
+                "bookshelf_1",
+                "lamp_1"
+              ],
+              "result": "success",
+              "tool_names": [
+                "add_object",
+                "add_object"
+              ],
+              "focus_requirement_id": "req_2",
+              "focus_status_after": "satisfied"
+            }
+          ],
+          "scene_summary": {
+            "anchor_objects": [
+              "bed_1",
+              "nightstand_1",
+              "bookshelf_1",
+              "lamp_1"
+            ],
+            "summary": [
+              "Created reading corner while keeping bed_1 and nightstand_1 fixed."
+            ]
+          },
+          "active_issues": []
+        }
+      }
+    ],
+    "status": "completed",
+    "stop_reason": "All primary requirements are satisfied.",
+    "initial_feedback": {
+      "requirement_status": [
+        {
+          "id": "req_1",
+          "status": "satisfied",
+          "reason": "already satisfied in initial scene"
+        },
+        {
+          "id": "req_2",
+          "status": "unsatisfied",
+          "reason": "pending execution"
+        }
+      ],
+      "issues": [
+        {
+          "id": "issue_req_2",
+          "category": "count",
+          "severity": "high",
+          "requirement_id": "req_2",
+          "message": "reading nook items missing"
+        }
+      ],
+      "suggested_next_focus_requirement_id": "req_2",
+      "should_terminate": false,
+      "terminate_reason": ""
+    },
+    "final_feedback": {
+      "requirement_status": [
+        {
+          "id": "req_1",
+          "status": "satisfied",
+          "reason": "verified by hard requirement verifier"
+        },
+        {
+          "id": "req_2",
+          "status": "satisfied",
+          "reason": "verified by hard requirement verifier"
+        }
+      ],
+      "issues": [],
+      "suggested_next_focus_requirement_id": "",
+      "should_terminate": true,
+      "terminate_reason": "All primary requirements are satisfied."
+    },
+    "initial_working_memory": {
+      "turn_index": 0,
+      "current_focus_requirement_id": "req_2",
+      "completed_requirement_ids": [
+        "req_1"
+      ],
+      "pending_requirement_ids": [
+        "req_2"
+      ],
+      "protected_ids": [
+        "bed_1",
+        "nightstand_1"
+      ],
+      "transform_protected_ids": [
+        "bed_1",
+        "nightstand_1"
+      ],
+      "target_ids": [],
+      "recent_actions": [],
+      "scene_summary": {
+        "anchor_objects": [
+          "bed_1",
+          "nightstand_1"
+        ],
+        "summary": [
+          "bed_1 protected in working memory",
+          "nightstand_1 protected in working memory"
+        ]
+      },
+      "active_issues": [
+        {
+          "id": "issue_req_2",
+          "category": "count",
+          "severity": "high",
+          "requirement_id": "req_2",
+          "message": "reading nook items missing"
+        }
+      ]
+    },
+    "final_working_memory": {
+      "turn_index": 1,
+      "current_focus_requirement_id": "",
+      "completed_requirement_ids": [
+        "req_1",
+        "req_2"
+      ],
+      "pending_requirement_ids": [],
+      "protected_ids": [
+        "bed_1",
+        "nightstand_1"
+      ],
+      "transform_protected_ids": [
+        "bed_1",
+        "nightstand_1"
+      ],
+      "target_ids": [
+        "bookshelf_1",
+        "lamp_1"
+      ],
+      "recent_actions": [
+        {
+          "turn_index": 1,
+          "action": "add_object x2 (bookshelf_1, lamp_1)",
+          "changed_ids": [
+            "bookshelf_1",
+            "lamp_1"
+          ],
+          "result": "success",
+          "tool_names": [
+            "add_object",
+            "add_object"
+          ],
+          "focus_requirement_id": "req_2",
+          "focus_status_after": "satisfied"
+        }
+      ],
+      "scene_summary": {
+        "anchor_objects": [
+          "bed_1",
+          "nightstand_1",
+          "bookshelf_1",
+          "lamp_1"
+        ],
+        "summary": [
+          "Created reading corner while keeping bed_1 and nightstand_1 fixed."
+        ]
+      },
+      "active_issues": []
+    }
+  }
+}

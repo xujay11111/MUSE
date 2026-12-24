@@ -1,0 +1,955 @@
+{
+  "room_type": "bedroom",
+  "room_id": "imaginarium_bedroom_03",
+  "layout_mode": "single_room",
+  "source": "imaginarium",
+  "room_envelope": {
+    "bounds_bottom": [
+      [
+        -2.1523,
+        0.0,
+        1.2097
+      ],
+      [
+        2.4432,
+        0.0,
+        1.2097
+      ],
+      [
+        2.4432,
+        0.0,
+        -3.7386
+      ],
+      [
+        -2.1523,
+        0.0,
+        -3.7386
+      ]
+    ],
+    "bounds_top": [
+      [
+        -2.1523,
+        3.95,
+        1.2097
+      ],
+      [
+        2.4432,
+        3.95,
+        1.2097
+      ],
+      [
+        2.4432,
+        3.95,
+        -3.7386
+      ],
+      [
+        -2.1523,
+        3.95,
+        -3.7386
+      ]
+    ]
+  },
+  "floor": {
+    "id": "floor",
+    "polygon": [
+      [
+        -2.1523,
+        0.0,
+        1.2097
+      ],
+      [
+        2.4432,
+        0.0,
+        1.2097
+      ],
+      [
+        2.4432,
+        0.0,
+        -3.7386
+      ],
+      [
+        -2.1523,
+        0.0,
+        -3.7386
+      ]
+    ]
+  },
+  "walls": [
+    {
+      "id": "imaginarium_bedroom_03_north",
+      "room_id": "imaginarium_bedroom_03",
+      "direction": "north",
+      "segment": [
+        [
+          -2.1523,
+          1.2097
+        ],
+        [
+          2.4432,
+          1.2097
+        ]
+      ],
+      "polygon": [
+        [
+          -2.1523,
+          0.0,
+          1.2097
+        ],
+        [
+          -2.1523,
+          3.95,
+          1.2097
+        ],
+        [
+          2.4432,
+          3.95,
+          1.2097
+        ],
+        [
+          2.4432,
+          0.0,
+          1.2097
+        ]
+      ],
+      "width": 4.5955,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_bedroom_03_east",
+      "room_id": "imaginarium_bedroom_03",
+      "direction": "east",
+      "segment": [
+        [
+          2.4432,
+          1.2097
+        ],
+        [
+          2.4432,
+          -3.7386
+        ]
+      ],
+      "polygon": [
+        [
+          2.4432,
+          0.0,
+          1.2097
+        ],
+        [
+          2.4432,
+          3.95,
+          1.2097
+        ],
+        [
+          2.4432,
+          3.95,
+          -3.7386
+        ],
+        [
+          2.4432,
+          0.0,
+          -3.7386
+        ]
+      ],
+      "width": 4.9483,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_bedroom_03_south",
+      "room_id": "imaginarium_bedroom_03",
+      "direction": "south",
+      "segment": [
+        [
+          2.4432,
+          -3.7386
+        ],
+        [
+          -2.1523,
+          -3.7386
+        ]
+      ],
+      "polygon": [
+        [
+          2.4432,
+          0.0,
+          -3.7386
+        ],
+        [
+          2.4432,
+          3.95,
+          -3.7386
+        ],
+        [
+          -2.1523,
+          3.95,
+          -3.7386
+        ],
+        [
+          -2.1523,
+          0.0,
+          -3.7386
+        ]
+      ],
+      "width": 4.5955,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        -1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_bedroom_03_west",
+      "room_id": "imaginarium_bedroom_03",
+      "direction": "west",
+      "segment": [
+        [
+          -2.1523,
+          -3.7386
+        ],
+        [
+          -2.1523,
+          1.2097
+        ]
+      ],
+      "polygon": [
+        [
+          -2.1523,
+          0.0,
+          -3.7386
+        ],
+        [
+          -2.1523,
+          3.95,
+          -3.7386
+        ],
+        [
+          -2.1523,
+          3.95,
+          1.2097
+        ],
+        [
+          -2.1523,
+          0.0,
+          1.2097
+        ]
+      ],
+      "width": 4.9483,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        -1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    }
+  ],
+  "objects": [
+    {
+      "uid": "obj_1",
+      "category": "alarm clock",
+      "label": "alarm clock",
+      "desc": "A mint green vintage alarm clock with white metal bells and Roman numeral face",
+      "pos": [
+        0.0486,
+        0.5528,
+        -3.2164
+      ],
+      "size": [
+        0.1317,
+        0.1742,
+        0.0667
+      ],
+      "rot": [
+        2e-06,
+        0.0,
+        -2e-06,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_24"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_2",
+      "category": "sculpture",
+      "label": "sculpture",
+      "desc": "Bronze horse head sculpture with flowing mane on rectangular base",
+      "pos": [
+        -0.744,
+        2.2724,
+        -3.391
+      ],
+      "size": [
+        0.176,
+        0.3429,
+        0.2736
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_12"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_3",
+      "category": "handbag",
+      "label": "handbag",
+      "desc": "Brown monogram canvas duffle bag with leather handles and trim",
+      "pos": [
+        -0.7384,
+        0.4899,
+        -3.4167
+      ],
+      "size": [
+        0.6169,
+        0.4739,
+        0.2861
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_12"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_4",
+      "category": "small potted plant",
+      "label": "small potted plant",
+      "desc": "Abundant white daisies with yellow centers in a rustic beige fabric pot",
+      "pos": [
+        2.1967,
+        0.7828,
+        -1.1105
+      ],
+      "size": [
+        0.3219,
+        0.3465,
+        0.2938
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_5"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_5",
+      "category": "vanity table",
+      "label": "vanity table",
+      "desc": "A modern white vanity table with integrated drawer unit and open leg space",
+      "pos": [
+        2.1205,
+        0.0,
+        -0.4015
+      ],
+      "size": [
+        1.8247,
+        0.7828,
+        0.6
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_6",
+      "category": "double bed",
+      "label": "double bed",
+      "desc": "Modern white upholstered bed with gray layered bedding and sleek curved headboard",
+      "pos": [
+        1.1922,
+        0.0,
+        -2.4982
+      ],
+      "size": [
+        2.3543,
+        1.1286,
+        2.3208
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_7",
+      "category": "computer monitor",
+      "label": "computer monitor",
+      "desc": "A sleek dark gray widescreen monitor with metallic stand",
+      "pos": [
+        2.2977,
+        0.7828,
+        -0.0312
+      ],
+      "size": [
+        0.563,
+        0.4469,
+        0.1617
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_5"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_8",
+      "category": "desktop table lamp",
+      "label": "desktop table lamp",
+      "desc": "Modern table lamp with natural wood base and tapered beige linen shade",
+      "pos": [
+        -0.137,
+        0.5528,
+        -3.3441
+      ],
+      "size": [
+        0.3072,
+        0.6422,
+        0.3066
+      ],
+      "rot": [
+        -2e-06,
+        0.0,
+        2e-06,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_24"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_9",
+      "category": "desktop photo frame",
+      "label": "desktop photo frame",
+      "desc": "Dark gray framed photo with white matting and wooden easel stand",
+      "pos": [
+        2.1846,
+        0.7828,
+        -0.7227
+      ],
+      "size": [
+        0.2008,
+        0.2497,
+        0.1003
+      ],
+      "rot": [
+        -0.0,
+        -0.532986,
+        -0.0,
+        0.846124
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_5"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_10",
+      "category": "beverage",
+      "label": "beverage",
+      "desc": "White disposable coffee cup with gray lid and brown cardboard sleeve",
+      "pos": [
+        2.242,
+        0.7828,
+        -0.4991
+      ],
+      "size": [
+        0.0642,
+        0.0896,
+        0.0642
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_5"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_11",
+      "category": "desktop mouse",
+      "label": "desktop mouse",
+      "desc": "A sleek gray wireless mouse with ergonomic curved design",
+      "pos": [
+        2.0807,
+        0.7882,
+        0.1719
+      ],
+      "size": [
+        0.07,
+        0.036,
+        0.115
+      ],
+      "rot": [
+        -1e-06,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_18"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_12",
+      "category": "storage locker",
+      "label": "storage locker",
+      "desc": "Tall gray storage locker with white door, open hanging space, and wooden drawers",
+      "pos": [
+        -1.0523,
+        0.0,
+        -3.4025
+      ],
+      "size": [
+        1.3,
+        2.7,
+        0.35
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_13",
+      "category": "hanging cloth",
+      "label": "hanging cloth",
+      "desc": "A beige hooded coat with belt ties and front pockets",
+      "pos": [
+        -0.7428,
+        0.9841,
+        -3.4661
+      ],
+      "size": [
+        0.523,
+        1.1989,
+        0.2032
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_12"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_14",
+      "category": "wall mounted picture frame",
+      "label": "wall mounted picture frame",
+      "desc": "A wooden picture frame with black and white coastal cityscape photograph",
+      "pos": [
+        2.4165,
+        1.2962,
+        -2.5362
+      ],
+      "size": [
+        1.2202,
+        0.8914,
+        0.0533
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_15",
+      "category": "carpet",
+      "label": "carpet",
+      "desc": "A dark brown rectangular carpet with geometric border pattern and central medallion design",
+      "pos": [
+        -0.6345,
+        0.0,
+        -0.8671
+      ],
+      "size": [
+        2.5376,
+        0.0591,
+        1.6981
+      ],
+      "rot": [
+        0.0,
+        0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_16",
+      "category": "computer keyboard",
+      "label": "computer keyboard",
+      "desc": "A sleek silver and gray full-size keyboard with numeric keypad",
+      "pos": [
+        1.9889,
+        0.7828,
+        -0.1977
+      ],
+      "size": [
+        0.4387,
+        0.0141,
+        0.1209
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_5"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_17",
+      "category": "suitcase",
+      "label": "suitcase",
+      "desc": "Dark gray upright rolling suitcase with telescopic handle and front pockets",
+      "pos": [
+        1.3511,
+        0.0,
+        -1.0193
+      ],
+      "size": [
+        0.5118,
+        1.0656,
+        0.4324
+      ],
+      "rot": [
+        0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_18",
+      "category": "desktop mouse pad",
+      "label": "desktop mouse pad",
+      "desc": "A long rectangular dark gray textured mouse pad with slim profile",
+      "pos": [
+        2.0513,
+        0.7828,
+        0.2396
+      ],
+      "size": [
+        0.3292,
+        0.01,
+        0.2701
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_5"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_19",
+      "category": "ceiling fan",
+      "label": "ceiling fan",
+      "desc": "A brass ceiling fan with five dark wooden blades and cylindrical motor housing",
+      "pos": [
+        -0.0613,
+        3.2916,
+        -0.9007
+      ],
+      "size": [
+        0.9182,
+        0.5695,
+        0.9495
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        -0.0,
+        -0.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_20",
+      "category": "wall mounted picture frame",
+      "label": "wall mounted picture frame",
+      "desc": "Black framed artwork featuring ornate female silhouette profile on gray background",
+      "pos": [
+        2.425,
+        1.2876,
+        -0.8741
+      ],
+      "size": [
+        0.4262,
+        0.5647,
+        0.0364
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_21",
+      "category": "wall mounted picture frame",
+      "label": "wall mounted picture frame",
+      "desc": "Tall narrow gray-framed black and white photograph of shipwreck on rocky shore",
+      "pos": [
+        0.5089,
+        1.6007,
+        -3.6466
+      ],
+      "size": [
+        0.3998,
+        0.9371,
+        0.014
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_22",
+      "category": "picture frame",
+      "label": "picture frame",
+      "desc": "a frame b",
+      "pos": [
+        1.8367,
+        1.6007,
+        -3.6466
+      ],
+      "size": [
+        0.4318,
+        0.9371,
+        0.014
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_23",
+      "category": "picture frame",
+      "label": "picture frame",
+      "desc": "a frame b",
+      "pos": [
+        1.1578,
+        1.6007,
+        -3.6466
+      ],
+      "size": [
+        0.4318,
+        0.9371,
+        0.014
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_24",
+      "category": "storage locker",
+      "label": "storage locker",
+      "desc": "A dark charcoal two-drawer nightstand with brass cup pulls and splayed legs",
+      "pos": [
+        -0.0756,
+        0.0,
+        -3.283
+      ],
+      "size": [
+        0.5252,
+        0.5528,
+        0.3438
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_25",
+      "category": "office chair",
+      "label": "office chair",
+      "desc": "A simple dark gray fabric office chair with black five-wheel base, no armrests",
+      "pos": [
+        0.9515,
+        0.0,
+        0.3018
+      ],
+      "size": [
+        0.6362,
+        1.0169,
+        0.659
+      ],
+      "rot": [
+        0.0,
+        0.923346,
+        0.0,
+        -0.383969
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_26",
+      "category": "suitcase",
+      "label": "suitcase",
+      "desc": "Vintage brown leather suitcase with metal buckles and corner reinforcements",
+      "pos": [
+        -1.0488,
+        2.7954,
+        -3.4914
+      ],
+      "size": [
+        0.9115,
+        0.3243,
+        0.5398
+      ],
+      "rot": [
+        0.707107,
+        0.0,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_12"
+      },
+      "editable": true
+    }
+  ],
+  "scene_complexity": "S1_simple"
+}

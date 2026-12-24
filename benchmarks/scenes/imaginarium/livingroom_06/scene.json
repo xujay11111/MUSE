@@ -1,0 +1,1062 @@
+{
+  "room_type": "living_room",
+  "room_id": "imaginarium_livingroom_06",
+  "layout_mode": "single_room",
+  "source": "imaginarium",
+  "room_envelope": {
+    "bounds_bottom": [
+      [
+        -3.5691,
+        0.0,
+        4.3279
+      ],
+      [
+        1.7046,
+        0.0,
+        4.3279
+      ],
+      [
+        1.7046,
+        0.0,
+        -1.2357
+      ],
+      [
+        -3.5691,
+        0.0,
+        -1.2357
+      ]
+    ],
+    "bounds_top": [
+      [
+        -3.5691,
+        3.9347,
+        4.3279
+      ],
+      [
+        1.7046,
+        3.9347,
+        4.3279
+      ],
+      [
+        1.7046,
+        3.9347,
+        -1.2357
+      ],
+      [
+        -3.5691,
+        3.9347,
+        -1.2357
+      ]
+    ]
+  },
+  "floor": {
+    "id": "floor",
+    "polygon": [
+      [
+        -3.5691,
+        0.0,
+        4.3279
+      ],
+      [
+        1.7046,
+        0.0,
+        4.3279
+      ],
+      [
+        1.7046,
+        0.0,
+        -1.2357
+      ],
+      [
+        -3.5691,
+        0.0,
+        -1.2357
+      ]
+    ]
+  },
+  "walls": [
+    {
+      "id": "imaginarium_livingroom_06_north",
+      "room_id": "imaginarium_livingroom_06",
+      "direction": "north",
+      "segment": [
+        [
+          -3.5691,
+          4.3279
+        ],
+        [
+          1.7046,
+          4.3279
+        ]
+      ],
+      "polygon": [
+        [
+          -3.5691,
+          0.0,
+          4.3279
+        ],
+        [
+          -3.5691,
+          3.9347,
+          4.3279
+        ],
+        [
+          1.7046,
+          3.9347,
+          4.3279
+        ],
+        [
+          1.7046,
+          0.0,
+          4.3279
+        ]
+      ],
+      "width": 5.2737,
+      "height": 3.9347,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_livingroom_06_east",
+      "room_id": "imaginarium_livingroom_06",
+      "direction": "east",
+      "segment": [
+        [
+          1.7046,
+          4.3279
+        ],
+        [
+          1.7046,
+          -1.2357
+        ]
+      ],
+      "polygon": [
+        [
+          1.7046,
+          0.0,
+          4.3279
+        ],
+        [
+          1.7046,
+          3.9347,
+          4.3279
+        ],
+        [
+          1.7046,
+          3.9347,
+          -1.2357
+        ],
+        [
+          1.7046,
+          0.0,
+          -1.2357
+        ]
+      ],
+      "width": 5.5636,
+      "height": 3.9347,
+      "thickness": 0.08,
+      "outward_normal": [
+        1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_livingroom_06_south",
+      "room_id": "imaginarium_livingroom_06",
+      "direction": "south",
+      "segment": [
+        [
+          1.7046,
+          -1.2357
+        ],
+        [
+          -3.5691,
+          -1.2357
+        ]
+      ],
+      "polygon": [
+        [
+          1.7046,
+          0.0,
+          -1.2357
+        ],
+        [
+          1.7046,
+          3.9347,
+          -1.2357
+        ],
+        [
+          -3.5691,
+          3.9347,
+          -1.2357
+        ],
+        [
+          -3.5691,
+          0.0,
+          -1.2357
+        ]
+      ],
+      "width": 5.2737,
+      "height": 3.9347,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        -1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_livingroom_06_west",
+      "room_id": "imaginarium_livingroom_06",
+      "direction": "west",
+      "segment": [
+        [
+          -3.5691,
+          -1.2357
+        ],
+        [
+          -3.5691,
+          4.3279
+        ]
+      ],
+      "polygon": [
+        [
+          -3.5691,
+          0.0,
+          -1.2357
+        ],
+        [
+          -3.5691,
+          3.9347,
+          -1.2357
+        ],
+        [
+          -3.5691,
+          3.9347,
+          4.3279
+        ],
+        [
+          -3.5691,
+          0.0,
+          4.3279
+        ]
+      ],
+      "width": 5.5636,
+      "height": 3.9347,
+      "thickness": 0.08,
+      "outward_normal": [
+        -1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    }
+  ],
+  "objects": [
+    {
+      "uid": "obj_1",
+      "category": "display cabinet",
+      "label": "display cabinet",
+      "desc": "Tall dark wood display cabinet with carved fretwork shelves and lower storage doors",
+      "pos": [
+        1.4585,
+        0.0,
+        2.9798
+      ],
+      "size": [
+        1.0035,
+        2.2828,
+        0.4334
+      ],
+      "rot": [
+        0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_2",
+      "category": "book",
+      "label": "book",
+      "desc": "A white magazine titled 'MARK' with black and white architectural photography cover",
+      "pos": [
+        1.4759,
+        1.7432,
+        3.2756
+      ],
+      "size": [
+        0.1834,
+        0.0257,
+        0.2807
+      ],
+      "rot": [
+        -1e-06,
+        -0.780123,
+        -1e-06,
+        0.625627
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_1"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_3",
+      "category": "book",
+      "label": "book",
+      "desc": "A white-framed art book with vintage sepia-toned photography cover",
+      "pos": [
+        1.4816,
+        1.7091,
+        3.284
+      ],
+      "size": [
+        0.229,
+        0.0342,
+        0.3134
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_1"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_4",
+      "category": "kettle",
+      "label": "kettle",
+      "desc": "A white minimalist electric kettle with wooden handle and lid knob on square base",
+      "pos": [
+        1.4043,
+        1.1863,
+        2.6902
+      ],
+      "size": [
+        0.231,
+        0.1617,
+        0.1401
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_1"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_5",
+      "category": "small potted plant",
+      "label": "small potted plant",
+      "desc": "White ceramic vase with golden autumn maple leaves on branches",
+      "pos": [
+        -1.224,
+        0.3278,
+        1.3592
+      ],
+      "size": [
+        0.2157,
+        0.3206,
+        0.1465
+      ],
+      "rot": [
+        1.4e-05,
+        -0.0,
+        4e-05,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_28"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_6",
+      "category": "floor lamp",
+      "label": "floor lamp",
+      "desc": "Modern floor lamp with dark gray drum shade and crossed angular metal base",
+      "pos": [
+        1.3193,
+        0.0,
+        0.6596
+      ],
+      "size": [
+        0.4408,
+        1.5256,
+        0.4408
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_7",
+      "category": "large potted plant",
+      "label": "large potted plant",
+      "desc": "Fan palm plant in concrete pot with white wooden stand and pebbles",
+      "pos": [
+        -0.3043,
+        0.0,
+        -0.4189
+      ],
+      "size": [
+        0.7552,
+        1.3283,
+        0.7336
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_8",
+      "category": "multi person sofa",
+      "label": "multi person sofa",
+      "desc": "Beige modular sectional sofa with gray accent pillows",
+      "pos": [
+        -0.441,
+        0.0,
+        1.6834
+      ],
+      "size": [
+        3.8072,
+        0.8441,
+        3.0086
+      ],
+      "rot": [
+        0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_9",
+      "category": "desktop photo frame",
+      "label": "desktop photo frame",
+      "desc": "Dark gray framed photo with white matting and wooden easel stand",
+      "pos": [
+        1.3968,
+        1.1863,
+        2.952
+      ],
+      "size": [
+        0.2008,
+        0.2497,
+        0.1003
+      ],
+      "rot": [
+        0.0,
+        0.869634,
+        0.0,
+        -0.493696
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_1"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_10",
+      "category": "ashtray",
+      "label": "ashtray",
+      "desc": "A dark gray round ashtray with four notched rests and textured bottom",
+      "pos": [
+        -1.0315,
+        0.3278,
+        1.1294
+      ],
+      "size": [
+        0.0802,
+        0.0213,
+        0.0795
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_28"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_11",
+      "category": "portable radio",
+      "label": "portable radio",
+      "desc": "A vintage brown wooden radio with cream front panel and two round knobs",
+      "pos": [
+        1.4572,
+        2.2775,
+        3.0461
+      ],
+      "size": [
+        0.4041,
+        0.2704,
+        0.1998
+      ],
+      "rot": [
+        0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_1"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_12",
+      "category": "scattered paper",
+      "label": "scattered paper",
+      "desc": "Folded newspaper with visible text and grid pattern photograph",
+      "pos": [
+        -1.5313,
+        0.3436,
+        1.4795
+      ],
+      "size": [
+        0.25,
+        0.0106,
+        0.1773
+      ],
+      "rot": [
+        0.005459,
+        -9e-06,
+        0.001569,
+        0.999984
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_28"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_13",
+      "category": "scattered paper",
+      "label": "scattered paper",
+      "desc": "Folded newspaper with visible headlines and printed text",
+      "pos": [
+        -1.5228,
+        0.3278,
+        1.523
+      ],
+      "size": [
+        0.3085,
+        0.0279,
+        0.2634
+      ],
+      "rot": [
+        0.000311,
+        0.0,
+        -4.1e-05,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_28"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_14",
+      "category": "food",
+      "label": "food",
+      "desc": "Three pale pink marshmallow treats on a white plate",
+      "pos": [
+        -1.3589,
+        0.3278,
+        1.1255
+      ],
+      "size": [
+        0.1867,
+        0.0706,
+        0.1867
+      ],
+      "rot": [
+        8.2e-05,
+        -0.0,
+        1e-06,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_28"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_15",
+      "category": "tv remote control",
+      "label": "tv remote control",
+      "desc": "A gray TV remote control with colorful function buttons",
+      "pos": [
+        -1.5057,
+        0.3278,
+        1.217
+      ],
+      "size": [
+        0.0663,
+        0.0251,
+        0.265
+      ],
+      "rot": [
+        3.2e-05,
+        0.517827,
+        2.7e-05,
+        0.855486
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_28"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_16",
+      "category": "large potted plant",
+      "label": "large potted plant",
+      "desc": "Tropical monstera plant in white ribbed cylindrical ceramic planter",
+      "pos": [
+        0.7616,
+        0.0,
+        3.7607
+      ],
+      "size": [
+        1.1375,
+        1.6969,
+        0.8897
+      ],
+      "rot": [
+        0.0,
+        0.999262,
+        -0.0,
+        0.038402
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_17",
+      "category": "tea set",
+      "label": "tea set",
+      "desc": "White porcelain tea set with grey floral pattern on wooden tray",
+      "pos": [
+        -1.0039,
+        0.343,
+        1.5457
+      ],
+      "size": [
+        0.4676,
+        0.179,
+        0.2718
+      ],
+      "rot": [
+        3.2e-05,
+        0.497964,
+        2.8e-05,
+        0.867198
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_28"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_18",
+      "category": "carpet",
+      "label": "carpet",
+      "desc": "Modern geometric patchwork carpet in muted gray, teal, pink, and olive tones",
+      "pos": [
+        -0.8859,
+        0.0,
+        1.2585
+      ],
+      "size": [
+        3.6921,
+        0.01,
+        2.6152
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_19",
+      "category": "clock",
+      "label": "clock",
+      "desc": "A minimalist white wall clock with gray numerals and no hands",
+      "pos": [
+        0.8019,
+        1.8993,
+        4.1601
+      ],
+      "size": [
+        0.5193,
+        0.521,
+        0.0434
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_20",
+      "category": "snack",
+      "label": "snack",
+      "desc": "Brown paper coffee bag with gray label reading 'Coffee Pod Hot Chocolate'",
+      "pos": [
+        1.4344,
+        1.1863,
+        3.2627
+      ],
+      "size": [
+        0.2361,
+        0.347,
+        0.1095
+      ],
+      "rot": [
+        0.0,
+        0.92081,
+        0.0,
+        -0.390011
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_1"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_21",
+      "category": "curtain",
+      "label": "curtain",
+      "desc": "A taupe linen tab-top curtain panel with wooden rod and finials",
+      "pos": [
+        -0.4179,
+        0.5024,
+        4.1344
+      ],
+      "size": [
+        1.4475,
+        1.9194,
+        0.0822
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_22",
+      "category": "small potted plant",
+      "label": "small potted plant",
+      "desc": "Gray square pot with wilting brown-tipped leafy plant",
+      "pos": [
+        1.5398,
+        1.7091,
+        2.8449
+      ],
+      "size": [
+        0.1872,
+        0.2507,
+        0.143
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_1"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_23",
+      "category": "small potted plant",
+      "label": "small potted plant",
+      "desc": "A potted cannabis plant with distinctive palmate leaves in gray pot",
+      "pos": [
+        1.4473,
+        1.7091,
+        2.6541
+      ],
+      "size": [
+        0.1891,
+        0.2567,
+        0.2077
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_1"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_24",
+      "category": "small potted plant",
+      "label": "small potted plant",
+      "desc": "Lush green leafy plant in white cylindrical pot",
+      "pos": [
+        1.482,
+        2.2775,
+        2.6273
+      ],
+      "size": [
+        0.2294,
+        0.2241,
+        0.1774
+      ],
+      "rot": [
+        0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_1"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_25",
+      "category": "large potted plant",
+      "label": "large potted plant",
+      "desc": "Tall fiddle leaf fig plant in terracotta cylindrical pot",
+      "pos": [
+        -1.335,
+        0.0,
+        3.7529
+      ],
+      "size": [
+        0.7859,
+        1.6735,
+        0.8443
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_26",
+      "category": "wall mounted picture frame",
+      "label": "wall mounted picture frame",
+      "desc": "Rectangular canvas print featuring a geometric low-poly cat portrait in brown and gray tones",
+      "pos": [
+        1.6946,
+        1.0377,
+        1.6273
+      ],
+      "size": [
+        1.045,
+        1.54,
+        0.02
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_27",
+      "category": "chandelier",
+      "label": "chandelier",
+      "desc": "Spherical geometric pendant lamp with intricate metallic wireframe pattern",
+      "pos": [
+        -0.1931,
+        2.0668,
+        1.8277
+      ],
+      "size": [
+        0.4681,
+        0.8884,
+        0.4656
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_28",
+      "category": "coffee table",
+      "label": "coffee table",
+      "desc": "A round gray coffee table with minimalist black metal geometric base",
+      "pos": [
+        -1.2143,
+        0.0,
+        1.4208
+      ],
+      "size": [
+        1.0028,
+        0.3377,
+        1.0028
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_29",
+      "category": "single sofa chair",
+      "label": "single sofa chair",
+      "desc": "A beige woven bean bag chair with mustard yellow cushion",
+      "pos": [
+        -1.6255,
+        0.0,
+        0.1911
+      ],
+      "size": [
+        0.7209,
+        0.5881,
+        0.8234
+      ],
+      "rot": [
+        -0.0,
+        -0.168596,
+        0.0,
+        0.985685
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_30",
+      "category": "single sofa chair",
+      "label": "single sofa chair",
+      "desc": "A beige woven bean bag chair with mustard yellow cushion",
+      "pos": [
+        -2.6124,
+        0.0,
+        1.2567
+      ],
+      "size": [
+        0.7561,
+        0.6168,
+        0.8635
+      ],
+      "rot": [
+        1e-06,
+        0.783729,
+        0.0,
+        0.621103
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    }
+  ],
+  "scene_complexity": "S1_simple"
+}

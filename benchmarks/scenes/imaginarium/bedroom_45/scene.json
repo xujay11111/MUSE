@@ -1,0 +1,1595 @@
+{
+  "room_type": "bedroom",
+  "room_id": "imaginarium_bedroom_45",
+  "layout_mode": "single_room",
+  "source": "imaginarium",
+  "room_envelope": {
+    "bounds_bottom": [
+      [
+        -2.2013,
+        0.0,
+        2.9412
+      ],
+      [
+        2.5393,
+        0.0,
+        2.9412
+      ],
+      [
+        2.5393,
+        0.0,
+        -4.1661
+      ],
+      [
+        -2.2013,
+        0.0,
+        -4.1661
+      ]
+    ],
+    "bounds_top": [
+      [
+        -2.2013,
+        3.95,
+        2.9412
+      ],
+      [
+        2.5393,
+        3.95,
+        2.9412
+      ],
+      [
+        2.5393,
+        3.95,
+        -4.1661
+      ],
+      [
+        -2.2013,
+        3.95,
+        -4.1661
+      ]
+    ]
+  },
+  "floor": {
+    "id": "floor",
+    "polygon": [
+      [
+        -2.2013,
+        0.0,
+        2.9412
+      ],
+      [
+        2.5393,
+        0.0,
+        2.9412
+      ],
+      [
+        2.5393,
+        0.0,
+        -4.1661
+      ],
+      [
+        -2.2013,
+        0.0,
+        -4.1661
+      ]
+    ]
+  },
+  "walls": [
+    {
+      "id": "imaginarium_bedroom_45_north",
+      "room_id": "imaginarium_bedroom_45",
+      "direction": "north",
+      "segment": [
+        [
+          -2.2013,
+          2.9412
+        ],
+        [
+          2.5393,
+          2.9412
+        ]
+      ],
+      "polygon": [
+        [
+          -2.2013,
+          0.0,
+          2.9412
+        ],
+        [
+          -2.2013,
+          3.95,
+          2.9412
+        ],
+        [
+          2.5393,
+          3.95,
+          2.9412
+        ],
+        [
+          2.5393,
+          0.0,
+          2.9412
+        ]
+      ],
+      "width": 4.7406,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_bedroom_45_east",
+      "room_id": "imaginarium_bedroom_45",
+      "direction": "east",
+      "segment": [
+        [
+          2.5393,
+          2.9412
+        ],
+        [
+          2.5393,
+          -4.1661
+        ]
+      ],
+      "polygon": [
+        [
+          2.5393,
+          0.0,
+          2.9412
+        ],
+        [
+          2.5393,
+          3.95,
+          2.9412
+        ],
+        [
+          2.5393,
+          3.95,
+          -4.1661
+        ],
+        [
+          2.5393,
+          0.0,
+          -4.1661
+        ]
+      ],
+      "width": 7.1073,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_bedroom_45_south",
+      "room_id": "imaginarium_bedroom_45",
+      "direction": "south",
+      "segment": [
+        [
+          2.5393,
+          -4.1661
+        ],
+        [
+          -2.2013,
+          -4.1661
+        ]
+      ],
+      "polygon": [
+        [
+          2.5393,
+          0.0,
+          -4.1661
+        ],
+        [
+          2.5393,
+          3.95,
+          -4.1661
+        ],
+        [
+          -2.2013,
+          3.95,
+          -4.1661
+        ],
+        [
+          -2.2013,
+          0.0,
+          -4.1661
+        ]
+      ],
+      "width": 4.7406,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        -1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_bedroom_45_west",
+      "room_id": "imaginarium_bedroom_45",
+      "direction": "west",
+      "segment": [
+        [
+          -2.2013,
+          -4.1661
+        ],
+        [
+          -2.2013,
+          2.9412
+        ]
+      ],
+      "polygon": [
+        [
+          -2.2013,
+          0.0,
+          -4.1661
+        ],
+        [
+          -2.2013,
+          3.95,
+          -4.1661
+        ],
+        [
+          -2.2013,
+          3.95,
+          2.9412
+        ],
+        [
+          -2.2013,
+          0.0,
+          2.9412
+        ]
+      ],
+      "width": 7.1073,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        -1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    }
+  ],
+  "objects": [
+    {
+      "uid": "obj_1",
+      "category": "conference table",
+      "label": "conference table",
+      "desc": "Modern coffee table with light wood top and dark metal geometric frame",
+      "pos": [
+        0.7322,
+        0.0,
+        -0.3509
+      ],
+      "size": [
+        1.3963,
+        0.5077,
+        0.7616
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_2",
+      "category": "computer monitor",
+      "label": "computer monitor",
+      "desc": "A sleek dark gray widescreen monitor with metallic stand",
+      "pos": [
+        -1.8407,
+        0.7163,
+        -1.108
+      ],
+      "size": [
+        0.563,
+        0.4469,
+        0.1617
+      ],
+      "rot": [
+        -6e-06,
+        0.850539,
+        7e-06,
+        0.525912
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_20"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_3",
+      "category": "desktop photo frame",
+      "label": "desktop photo frame",
+      "desc": "Dark gray framed photo with white matting and wooden easel stand",
+      "pos": [
+        -1.4772,
+        0.7119,
+        -0.4118
+      ],
+      "size": [
+        0.2008,
+        0.2497,
+        0.1003
+      ],
+      "rot": [
+        8e-06,
+        0.945816,
+        -2e-06,
+        0.324704
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_20"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_4",
+      "category": "file storage box",
+      "label": "file storage box",
+      "desc": "A gray cardboard storage box with 'THE YELLOW' text and label panels",
+      "pos": [
+        1.677,
+        0.2081,
+        2.6425
+      ],
+      "size": [
+        0.3604,
+        0.1959,
+        0.2134
+      ],
+      "rot": [
+        0.000977,
+        0.986818,
+        0.008299,
+        -0.161619
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_48"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_5",
+      "category": "scattered paper",
+      "label": "scattered paper",
+      "desc": "Folded newspaper with visible text columns and color photo inserts",
+      "pos": [
+        2.0151,
+        0.6282,
+        2.6556
+      ],
+      "size": [
+        0.3139,
+        0.031,
+        0.2665
+      ],
+      "rot": [
+        -0.000377,
+        0.999965,
+        0.008348,
+        3e-06
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_48"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_6",
+      "category": "scattered paper",
+      "label": "scattered paper",
+      "desc": "Folded newspaper with visible headlines and printed text",
+      "pos": [
+        2.007,
+        0.6517,
+        2.6961
+      ],
+      "size": [
+        0.3085,
+        0.0279,
+        0.2634
+      ],
+      "rot": [
+        -0.009316,
+        0.999448,
+        0.031873,
+        0.000279
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_48"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_7",
+      "category": "book",
+      "label": "book",
+      "desc": "A gray metal bookend holding multiple books and magazines upright",
+      "pos": [
+        2.3447,
+        1.0444,
+        2.6631
+      ],
+      "size": [
+        0.1644,
+        0.2303,
+        0.3271
+      ],
+      "rot": [
+        -0.000377,
+        0.999965,
+        0.008348,
+        3e-06
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_48"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_8",
+      "category": "gaming headset",
+      "label": "gaming headset",
+      "desc": "Gray and beige wireless headphones with circular earcups and Z logo",
+      "pos": [
+        0.2856,
+        0.715,
+        2.7539
+      ],
+      "size": [
+        0.2072,
+        0.0939,
+        0.2449
+      ],
+      "rot": [
+        0.0,
+        0.96708,
+        0.0,
+        -0.254473
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_35"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_9",
+      "category": "magazine",
+      "label": "magazine",
+      "desc": "A rolled white magazine with architectural yacht designs and technical diagrams",
+      "pos": [
+        0.9243,
+        0.5077,
+        -0.3676
+      ],
+      "size": [
+        0.2471,
+        0.0543,
+        0.297
+      ],
+      "rot": [
+        -0.0,
+        0.753067,
+        0.0,
+        0.657944
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_1"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_10",
+      "category": "magazine",
+      "label": "magazine",
+      "desc": "Stack of white glossy magazines with interior design cover photo",
+      "pos": [
+        0.5771,
+        0.5077,
+        -0.5713
+      ],
+      "size": [
+        0.2502,
+        0.0386,
+        0.3238
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_1"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_11",
+      "category": "cup",
+      "label": "cup",
+      "desc": "A white ceramic cup with spiral ribbed texture and handle",
+      "pos": [
+        -1.4357,
+        0.7139,
+        -1.8077
+      ],
+      "size": [
+        0.1051,
+        0.0653,
+        0.1258
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_20"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_12",
+      "category": "small desktop electronic device",
+      "label": "small desktop electronic device",
+      "desc": "Gray rectangular digital alarm clock with LED display showing time, humidity, and temperature",
+      "pos": [
+        0.6008,
+        0.7105,
+        2.7313
+      ],
+      "size": [
+        0.2343,
+        0.1094,
+        0.0703
+      ],
+      "rot": [
+        0.0,
+        0.965816,
+        0.0,
+        -0.259228
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_35"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_13",
+      "category": "book",
+      "label": "book",
+      "desc": "A white hardcover art book with abstract colorful line design",
+      "pos": [
+        1.9082,
+        1.4721,
+        2.6791
+      ],
+      "size": [
+        0.0328,
+        0.3161,
+        0.2762
+      ],
+      "rot": [
+        -0.000377,
+        0.999965,
+        0.008348,
+        3e-06
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_48"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_14",
+      "category": "book",
+      "label": "book",
+      "desc": "A paperback book titled 'Love The Subway' with motion-blurred subway platform cover",
+      "pos": [
+        1.8734,
+        1.4722,
+        2.6734
+      ],
+      "size": [
+        0.0328,
+        0.3447,
+        0.2875
+      ],
+      "rot": [
+        -0.000377,
+        0.999965,
+        0.008348,
+        3e-06
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_48"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_15",
+      "category": "book",
+      "label": "book",
+      "desc": "A dark gray freelancer guide book with laptop and coffee cup cover image",
+      "pos": [
+        1.8444,
+        1.4725,
+        2.6544
+      ],
+      "size": [
+        0.025,
+        0.3119,
+        0.2349
+      ],
+      "rot": [
+        -0.000377,
+        0.999965,
+        0.008348,
+        3e-06
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_48"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_16",
+      "category": "desktop mouse",
+      "label": "desktop mouse",
+      "desc": "A sleek gray wireless mouse with ergonomic curved design",
+      "pos": [
+        -1.4199,
+        0.7122,
+        -1.486
+      ],
+      "size": [
+        0.07,
+        0.036,
+        0.115
+      ],
+      "rot": [
+        -0.0,
+        0.929471,
+        0.0,
+        0.368895
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_20"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_17",
+      "category": "small potted plant",
+      "label": "small potted plant",
+      "desc": "Green succulent in white textured ceramic pot",
+      "pos": [
+        1.6946,
+        1.4722,
+        2.6621
+      ],
+      "size": [
+        0.2294,
+        0.2241,
+        0.1774
+      ],
+      "rot": [
+        -0.000377,
+        0.999965,
+        0.008348,
+        3e-06
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_48"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_18",
+      "category": "computer keyboard",
+      "label": "computer keyboard",
+      "desc": "Light gray wired keyboard with coiled cable and PS/2 connector",
+      "pos": [
+        1.9178,
+        0.9279,
+        2.6697
+      ],
+      "size": [
+        0.3666,
+        0.2535,
+        0.0237
+      ],
+      "rot": [
+        -0.016032,
+        -0.706881,
+        -0.706925,
+        0.017883
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_48"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_19",
+      "category": "folder",
+      "label": "folder",
+      "desc": "A beige cardboard folder with white papers and colored page tabs",
+      "pos": [
+        1.5625,
+        1.047,
+        2.6509
+      ],
+      "size": [
+        0.155,
+        0.0253,
+        0.2134
+      ],
+      "rot": [
+        -0.000377,
+        0.999965,
+        0.008348,
+        3e-06
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_48"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_20",
+      "category": "desk",
+      "label": "desk",
+      "desc": "Vintage beige desk with wooden top and dual pedestals with drawers",
+      "pos": [
+        -1.664,
+        0.0,
+        -1.1042
+      ],
+      "size": [
+        1.8428,
+        0.7163,
+        0.7765
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_21",
+      "category": "children toy",
+      "label": "children toy",
+      "desc": "A wooden nutcracker figurine wearing gray hat, red jacket, and blue pants holding rope",
+      "pos": [
+        1.4946,
+        1.9139,
+        2.6959
+      ],
+      "size": [
+        0.1549,
+        0.4426,
+        0.1768
+      ],
+      "rot": [
+        0.002249,
+        0.949915,
+        0.008048,
+        -0.312398
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_48"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_22",
+      "category": "large potted plant",
+      "label": "large potted plant",
+      "desc": "Tropical monstera plant in white ribbed cylindrical ceramic planter",
+      "pos": [
+        1.8413,
+        0.0027,
+        1.6393
+      ],
+      "size": [
+        0.6439,
+        0.9605,
+        0.5036
+      ],
+      "rot": [
+        0.003003,
+        -0.7071,
+        -0.003033,
+        0.7071
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_23",
+      "category": "computer keyboard",
+      "label": "computer keyboard",
+      "desc": "A beige vintage computer keyboard with standard QWERTY layout",
+      "pos": [
+        -1.4373,
+        0.712,
+        -1.1174
+      ],
+      "size": [
+        0.466,
+        0.023,
+        0.1509
+      ],
+      "rot": [
+        -0.0,
+        -0.762563,
+        -0.0,
+        0.646914
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_20"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_24",
+      "category": "gaming speaker",
+      "label": "gaming speaker",
+      "desc": "A dark gray speaker with white dual-cone drivers and front control panel",
+      "pos": [
+        1.0141,
+        0.0,
+        2.7187
+      ],
+      "size": [
+        0.2875,
+        0.4929,
+        0.3661
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_25",
+      "category": "clock",
+      "label": "clock",
+      "desc": "A minimalist white wall clock with gray numerals and no hands",
+      "pos": [
+        -1.4458,
+        1.6439,
+        2.9321
+      ],
+      "size": [
+        0.6134,
+        0.6154,
+        0.0147
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        -0.0,
+        -0.0
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_26",
+      "category": "trash bin",
+      "label": "trash bin",
+      "desc": "A simple black plastic cylindrical waste bin with rolled rim",
+      "pos": [
+        -1.4074,
+        0.0,
+        -2.3189
+      ],
+      "size": [
+        0.2407,
+        0.28,
+        0.242
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_27",
+      "category": "drum kit",
+      "label": "drum kit",
+      "desc": "Red metallic five-piece drum kit with silver hardware and bronze cymbals",
+      "pos": [
+        0.307,
+        0.0,
+        -2.5785
+      ],
+      "size": [
+        1.7872,
+        1.3142,
+        1.4392
+      ],
+      "rot": [
+        -0.0,
+        0.871998,
+        0.0,
+        0.489509
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_28",
+      "category": "water cup",
+      "label": "water cup",
+      "desc": "A simple dark gray cylindrical water cup with matte finish",
+      "pos": [
+        0.9023,
+        0.5046,
+        -0.0244
+      ],
+      "size": [
+        0.0985,
+        0.1241,
+        0.0985
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_1"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_29",
+      "category": "wine bottle",
+      "label": "wine bottle",
+      "desc": "A green frosted beer bottle with white label design",
+      "pos": [
+        1.3794,
+        0.0,
+        -2.5711
+      ],
+      "size": [
+        0.0528,
+        0.1795,
+        0.053
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_30",
+      "category": "bottled milk",
+      "label": "bottled milk",
+      "desc": "Tall glass bottle with beige liquid and blue-bordered label",
+      "pos": [
+        1.3237,
+        0.0,
+        -2.7722
+      ],
+      "size": [
+        0.0509,
+        0.2025,
+        0.051
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_31",
+      "category": "beverage",
+      "label": "beverage",
+      "desc": "Gray beverage can with wooden lid and guitar graphic design",
+      "pos": [
+        1.4553,
+        0.0,
+        -2.761
+      ],
+      "size": [
+        0.0491,
+        0.1266,
+        0.0491
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_32",
+      "category": "beverage",
+      "label": "beverage",
+      "desc": "Gray beverage can with wooden lid and guitar graphic design",
+      "pos": [
+        0.7415,
+        0.5077,
+        0.0679
+      ],
+      "size": [
+        0.0491,
+        0.1266,
+        0.0491
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_1"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_33",
+      "category": "beverage",
+      "label": "beverage",
+      "desc": "A blue soda can with white text and illustrated drum graphic",
+      "pos": [
+        0.7056,
+        0.5077,
+        -0.0896
+      ],
+      "size": [
+        0.0491,
+        0.0872,
+        0.0491
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_1"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_34",
+      "category": "packaging waste",
+      "label": "packaging waste",
+      "desc": "A coral red aluminum soda can with white vertical text",
+      "pos": [
+        0.615,
+        0.5077,
+        -0.0525
+      ],
+      "size": [
+        0.0491,
+        0.0872,
+        0.0491
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_1"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_35",
+      "category": "speaker",
+      "label": "speaker",
+      "desc": "A dark gray fabric-covered speaker cabinet with recessed horn handle",
+      "pos": [
+        0.4766,
+        0.0,
+        2.6954
+      ],
+      "size": [
+        0.71,
+        0.715,
+        0.3456
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_36",
+      "category": "speaker",
+      "label": "speaker",
+      "desc": "A black SHALLOWSOUND guitar amplifier head with cream control panel featuring multiple knobs and switches",
+      "pos": [
+        2.0401,
+        1.9143,
+        2.6921
+      ],
+      "size": [
+        0.7103,
+        0.2771,
+        0.2231
+      ],
+      "rot": [
+        -0.000377,
+        0.999965,
+        0.008348,
+        3e-06
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_48"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_37",
+      "category": "beverage bottle",
+      "label": "beverage bottle",
+      "desc": "Dark glass bottle with blue and orange carrot label and brown cap",
+      "pos": [
+        -1.6128,
+        0.7163,
+        -1.5248
+      ],
+      "size": [
+        0.0694,
+        0.2739,
+        0.0694
+      ],
+      "rot": [
+        -7e-06,
+        0.707107,
+        5e-06,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_20"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_38",
+      "category": "double bed",
+      "label": "double bed",
+      "desc": "A modern gray upholstered double bed with layered bedding and multiple pillows",
+      "pos": [
+        -0.9975,
+        0.0,
+        1.7344
+      ],
+      "size": [
+        2.2476,
+        0.9881,
+        2.3776
+      ],
+      "rot": [
+        -0.0,
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_39",
+      "category": "wooden venetian blind",
+      "label": "wooden venetian blind",
+      "desc": "Beige horizontal wooden venetian blind with white pull cords",
+      "pos": [
+        0.5407,
+        1.0181,
+        2.8832
+      ],
+      "size": [
+        1.433,
+        1.4287,
+        0.0936
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_40",
+      "category": "carpet",
+      "label": "carpet",
+      "desc": "Gray rectangular carpet with subtle textured pattern",
+      "pos": [
+        0.7509,
+        0.0,
+        -0.2552
+      ],
+      "size": [
+        4.4369,
+        0.0393,
+        2.9047
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_41",
+      "category": "hanging cloth",
+      "label": "hanging cloth",
+      "desc": "Gray tattered banner with red cross symbol and handwritten text",
+      "pos": [
+        2.4738,
+        2.1876,
+        1.3309
+      ],
+      "size": [
+        2.0074,
+        0.6818,
+        0.0699
+      ],
+      "rot": [
+        -0.002844,
+        -0.707101,
+        -0.002845,
+        0.707101
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_42",
+      "category": "hanging cloth",
+      "label": "hanging cloth",
+      "desc": "Gray vertical banner with raised fist and text design",
+      "pos": [
+        2.4903,
+        1.4376,
+        -0.2317
+      ],
+      "size": [
+        0.5988,
+        1.9701,
+        0.0409
+      ],
+      "rot": [
+        -0.003085,
+        -0.7071,
+        -0.003085,
+        0.7071
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_43",
+      "category": "desktop ornament",
+      "label": "desktop ornament",
+      "desc": "Frosted glass reed diffuser bottle with wooden cap and natural reed sticks",
+      "pos": [
+        -1.7601,
+        0.7163,
+        -0.3254
+      ],
+      "size": [
+        0.0772,
+        0.25,
+        0.0888
+      ],
+      "rot": [
+        8e-06,
+        0.707107,
+        1e-06,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_20"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_44",
+      "category": "guitar",
+      "label": "guitar",
+      "desc": "A brown classical acoustic guitar with nylon strings and round sound hole",
+      "pos": [
+        1.9158,
+        0.0,
+        -1.5482
+      ],
+      "size": [
+        0.3827,
+        1.0572,
+        0.0934
+      ],
+      "rot": [
+        -0.0,
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_49"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_45",
+      "category": "small potted plant",
+      "label": "small potted plant",
+      "desc": "Lush green leafy plant in white cylindrical pot",
+      "pos": [
+        -1.7441,
+        0.7138,
+        -1.866
+      ],
+      "size": [
+        0.2294,
+        0.2241,
+        0.1774
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_20"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_46",
+      "category": "office chair",
+      "label": "office chair",
+      "desc": "A simple dark gray fabric office chair with black five-wheel base, no armrests",
+      "pos": [
+        -0.9192,
+        0.0,
+        -1.2335
+      ],
+      "size": [
+        0.6362,
+        1.0169,
+        0.659
+      ],
+      "rot": [
+        0.0,
+        0.916093,
+        0.0,
+        -0.400965
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_47",
+      "category": "wall mounted picture frame",
+      "label": "wall mounted picture frame",
+      "desc": "A black and white portrait photograph of a seated man in dark t-shirt",
+      "pos": [
+        -0.6038,
+        1.0629,
+        2.9228
+      ],
+      "size": [
+        0.7075,
+        1.0859,
+        0.0271
+      ],
+      "rot": [
+        -0.0,
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_48",
+      "category": "storage locker",
+      "label": "storage locker",
+      "desc": "Tall modular storage unit with mixed open cubbies and closed compartments in light wood tone",
+      "pos": [
+        1.8624,
+        0.0037,
+        2.6951
+      ],
+      "size": [
+        1.2,
+        1.9103,
+        0.4034
+      ],
+      "rot": [
+        -0.000377,
+        0.999965,
+        0.008348,
+        3e-06
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_49",
+      "category": "multi person sofa",
+      "label": "multi person sofa",
+      "desc": "Gray three-seater sofa with side storage pockets and throw pillows",
+      "pos": [
+        2.0372,
+        0.0,
+        -0.2425
+      ],
+      "size": [
+        2.5265,
+        0.8473,
+        0.9417
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_50",
+      "category": "full length mirror",
+      "label": "full length mirror",
+      "desc": "Tall standing full-length mirror with slim black frame",
+      "pos": [
+        0.5483,
+        1.1668,
+        2.9382
+      ],
+      "size": [
+        0.9988,
+        1.1636,
+        0.01
+      ],
+      "rot": [
+        -1e-06,
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    }
+  ],
+  "scene_complexity": "S2_medium"
+}

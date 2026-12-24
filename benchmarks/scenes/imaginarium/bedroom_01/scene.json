@@ -1,0 +1,1057 @@
+{
+  "room_type": "bedroom",
+  "room_id": "imaginarium_bedroom_01",
+  "layout_mode": "single_room",
+  "source": "imaginarium",
+  "room_envelope": {
+    "bounds_bottom": [
+      [
+        -4.9226,
+        0.0,
+        1.7431
+      ],
+      [
+        2.4463,
+        0.0,
+        1.7431
+      ],
+      [
+        2.4463,
+        0.0,
+        -3.8418
+      ],
+      [
+        -4.9226,
+        0.0,
+        -3.8418
+      ]
+    ],
+    "bounds_top": [
+      [
+        -4.9226,
+        3.95,
+        1.7431
+      ],
+      [
+        2.4463,
+        3.95,
+        1.7431
+      ],
+      [
+        2.4463,
+        3.95,
+        -3.8418
+      ],
+      [
+        -4.9226,
+        3.95,
+        -3.8418
+      ]
+    ]
+  },
+  "floor": {
+    "id": "floor",
+    "polygon": [
+      [
+        -4.9226,
+        0.0,
+        1.7431
+      ],
+      [
+        2.4463,
+        0.0,
+        1.7431
+      ],
+      [
+        2.4463,
+        0.0,
+        -3.8418
+      ],
+      [
+        -4.9226,
+        0.0,
+        -3.8418
+      ]
+    ]
+  },
+  "walls": [
+    {
+      "id": "imaginarium_bedroom_01_north",
+      "room_id": "imaginarium_bedroom_01",
+      "direction": "north",
+      "segment": [
+        [
+          -4.9226,
+          1.7431
+        ],
+        [
+          2.4463,
+          1.7431
+        ]
+      ],
+      "polygon": [
+        [
+          -4.9226,
+          0.0,
+          1.7431
+        ],
+        [
+          -4.9226,
+          3.95,
+          1.7431
+        ],
+        [
+          2.4463,
+          3.95,
+          1.7431
+        ],
+        [
+          2.4463,
+          0.0,
+          1.7431
+        ]
+      ],
+      "width": 7.3689,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_bedroom_01_east",
+      "room_id": "imaginarium_bedroom_01",
+      "direction": "east",
+      "segment": [
+        [
+          2.4463,
+          1.7431
+        ],
+        [
+          2.4463,
+          -3.8418
+        ]
+      ],
+      "polygon": [
+        [
+          2.4463,
+          0.0,
+          1.7431
+        ],
+        [
+          2.4463,
+          3.95,
+          1.7431
+        ],
+        [
+          2.4463,
+          3.95,
+          -3.8418
+        ],
+        [
+          2.4463,
+          0.0,
+          -3.8418
+        ]
+      ],
+      "width": 5.585,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_bedroom_01_south",
+      "room_id": "imaginarium_bedroom_01",
+      "direction": "south",
+      "segment": [
+        [
+          2.4463,
+          -3.8418
+        ],
+        [
+          -4.9226,
+          -3.8418
+        ]
+      ],
+      "polygon": [
+        [
+          2.4463,
+          0.0,
+          -3.8418
+        ],
+        [
+          2.4463,
+          3.95,
+          -3.8418
+        ],
+        [
+          -4.9226,
+          3.95,
+          -3.8418
+        ],
+        [
+          -4.9226,
+          0.0,
+          -3.8418
+        ]
+      ],
+      "width": 7.3689,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        -1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_bedroom_01_west",
+      "room_id": "imaginarium_bedroom_01",
+      "direction": "west",
+      "segment": [
+        [
+          -4.9226,
+          -3.8418
+        ],
+        [
+          -4.9226,
+          1.7431
+        ]
+      ],
+      "polygon": [
+        [
+          -4.9226,
+          0.0,
+          -3.8418
+        ],
+        [
+          -4.9226,
+          3.95,
+          -3.8418
+        ],
+        [
+          -4.9226,
+          3.95,
+          1.7431
+        ],
+        [
+          -4.9226,
+          0.0,
+          1.7431
+        ]
+      ],
+      "width": 5.585,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        -1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    }
+  ],
+  "objects": [
+    {
+      "uid": "obj_1",
+      "category": "water cup",
+      "label": "water cup",
+      "desc": "A matte dark gray ceramic mug with black coffee and foam",
+      "pos": [
+        -3.2203,
+        0.734,
+        -1.3951
+      ],
+      "size": [
+        0.081,
+        0.0978,
+        0.1072
+      ],
+      "rot": [
+        7e-06,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_9"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_2",
+      "category": "keyboard",
+      "label": "keyboard",
+      "desc": "A slim white wireless keyboard with minimalist design",
+      "pos": [
+        -3.1568,
+        0.7435,
+        -1.7781
+      ],
+      "size": [
+        0.3255,
+        0.0103,
+        0.1373
+      ],
+      "rot": [
+        0.00213,
+        0.707103,
+        -0.009339,
+        0.707045
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_25"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_3",
+      "category": "laptop computer",
+      "label": "laptop computer",
+      "desc": "A light gray laptop with white keyboard and NEXT branding",
+      "pos": [
+        -3.4852,
+        0.734,
+        -1.8365
+      ],
+      "size": [
+        0.383,
+        0.2571,
+        0.2824
+      ],
+      "rot": [
+        7e-06,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_9"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_4",
+      "category": "carpet",
+      "label": "carpet",
+      "desc": "Traditional Persian-style carpet with deep red center and ornate beige floral border",
+      "pos": [
+        0.2434,
+        0.0,
+        -1.1337
+      ],
+      "size": [
+        1.2123,
+        0.01,
+        3.5057
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_5",
+      "category": "carpet",
+      "label": "carpet",
+      "desc": "Traditional Persian-style carpet with deep red center and ornate beige floral border",
+      "pos": [
+        0.2434,
+        0.0,
+        0.0778
+      ],
+      "size": [
+        1.2123,
+        0.01,
+        3.5057
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_6",
+      "category": "curtain",
+      "label": "curtain",
+      "desc": "Layered curtain with brown side panels and translucent white center drapes",
+      "pos": [
+        -3.7596,
+        0.1396,
+        -1.8419
+      ],
+      "size": [
+        3.3028,
+        3.2353,
+        0.1432
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_7",
+      "category": "book",
+      "label": "book",
+      "desc": "A gray metal bookend holding multiple books and magazines upright",
+      "pos": [
+        -3.3846,
+        0.734,
+        -2.3773
+      ],
+      "size": [
+        0.1283,
+        0.1797,
+        0.2553
+      ],
+      "rot": [
+        -8e-06,
+        -0.348914,
+        -4e-06,
+        0.937155
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_9"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_8",
+      "category": "desktop pen holder",
+      "label": "desktop pen holder",
+      "desc": "A gray rectangular pen holder with embossed circular logo",
+      "pos": [
+        -3.6064,
+        0.734,
+        -1.4406
+      ],
+      "size": [
+        0.0884,
+        0.2016,
+        0.0989
+      ],
+      "rot": [
+        -7e-06,
+        0.707107,
+        5e-06,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_9"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_9",
+      "category": "desk",
+      "label": "desk",
+      "desc": "Vintage beige desk with wooden top and dual pedestals with drawers",
+      "pos": [
+        -3.3703,
+        0.0,
+        -1.8888
+      ],
+      "size": [
+        1.5244,
+        0.7341,
+        0.7765
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_10",
+      "category": "desktop mouse",
+      "label": "desktop mouse",
+      "desc": "A minimalist white wireless mouse with smooth matte finish",
+      "pos": [
+        -3.1287,
+        0.7407,
+        -2.0032
+      ],
+      "size": [
+        0.0529,
+        0.0285,
+        0.1133
+      ],
+      "rot": [
+        0.00213,
+        0.707103,
+        -0.009339,
+        0.707045
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_25"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_11",
+      "category": "suitcase",
+      "label": "suitcase",
+      "desc": "Olive green vintage suitcase with travel stickers and worn leather handle",
+      "pos": [
+        -1.9717,
+        1.9758,
+        -3.0464
+      ],
+      "size": [
+        0.6938,
+        0.5679,
+        0.2392
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_27"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_12",
+      "category": "towel rack",
+      "label": "towel rack",
+      "desc": "A black metal towel rack with three horizontal bars and mounted base",
+      "pos": [
+        -4.3194,
+        2.7285,
+        -1.8374
+      ],
+      "size": [
+        3.7412,
+        1.1664,
+        0.3131
+      ],
+      "rot": [
+        0.5,
+        0.5,
+        -0.5,
+        0.5
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_13",
+      "category": "ceiling fan",
+      "label": "ceiling fan",
+      "desc": "Gray ceiling fan with five wooden blades and integrated light fixture",
+      "pos": [
+        -1.0312,
+        3.3314,
+        -1.1922
+      ],
+      "size": [
+        1.3769,
+        0.5017,
+        1.3119
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        -0.0,
+        -0.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_14",
+      "category": "backrest chair",
+      "label": "backrest chair",
+      "desc": "A charcoal gray upholstered lounge chair with wooden legs and curved armrests",
+      "pos": [
+        -2.0688,
+        0.0,
+        0.3553
+      ],
+      "size": [
+        0.8031,
+        0.8725,
+        0.8594
+      ],
+      "rot": [
+        -0.0,
+        0.781546,
+        0.0,
+        0.623848
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_15",
+      "category": "double bed",
+      "label": "double bed",
+      "desc": "A modern gray upholstered double bed with layered bedding and multiple pillows",
+      "pos": [
+        0.3057,
+        0.0,
+        -2.1971
+      ],
+      "size": [
+        2.2476,
+        0.9881,
+        2.3776
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_16",
+      "category": "cardboard box",
+      "label": "cardboard box",
+      "desc": "Small cardboard box with blue and gray diagonal stripes",
+      "pos": [
+        -1.547,
+        1.9758,
+        -2.8861
+      ],
+      "size": [
+        0.1691,
+        0.066,
+        0.12
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_27"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_17",
+      "category": "backrest chair",
+      "label": "backrest chair",
+      "desc": "A dark brown wooden chair with vertical slat backrest",
+      "pos": [
+        -2.3867,
+        0.0,
+        -1.6778
+      ],
+      "size": [
+        0.509,
+        1.066,
+        0.5362
+      ],
+      "rot": [
+        0.0,
+        -0.511527,
+        -0.0,
+        0.859267
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_18",
+      "category": "floor lamp",
+      "label": "floor lamp",
+      "desc": "Modern minimalist dark gray floor lamp with adjustable arm and dome shade",
+      "pos": [
+        -3.533,
+        0.0,
+        -1.2066
+      ],
+      "size": [
+        0.3152,
+        1.6875,
+        1.1152
+      ],
+      "rot": [
+        0.0,
+        0.932011,
+        -0.0,
+        0.362431
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_19",
+      "category": "wall mounted picture frame",
+      "label": "wall mounted picture frame",
+      "desc": "Black framed artwork featuring ornate female silhouette profile on gray background",
+      "pos": [
+        1.2361,
+        2.2673,
+        -3.6666
+      ],
+      "size": [
+        0.4707,
+        0.6236,
+        0.0402
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_20",
+      "category": "picture frame",
+      "label": "picture frame",
+      "desc": "a frame b",
+      "pos": [
+        0.6773,
+        1.6434,
+        -3.6872
+      ],
+      "size": [
+        0.4318,
+        0.9371,
+        0.014
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_21",
+      "category": "wall mounted picture frame",
+      "label": "wall mounted picture frame",
+      "desc": "A dark gray framed picture with abstract geometric mandala artwork",
+      "pos": [
+        1.2552,
+        1.5649,
+        -3.6896
+      ],
+      "size": [
+        0.508,
+        0.6096,
+        0.0178
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_22",
+      "category": "large potted plant",
+      "label": "large potted plant",
+      "desc": "Tall fiddle leaf fig plant in terracotta cylindrical pot",
+      "pos": [
+        -3.0025,
+        0.0,
+        -3.2129
+      ],
+      "size": [
+        1.022,
+        2.1762,
+        1.0979
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_23",
+      "category": "desktop table lamp",
+      "label": "desktop table lamp",
+      "desc": "Elegant cream marble table lamp with curved vase-shaped base and beige drum shade",
+      "pos": [
+        -1.0308,
+        0.4984,
+        -3.2791
+      ],
+      "size": [
+        0.316,
+        0.4734,
+        0.316
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_29"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_24",
+      "category": "desktop table lamp",
+      "label": "desktop table lamp",
+      "desc": "Elegant cream marble table lamp with curved vase-shaped base and beige drum shade",
+      "pos": [
+        1.7083,
+        0.4984,
+        -3.2791
+      ],
+      "size": [
+        0.316,
+        0.4734,
+        0.316
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_30"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_25",
+      "category": "tablet computer",
+      "label": "tablet computer",
+      "desc": "A slim black tablet computer with minimalist design and thin profile",
+      "pos": [
+        -3.1762,
+        0.734,
+        -1.8268
+      ],
+      "size": [
+        0.463,
+        0.0142,
+        0.2931
+      ],
+      "rot": [
+        7e-06,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_9"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_26",
+      "category": "wall mounted picture frame",
+      "label": "wall mounted picture frame",
+      "desc": "Dark blue rectangular wall art with beige geometric arc patterns and circles",
+      "pos": [
+        -0.3533,
+        1.6784,
+        -3.6721
+      ],
+      "size": [
+        0.95,
+        1.4,
+        0.02
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_27",
+      "category": "storage locker",
+      "label": "storage locker",
+      "desc": "Dark wood wardrobe with gray door panel and three drawers with black handles",
+      "pos": [
+        -1.9408,
+        0.0,
+        -3.0606
+      ],
+      "size": [
+        0.9831,
+        1.9758,
+        0.5462
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_28",
+      "category": "coffee table",
+      "label": "coffee table",
+      "desc": "Gray pedestal side table with brown ceramic bowl on top",
+      "pos": [
+        -1.1937,
+        0.0,
+        1.0442
+      ],
+      "size": [
+        0.4978,
+        0.5767,
+        0.4978
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_29",
+      "category": "bedside table",
+      "label": "bedside table",
+      "desc": "Dark walnut wooden nightstand with single drawer and open shelf compartment",
+      "pos": [
+        -1.0582,
+        0.0,
+        -3.1847
+      ],
+      "size": [
+        0.5803,
+        0.4984,
+        0.4484
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_30",
+      "category": "bedside table",
+      "label": "bedside table",
+      "desc": "Dark walnut wooden nightstand with single drawer and open shelf compartment",
+      "pos": [
+        1.6809,
+        0.0,
+        -3.1847
+      ],
+      "size": [
+        0.5803,
+        0.4984,
+        0.4484
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    }
+  ],
+  "scene_complexity": "S1_simple"
+}

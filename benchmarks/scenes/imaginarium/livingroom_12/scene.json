@@ -1,0 +1,2239 @@
+{
+  "room_type": "living_room",
+  "room_id": "imaginarium_livingroom_12",
+  "layout_mode": "single_room",
+  "source": "imaginarium",
+  "room_envelope": {
+    "bounds_bottom": [
+      [
+        -3.9617,
+        0.0,
+        0.5319
+      ],
+      [
+        3.9,
+        0.0,
+        0.5319
+      ],
+      [
+        3.9,
+        0.0,
+        -3.9
+      ],
+      [
+        -3.9617,
+        0.0,
+        -3.9
+      ]
+    ],
+    "bounds_top": [
+      [
+        -3.9617,
+        3.95,
+        0.5319
+      ],
+      [
+        3.9,
+        3.95,
+        0.5319
+      ],
+      [
+        3.9,
+        3.95,
+        -3.9
+      ],
+      [
+        -3.9617,
+        3.95,
+        -3.9
+      ]
+    ]
+  },
+  "floor": {
+    "id": "floor",
+    "polygon": [
+      [
+        -3.9617,
+        0.0,
+        0.5319
+      ],
+      [
+        3.9,
+        0.0,
+        0.5319
+      ],
+      [
+        3.9,
+        0.0,
+        -3.9
+      ],
+      [
+        -3.9617,
+        0.0,
+        -3.9
+      ]
+    ]
+  },
+  "walls": [
+    {
+      "id": "imaginarium_livingroom_12_north",
+      "room_id": "imaginarium_livingroom_12",
+      "direction": "north",
+      "segment": [
+        [
+          -3.9617,
+          0.5319
+        ],
+        [
+          3.9,
+          0.5319
+        ]
+      ],
+      "polygon": [
+        [
+          -3.9617,
+          0.0,
+          0.5319
+        ],
+        [
+          -3.9617,
+          3.95,
+          0.5319
+        ],
+        [
+          3.9,
+          3.95,
+          0.5319
+        ],
+        [
+          3.9,
+          0.0,
+          0.5319
+        ]
+      ],
+      "width": 7.8617,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_livingroom_12_east",
+      "room_id": "imaginarium_livingroom_12",
+      "direction": "east",
+      "segment": [
+        [
+          3.9,
+          0.5319
+        ],
+        [
+          3.9,
+          -3.9
+        ]
+      ],
+      "polygon": [
+        [
+          3.9,
+          0.0,
+          0.5319
+        ],
+        [
+          3.9,
+          3.95,
+          0.5319
+        ],
+        [
+          3.9,
+          3.95,
+          -3.9
+        ],
+        [
+          3.9,
+          0.0,
+          -3.9
+        ]
+      ],
+      "width": 4.4319,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_livingroom_12_south",
+      "room_id": "imaginarium_livingroom_12",
+      "direction": "south",
+      "segment": [
+        [
+          3.9,
+          -3.9
+        ],
+        [
+          -3.9617,
+          -3.9
+        ]
+      ],
+      "polygon": [
+        [
+          3.9,
+          0.0,
+          -3.9
+        ],
+        [
+          3.9,
+          3.95,
+          -3.9
+        ],
+        [
+          -3.9617,
+          3.95,
+          -3.9
+        ],
+        [
+          -3.9617,
+          0.0,
+          -3.9
+        ]
+      ],
+      "width": 7.8617,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        -1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_livingroom_12_west",
+      "room_id": "imaginarium_livingroom_12",
+      "direction": "west",
+      "segment": [
+        [
+          -3.9617,
+          -3.9
+        ],
+        [
+          -3.9617,
+          0.5319
+        ]
+      ],
+      "polygon": [
+        [
+          -3.9617,
+          0.0,
+          -3.9
+        ],
+        [
+          -3.9617,
+          3.95,
+          -3.9
+        ],
+        [
+          -3.9617,
+          3.95,
+          0.5319
+        ],
+        [
+          -3.9617,
+          0.0,
+          0.5319
+        ]
+      ],
+      "width": 4.4319,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        -1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    }
+  ],
+  "objects": [
+    {
+      "uid": "obj_1",
+      "category": "freestanding sign",
+      "label": "freestanding sign",
+      "desc": "Gray-framed freestanding sign with bold red 'CAN DO IT' text on white background",
+      "pos": [
+        0.3744,
+        0.0,
+        -3.6129
+      ],
+      "size": [
+        0.9044,
+        1.8207,
+        0.5741
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_2",
+      "category": "book",
+      "label": "book",
+      "desc": "A paperback book with teal blue cover and white text",
+      "pos": [
+        1.7995,
+        0.8466,
+        -3.5519
+      ],
+      "size": [
+        0.1402,
+        0.2099,
+        0.0347
+      ],
+      "rot": [
+        0.0,
+        -0.600127,
+        -0.0,
+        0.799905
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_37"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_3",
+      "category": "scattered paper",
+      "label": "scattered paper",
+      "desc": "A tilted food magazine page featuring eggs, tomatoes, and a grilled meat image",
+      "pos": [
+        2.3279,
+        2.1429,
+        -3.8255
+      ],
+      "size": [
+        0.6339,
+        0.9047,
+        0.1424
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.25038,
+        0.968148
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_4",
+      "category": "book",
+      "label": "book",
+      "desc": "A gray metal bookend holding multiple books and magazines upright",
+      "pos": [
+        1.0389,
+        1.2109,
+        -3.5734
+      ],
+      "size": [
+        0.1283,
+        0.1797,
+        0.2553
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_37"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_5",
+      "category": "magazine",
+      "label": "magazine",
+      "desc": "A rolled white magazine with architectural yacht designs and technical diagrams",
+      "pos": [
+        2.121,
+        0.7229,
+        -1.6956
+      ],
+      "size": [
+        0.2471,
+        0.0543,
+        0.297
+      ],
+      "rot": [
+        0.013822,
+        0.929931,
+        -0.011382,
+        0.367297
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_43"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_6",
+      "category": "magazine",
+      "label": "magazine",
+      "desc": "Stack of white glossy magazines with interior design cover photo",
+      "pos": [
+        2.6042,
+        0.7273,
+        -1.779
+      ],
+      "size": [
+        0.2502,
+        0.0386,
+        0.3238
+      ],
+      "rot": [
+        0.007824,
+        0.707063,
+        -0.008009,
+        0.707061
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_43"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_7",
+      "category": "magazine",
+      "label": "magazine",
+      "desc": "Stack of white glossy magazines with interior design cover photo",
+      "pos": [
+        2.0593,
+        0.7255,
+        -3.0259
+      ],
+      "size": [
+        0.2502,
+        0.0386,
+        0.3238
+      ],
+      "rot": [
+        -0.008251,
+        0.707059,
+        0.007582,
+        0.707066
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_43"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_8",
+      "category": "magazine",
+      "label": "magazine",
+      "desc": "A gray-toned American Design magazine featuring modernist chair illustration",
+      "pos": [
+        1.6969,
+        0.8508,
+        -3.5481
+      ],
+      "size": [
+        0.1345,
+        0.024,
+        0.1933
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_37"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_9",
+      "category": "book",
+      "label": "book",
+      "desc": "A hardcover book titled 'The Red Planet' with olive green and orange Mars surface cover",
+      "pos": [
+        1.1023,
+        0.8492,
+        -3.5983
+      ],
+      "size": [
+        0.0351,
+        0.3041,
+        0.3041
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_37"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_10",
+      "category": "book",
+      "label": "book",
+      "desc": "A dark hardcover book titled 'Horror Night' with red text and forest imagery",
+      "pos": [
+        1.036,
+        0.8458,
+        -3.5885
+      ],
+      "size": [
+        0.0382,
+        0.2735,
+        0.2741
+      ],
+      "rot": [
+        -1e-06,
+        0.098728,
+        -1.2e-05,
+        0.995114
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_37"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_11",
+      "category": "book",
+      "label": "book",
+      "desc": "A dark hardcover book titled 'Horror Night' with red text and forest imagery",
+      "pos": [
+        0.9183,
+        1.2109,
+        -3.5564
+      ],
+      "size": [
+        0.0382,
+        0.2735,
+        0.2741
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_37"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_12",
+      "category": "carpet",
+      "label": "carpet",
+      "desc": "Oval braided rug with muted brown and gray concentric rings",
+      "pos": [
+        -1.4333,
+        0.0,
+        -1.3892
+      ],
+      "size": [
+        4.2267,
+        0.0274,
+        2.428
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_13",
+      "category": "book",
+      "label": "book",
+      "desc": "A thick burgundy hardcover book with gold embossed text on cover and spine",
+      "pos": [
+        3.6275,
+        0.8508,
+        -3.5624
+      ],
+      "size": [
+        0.2114,
+        0.0344,
+        0.2782
+      ],
+      "rot": [
+        -0.0,
+        0.080462,
+        -0.0,
+        0.996758
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_36"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_14",
+      "category": "beverage bottle",
+      "label": "beverage bottle",
+      "desc": "Green glass lime soda bottle with blue label and dark cap",
+      "pos": [
+        2.0346,
+        0.7231,
+        -2.0661
+      ],
+      "size": [
+        0.0694,
+        0.2739,
+        0.0694
+      ],
+      "rot": [
+        0.005591,
+        0.707085,
+        -0.011,
+        0.707021
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_43"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_15",
+      "category": "beverage bottle",
+      "label": "beverage bottle",
+      "desc": "Dark cola bottle with red cap and blue-red label",
+      "pos": [
+        2.6783,
+        0.7249,
+        -2.9093
+      ],
+      "size": [
+        0.0731,
+        0.2472,
+        0.0732
+      ],
+      "rot": [
+        -0.010453,
+        0.70703,
+        0.001425,
+        0.707105
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_43"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_16",
+      "category": "beverage can",
+      "label": "beverage can",
+      "desc": "Orange gradient beverage can with green 'ORANGE' text and water droplets",
+      "pos": [
+        -2.4938,
+        0.3986,
+        -1.2086
+      ],
+      "size": [
+        0.0893,
+        0.1777,
+        0.0893
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_44"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_17",
+      "category": "snack",
+      "label": "snack",
+      "desc": "Pink chocolate candy wrapper with green 200g label",
+      "pos": [
+        -2.3404,
+        0.3986,
+        -1.1622
+      ],
+      "size": [
+        0.0706,
+        0.042,
+        0.1622
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_44"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_18",
+      "category": "snack",
+      "label": "snack",
+      "desc": "A blue potato chips bag with ridged chips displayed on front",
+      "pos": [
+        -1.5144,
+        0.3986,
+        -1.1695
+      ],
+      "size": [
+        0.1471,
+        0.0479,
+        0.189
+      ],
+      "rot": [
+        -0.0,
+        -0.371388,
+        -0.0,
+        0.928478
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_44"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_19",
+      "category": "shopping bag",
+      "label": "shopping bag",
+      "desc": "White paper shopping bag with purple interior and brown handles",
+      "pos": [
+        -2.955,
+        0.0001,
+        -0.9386
+      ],
+      "size": [
+        0.3649,
+        0.3423,
+        0.1188
+      ],
+      "rot": [
+        0.000115,
+        -0.707107,
+        0.000333,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_20",
+      "category": "shopping bag",
+      "label": "shopping bag",
+      "desc": "Brown kraft paper shopping bag with black rope handles",
+      "pos": [
+        -2.9034,
+        0.5251,
+        -2.509
+      ],
+      "size": [
+        0.2265,
+        0.34,
+        0.1002
+      ],
+      "rot": [
+        -0.125683,
+        0.01309,
+        0.102762,
+        0.986647
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_64"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_21",
+      "category": "military bag",
+      "label": "military bag",
+      "desc": "Olive brown canvas messenger bag with dual buckle straps",
+      "pos": [
+        0.4841,
+        0.0083,
+        -0.8679
+      ],
+      "size": [
+        0.67,
+        0.4535,
+        0.4296
+      ],
+      "rot": [
+        -0.002833,
+        -0.707101,
+        0.010111,
+        0.707035
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_22",
+      "category": "vertically placed book",
+      "label": "vertically placed book",
+      "desc": "Black hardcover book with embossed royal crest and 'The Life of DEAN' title",
+      "pos": [
+        0.9814,
+        0.8508,
+        -3.6125
+      ],
+      "size": [
+        0.0279,
+        0.2183,
+        0.1963
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_37"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_23",
+      "category": "vertically placed book",
+      "label": "vertically placed book",
+      "desc": "Black hardcover book with embossed royal crest and 'The Life of DEAN' title",
+      "pos": [
+        1.8218,
+        1.2047,
+        -3.5923
+      ],
+      "size": [
+        0.0279,
+        0.2183,
+        0.1963
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_37"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_24",
+      "category": "vertically placed book",
+      "label": "vertically placed book",
+      "desc": "Black hardcover book with embossed royal crest and 'The Life of DEAN' title",
+      "pos": [
+        3.7765,
+        0.8423,
+        -3.5923
+      ],
+      "size": [
+        0.0279,
+        0.2183,
+        0.1963
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_36"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_25",
+      "category": "vertically placed book",
+      "label": "vertically placed book",
+      "desc": "Black hardcover book with embossed royal crest and 'The Life of DEAN' title",
+      "pos": [
+        3.7781,
+        1.5713,
+        -3.5923
+      ],
+      "size": [
+        0.0279,
+        0.2183,
+        0.1963
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_36"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_26",
+      "category": "vertically placed book",
+      "label": "vertically placed book",
+      "desc": "Green product book with bold black text and 2018 branding",
+      "pos": [
+        0.9571,
+        0.8575,
+        -3.5865
+      ],
+      "size": [
+        0.0234,
+        0.2674,
+        0.1596
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_37"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_27",
+      "category": "vertically placed book",
+      "label": "vertically placed book",
+      "desc": "Green product book with bold black text and 2018 branding",
+      "pos": [
+        1.7923,
+        1.2085,
+        -3.5865
+      ],
+      "size": [
+        0.0234,
+        0.2674,
+        0.1596
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_37"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_28",
+      "category": "vertically placed book",
+      "label": "vertically placed book",
+      "desc": "Green product book with bold black text and 2018 branding",
+      "pos": [
+        3.8483,
+        0.849,
+        -3.5572
+      ],
+      "size": [
+        0.0234,
+        0.2674,
+        0.1596
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_36"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_29",
+      "category": "vertically placed book",
+      "label": "vertically placed book",
+      "desc": "Green product book with bold black text and 2018 branding",
+      "pos": [
+        3.852,
+        1.5667,
+        -3.5865
+      ],
+      "size": [
+        0.0234,
+        0.2674,
+        0.1596
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_36"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_30",
+      "category": "vertically placed book",
+      "label": "vertically placed book",
+      "desc": "A thick yellow hardcover book titled 'SMART BOOK 2018'",
+      "pos": [
+        0.9195,
+        0.8488,
+        -3.608
+      ],
+      "size": [
+        0.04,
+        0.2222,
+        0.1596
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_37"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_31",
+      "category": "vertically placed book",
+      "label": "vertically placed book",
+      "desc": "A thick yellow hardcover book titled 'SMART BOOK 2018'",
+      "pos": [
+        1.7578,
+        1.2068,
+        -3.608
+      ],
+      "size": [
+        0.04,
+        0.2222,
+        0.1596
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_37"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_32",
+      "category": "vertically placed book",
+      "label": "vertically placed book",
+      "desc": "A thick yellow hardcover book titled 'SMART BOOK 2018'",
+      "pos": [
+        1.7149,
+        1.2068,
+        -3.608
+      ],
+      "size": [
+        0.04,
+        0.2222,
+        0.1596
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_37"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_33",
+      "category": "vertically placed book",
+      "label": "vertically placed book",
+      "desc": "A thick yellow hardcover book titled 'SMART BOOK 2018'",
+      "pos": [
+        3.8177,
+        0.8404,
+        -3.608
+      ],
+      "size": [
+        0.04,
+        0.2222,
+        0.1596
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_36"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_34",
+      "category": "vertically placed book",
+      "label": "vertically placed book",
+      "desc": "A thick yellow hardcover book titled 'SMART BOOK 2018'",
+      "pos": [
+        3.8193,
+        1.5694,
+        -3.608
+      ],
+      "size": [
+        0.04,
+        0.2222,
+        0.1596
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_36"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_35",
+      "category": "tall bookshelf",
+      "label": "tall bookshelf",
+      "desc": "A tall dark brown wooden bookshelf with five open shelves",
+      "pos": [
+        2.3811,
+        0.0,
+        -3.5942
+      ],
+      "size": [
+        1.0,
+        2.0,
+        0.4
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_36",
+      "category": "tall bookshelf",
+      "label": "tall bookshelf",
+      "desc": "A tall dark brown wooden bookshelf with five open shelves",
+      "pos": [
+        3.3938,
+        0.0,
+        -3.5942
+      ],
+      "size": [
+        1.0,
+        2.0,
+        0.4
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_37",
+      "category": "tall bookshelf",
+      "label": "tall bookshelf",
+      "desc": "A tall dark brown wooden bookshelf with five open shelves",
+      "pos": [
+        1.3675,
+        0.0,
+        -3.5942
+      ],
+      "size": [
+        1.0,
+        2.0,
+        0.4
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_38",
+      "category": "fruit",
+      "label": "fruit",
+      "desc": "White bowl filled with fresh apricots",
+      "pos": [
+        -2.1455,
+        0.3986,
+        -1.1461
+      ],
+      "size": [
+        0.2536,
+        0.1464,
+        0.2527
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_44"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_39",
+      "category": "bar stool",
+      "label": "bar stool",
+      "desc": "Gray upholstered bar stool with vertical channel tufting and metal legs",
+      "pos": [
+        3.1883,
+        0.0,
+        -2.986
+      ],
+      "size": [
+        0.493,
+        0.9107,
+        0.4647
+      ],
+      "rot": [
+        -0.0,
+        -0.524616,
+        -0.0,
+        0.851339
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_40",
+      "category": "bar stool",
+      "label": "bar stool",
+      "desc": "Gray upholstered bar stool with vertical channel tufting and metal legs",
+      "pos": [
+        3.1883,
+        0.0,
+        -2.0351
+      ],
+      "size": [
+        0.493,
+        0.9107,
+        0.4647
+      ],
+      "rot": [
+        0.0,
+        0.87789,
+        0.0,
+        -0.478862
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_41",
+      "category": "bar stool",
+      "label": "bar stool",
+      "desc": "Gray upholstered bar stool with vertical channel tufting and metal legs",
+      "pos": [
+        1.5649,
+        0.0,
+        -3.0068
+      ],
+      "size": [
+        0.493,
+        0.9107,
+        0.4647
+      ],
+      "rot": [
+        -0.0,
+        0.598503,
+        0.0,
+        0.801121
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_42",
+      "category": "bar stool",
+      "label": "bar stool",
+      "desc": "Gray upholstered bar stool with vertical channel tufting and metal legs",
+      "pos": [
+        1.4705,
+        0.0,
+        -2.0351
+      ],
+      "size": [
+        0.493,
+        0.9107,
+        0.4647
+      ],
+      "rot": [
+        -0.0,
+        0.106045,
+        -0.0,
+        0.994361
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_43",
+      "category": "long table",
+      "label": "long table",
+      "desc": "Dark brown wooden table with X-shaped crossed legs and planked top",
+      "pos": [
+        2.3719,
+        0.0,
+        -2.3989
+      ],
+      "size": [
+        1.8841,
+        0.7287,
+        0.9504
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_44",
+      "category": "coffee table",
+      "label": "coffee table",
+      "desc": "A rectangular wooden coffee table with black metal frame and lower shelf",
+      "pos": [
+        -1.9951,
+        0.0,
+        -0.9369
+      ],
+      "size": [
+        1.5,
+        0.4047,
+        0.8
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_45",
+      "category": "curtain",
+      "label": "curtain",
+      "desc": "A taupe linen tab-top curtain panel with wooden rod and finials",
+      "pos": [
+        -3.8511,
+        0.3101,
+        -2.7878
+      ],
+      "size": [
+        1.4475,
+        1.9194,
+        0.0822
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_46",
+      "category": "curtain",
+      "label": "curtain",
+      "desc": "A taupe linen tab-top curtain panel with wooden rod and finials",
+      "pos": [
+        -2.8138,
+        0.3101,
+        -3.8561
+      ],
+      "size": [
+        1.4475,
+        1.9194,
+        0.0822
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_47",
+      "category": "curtain",
+      "label": "curtain",
+      "desc": "A taupe linen tab-top curtain panel with wooden rod and finials",
+      "pos": [
+        -0.9023,
+        0.3101,
+        -3.855
+      ],
+      "size": [
+        1.4475,
+        1.9194,
+        0.0822
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_48",
+      "category": "curtain",
+      "label": "curtain",
+      "desc": "Dark gray curtain panels with tie-back bands on silver rod",
+      "pos": [
+        -3.8279,
+        0.0528,
+        -0.8636
+      ],
+      "size": [
+        1.8909,
+        2.4129,
+        0.2275
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_49",
+      "category": "globe",
+      "label": "globe",
+      "desc": "Vintage-style decorative globe with sepia-toned map on black wrought iron stand",
+      "pos": [
+        2.3807,
+        0.723,
+        -2.8177
+      ],
+      "size": [
+        0.2652,
+        0.4122,
+        0.2794
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_43"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_50",
+      "category": "guitar",
+      "label": "guitar",
+      "desc": "A brown classical acoustic guitar with nylon strings and round sound hole",
+      "pos": [
+        -1.0837,
+        0.186,
+        -2.3834
+      ],
+      "size": [
+        0.3827,
+        1.0572,
+        0.0934
+      ],
+      "rot": [
+        -0.131231,
+        -0.159516,
+        -0.716953,
+        0.665817
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_64"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_51",
+      "category": "handgun",
+      "label": "handgun",
+      "desc": "A dark gray semi-automatic pistol with textured grip",
+      "pos": [
+        3.0922,
+        1.3155,
+        -3.7385
+      ],
+      "size": [
+        0.2172,
+        0.032,
+        0.1418
+      ],
+      "rot": [
+        0.707107,
+        -0.0,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_36"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_52",
+      "category": "handgun",
+      "label": "handgun",
+      "desc": "A dark gray semi-automatic pistol with textured grip",
+      "pos": [
+        3.3626,
+        1.3155,
+        -3.7385
+      ],
+      "size": [
+        0.2172,
+        0.032,
+        0.1418
+      ],
+      "rot": [
+        0.707107,
+        -0.0,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_36"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_53",
+      "category": "handgun",
+      "label": "handgun",
+      "desc": "A dark gray semi-automatic pistol with textured grip",
+      "pos": [
+        3.6619,
+        1.3155,
+        -3.7385
+      ],
+      "size": [
+        0.2172,
+        0.032,
+        0.1418
+      ],
+      "rot": [
+        0.707107,
+        -0.0,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_36"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_54",
+      "category": "chandelier",
+      "label": "chandelier",
+      "desc": "A minimalist pendant light with gray concrete cone shade and dark cord",
+      "pos": [
+        2.3808,
+        2.8334,
+        -2.4819
+      ],
+      "size": [
+        0.1412,
+        0.9687,
+        0.141
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_55",
+      "category": "chandelier",
+      "label": "chandelier",
+      "desc": "Bronze-finished six-arm chandelier with white fabric shades and ornate scrollwork",
+      "pos": [
+        -1.9742,
+        3.0565,
+        -2.0496
+      ],
+      "size": [
+        1.0393,
+        0.7521,
+        1.0101
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_56",
+      "category": "military box",
+      "label": "military box",
+      "desc": "Olive green metal ammunition box with hinged lid and side handle",
+      "pos": [
+        3.1261,
+        0.4894,
+        -3.5802
+      ],
+      "size": [
+        0.2814,
+        0.1492,
+        0.1202
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_36"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_57",
+      "category": "military box",
+      "label": "military box",
+      "desc": "Open olive green military ammo box filled with rifle cartridges",
+      "pos": [
+        3.1031,
+        1.5706,
+        -3.5825
+      ],
+      "size": [
+        0.2814,
+        0.1428,
+        0.2272
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_36"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_58",
+      "category": "military box",
+      "label": "military box",
+      "desc": "Open olive green military ammo box filled with rifle cartridges",
+      "pos": [
+        3.4177,
+        1.5706,
+        -3.5825
+      ],
+      "size": [
+        0.2814,
+        0.1428,
+        0.2272
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_36"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_59",
+      "category": "military box",
+      "label": "military box",
+      "desc": "Open olive green military ammo box filled with rifle cartridges",
+      "pos": [
+        1.2056,
+        1.5706,
+        -3.6265
+      ],
+      "size": [
+        0.2814,
+        0.1428,
+        0.2272
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_37"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_60",
+      "category": "heavy machine gun",
+      "label": "heavy machine gun",
+      "desc": "Dark gray heavy machine gun with long barrel and tactical rail system",
+      "pos": [
+        3.0754,
+        2.0349,
+        -3.5898
+      ],
+      "size": [
+        1.485,
+        0.1828,
+        0.2527
+      ],
+      "rot": [
+        0.707107,
+        -0.0,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_36"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_61",
+      "category": "map",
+      "label": "map",
+      "desc": "A white paper map with sketched illustrations and markings",
+      "pos": [
+        0.9967,
+        2.1501,
+        -3.8563
+      ],
+      "size": [
+        0.5742,
+        0.3817,
+        0.0432
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_62",
+      "category": "photograph",
+      "label": "photograph",
+      "desc": "A monochrome photograph showing silhouettes of twin towers",
+      "pos": [
+        1.5655,
+        2.1302,
+        -3.8624
+      ],
+      "size": [
+        0.3022,
+        0.3679,
+        0.0718
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_63",
+      "category": "shotgun",
+      "label": "shotgun",
+      "desc": "A pump-action shotgun with brown wooden stock and dark gray metal barrel",
+      "pos": [
+        1.1315,
+        0.525,
+        -3.3246
+      ],
+      "size": [
+        1.0899,
+        0.0472,
+        0.2107
+      ],
+      "rot": [
+        0.502606,
+        0.473463,
+        0.391057,
+        0.608518
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_64",
+      "category": "multi person sofa",
+      "label": "multi person sofa",
+      "desc": "A dark brown three-seater sofa with rolled arms and tapered legs",
+      "pos": [
+        -1.9721,
+        0.0,
+        -2.4215
+      ],
+      "size": [
+        2.3561,
+        1.0523,
+        0.9177
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_65",
+      "category": "single sofa chair",
+      "label": "single sofa chair",
+      "desc": "A dark brown leather armchair with rolled arms and wooden legs",
+      "pos": [
+        -0.117,
+        0.0,
+        -1.4178
+      ],
+      "size": [
+        1.0195,
+        1.0347,
+        0.973
+      ],
+      "rot": [
+        -0.0,
+        -0.382683,
+        -0.0,
+        0.92388
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_66",
+      "category": "gunpowder canister",
+      "label": "gunpowder canister",
+      "desc": "Dark gray cylindrical gunpowder canister with red band and F220 label",
+      "pos": [
+        3.0284,
+        0.8508,
+        -3.5843
+      ],
+      "size": [
+        0.0831,
+        0.1343,
+        0.0831
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_36"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_67",
+      "category": "spray can",
+      "label": "spray can",
+      "desc": "Gray aerosol spray can with red and blue VM logo and '20' marking",
+      "pos": [
+        3.1391,
+        0.8508,
+        -3.5801
+      ],
+      "size": [
+        0.065,
+        0.1627,
+        0.065
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_36"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_68",
+      "category": "gunpowder canister",
+      "label": "gunpowder canister",
+      "desc": "Vintage red metal gunpowder canister with NWR 1994 label and screw cap",
+      "pos": [
+        3.7897,
+        1.2109,
+        -3.5567
+      ],
+      "size": [
+        0.1462,
+        0.1996,
+        0.0663
+      ],
+      "rot": [
+        -0.0,
+        0.710671,
+        0.0,
+        0.703524
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_36"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_69",
+      "category": "gunpowder canister",
+      "label": "gunpowder canister",
+      "desc": "Vintage red metal gunpowder canister with NWR 1994 label and screw cap",
+      "pos": [
+        1.4614,
+        1.5706,
+        -3.684
+      ],
+      "size": [
+        0.1462,
+        0.1996,
+        0.0663
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_37"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_70",
+      "category": "gunpowder canister",
+      "label": "gunpowder canister",
+      "desc": "Vintage red metal gunpowder canister with NWR 1994 label and screw cap",
+      "pos": [
+        1.7202,
+        1.5706,
+        -3.5692
+      ],
+      "size": [
+        0.1462,
+        0.1996,
+        0.0663
+      ],
+      "rot": [
+        -0.0,
+        -0.398395,
+        -0.0,
+        0.917214
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_37"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_71",
+      "category": "bullet packaging box",
+      "label": "bullet packaging box",
+      "desc": "Gray tray holding multiple rows of brass-colored cylindrical bullets",
+      "pos": [
+        3.0491,
+        1.2109,
+        -3.5677
+      ],
+      "size": [
+        0.1218,
+        0.0315,
+        0.0528
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_36"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_72",
+      "category": "bullet packaging box",
+      "label": "bullet packaging box",
+      "desc": "Vintage shotgun shell box with red bird graphics and blue base",
+      "pos": [
+        0.9668,
+        1.5706,
+        -3.5504
+      ],
+      "size": [
+        0.1,
+        0.1586,
+        0.0764
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_37"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_73",
+      "category": "bullet packaging box",
+      "label": "bullet packaging box",
+      "desc": "Vintage gray cardboard shotgun shell box with red text and blue band",
+      "pos": [
+        3.763,
+        0.4894,
+        -3.5543
+      ],
+      "size": [
+        0.1,
+        0.0953,
+        0.0699
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_36"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_74",
+      "category": "bullet packaging box",
+      "label": "bullet packaging box",
+      "desc": "Gray plastic ammunition box with red and tan shotgun shell cartridges",
+      "pos": [
+        3.7348,
+        0.1318,
+        -3.5953
+      ],
+      "size": [
+        0.229,
+        0.0673,
+        0.1156
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_36"
+      },
+      "editable": true
+    }
+  ],
+  "scene_complexity": "S3_dense"
+}

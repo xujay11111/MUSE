@@ -1,0 +1,1091 @@
+{
+  "room_type": "bedroom",
+  "room_id": "imaginarium_children_room_01",
+  "layout_mode": "single_room",
+  "source": "imaginarium",
+  "room_envelope": {
+    "bounds_bottom": [
+      [
+        -3.9926,
+        0.0,
+        2.5061
+      ],
+      [
+        2.3307,
+        0.0,
+        2.5061
+      ],
+      [
+        2.3307,
+        0.0,
+        -3.9
+      ],
+      [
+        -3.9926,
+        0.0,
+        -3.9
+      ]
+    ],
+    "bounds_top": [
+      [
+        -3.9926,
+        3.95,
+        2.5061
+      ],
+      [
+        2.3307,
+        3.95,
+        2.5061
+      ],
+      [
+        2.3307,
+        3.95,
+        -3.9
+      ],
+      [
+        -3.9926,
+        3.95,
+        -3.9
+      ]
+    ]
+  },
+  "floor": {
+    "id": "floor",
+    "polygon": [
+      [
+        -3.9926,
+        0.0,
+        2.5061
+      ],
+      [
+        2.3307,
+        0.0,
+        2.5061
+      ],
+      [
+        2.3307,
+        0.0,
+        -3.9
+      ],
+      [
+        -3.9926,
+        0.0,
+        -3.9
+      ]
+    ]
+  },
+  "walls": [
+    {
+      "id": "imaginarium_children_room_01_north",
+      "room_id": "imaginarium_children_room_01",
+      "direction": "north",
+      "segment": [
+        [
+          -3.9926,
+          2.5061
+        ],
+        [
+          2.3307,
+          2.5061
+        ]
+      ],
+      "polygon": [
+        [
+          -3.9926,
+          0.0,
+          2.5061
+        ],
+        [
+          -3.9926,
+          3.95,
+          2.5061
+        ],
+        [
+          2.3307,
+          3.95,
+          2.5061
+        ],
+        [
+          2.3307,
+          0.0,
+          2.5061
+        ]
+      ],
+      "width": 6.3233,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_children_room_01_east",
+      "room_id": "imaginarium_children_room_01",
+      "direction": "east",
+      "segment": [
+        [
+          2.3307,
+          2.5061
+        ],
+        [
+          2.3307,
+          -3.9
+        ]
+      ],
+      "polygon": [
+        [
+          2.3307,
+          0.0,
+          2.5061
+        ],
+        [
+          2.3307,
+          3.95,
+          2.5061
+        ],
+        [
+          2.3307,
+          3.95,
+          -3.9
+        ],
+        [
+          2.3307,
+          0.0,
+          -3.9
+        ]
+      ],
+      "width": 6.4061,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_children_room_01_south",
+      "room_id": "imaginarium_children_room_01",
+      "direction": "south",
+      "segment": [
+        [
+          2.3307,
+          -3.9
+        ],
+        [
+          -3.9926,
+          -3.9
+        ]
+      ],
+      "polygon": [
+        [
+          2.3307,
+          0.0,
+          -3.9
+        ],
+        [
+          2.3307,
+          3.95,
+          -3.9
+        ],
+        [
+          -3.9926,
+          3.95,
+          -3.9
+        ],
+        [
+          -3.9926,
+          0.0,
+          -3.9
+        ]
+      ],
+      "width": 6.3233,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        -1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_children_room_01_west",
+      "room_id": "imaginarium_children_room_01",
+      "direction": "west",
+      "segment": [
+        [
+          -3.9926,
+          -3.9
+        ],
+        [
+          -3.9926,
+          2.5061
+        ]
+      ],
+      "polygon": [
+        [
+          -3.9926,
+          0.0,
+          -3.9
+        ],
+        [
+          -3.9926,
+          3.95,
+          -3.9
+        ],
+        [
+          -3.9926,
+          3.95,
+          2.5061
+        ],
+        [
+          -3.9926,
+          0.0,
+          2.5061
+        ]
+      ],
+      "width": 6.4061,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        -1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    }
+  ],
+  "objects": [
+    {
+      "uid": "obj_1",
+      "category": "mirror",
+      "label": "mirror",
+      "desc": "Round wall mirror with natural wood frame and white inner rim",
+      "pos": [
+        -0.1315,
+        1.0934,
+        -3.8524
+      ],
+      "size": [
+        1.0562,
+        1.0562,
+        0.044
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_2",
+      "category": "desktop table lamp",
+      "label": "desktop table lamp",
+      "desc": "Modern table lamp with natural wood base and tapered beige linen shade",
+      "pos": [
+        -0.6091,
+        0.6533,
+        -3.3051
+      ],
+      "size": [
+        0.3072,
+        0.6422,
+        0.3066
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_27"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_3",
+      "category": "magazine",
+      "label": "magazine",
+      "desc": "Stack of white glossy magazines with interior design cover photo",
+      "pos": [
+        0.2015,
+        0.6533,
+        -3.306
+      ],
+      "size": [
+        0.2502,
+        0.0386,
+        0.3238
+      ],
+      "rot": [
+        -0.0,
+        -0.453463,
+        -0.0,
+        0.891275
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_27"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_4",
+      "category": "wall mounted lamp holder",
+      "label": "wall mounted lamp holder",
+      "desc": "Four suspended white frosted glass globe pendants with adjustable brass rods",
+      "pos": [
+        -1.3632,
+        2.3687,
+        -1.3953
+      ],
+      "size": [
+        1.6156,
+        1.4252,
+        0.2943
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        -0.0,
+        -0.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_5",
+      "category": "desktop pen holder",
+      "label": "desktop pen holder",
+      "desc": "A gray rectangular pen holder with embossed circular logo",
+      "pos": [
+        -0.2269,
+        0.6533,
+        -3.4527
+      ],
+      "size": [
+        0.0884,
+        0.2016,
+        0.0989
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_27"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_6",
+      "category": "packaging box",
+      "label": "packaging box",
+      "desc": "Red Christmas lights packaging box with colorful bulb illustrations",
+      "pos": [
+        -3.5657,
+        2.0275,
+        -0.7981
+      ],
+      "size": [
+        0.4818,
+        0.072,
+        0.3026
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_26"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_7",
+      "category": "children toy",
+      "label": "children toy",
+      "desc": "A traditional wooden nutcracker soldier with red coat, pink face, and tall black hat",
+      "pos": [
+        -3.6245,
+        0.9498,
+        -0.9471
+      ],
+      "size": [
+        0.1443,
+        0.4658,
+        0.18
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_26"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_8",
+      "category": "children toy",
+      "label": "children toy",
+      "desc": "A whimsical elf figurine with floppy red hat, green tunic, and curled-toe boots holding a lantern",
+      "pos": [
+        -3.5658,
+        0.9498,
+        -0.6728
+      ],
+      "size": [
+        0.2128,
+        0.5224,
+        0.1767
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_26"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_9",
+      "category": "gift box",
+      "label": "gift box",
+      "desc": "Red chevron patterned gift box with white satin ribbon bow",
+      "pos": [
+        -3.6891,
+        2.0275,
+        -1.4251
+      ],
+      "size": [
+        0.7027,
+        0.3357,
+        0.447
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_26"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_10",
+      "category": "gift box",
+      "label": "gift box",
+      "desc": "Beige gift box with candy cane pattern and pink striped bow",
+      "pos": [
+        -3.6022,
+        1.5739,
+        -0.914
+      ],
+      "size": [
+        0.2903,
+        0.3568,
+        0.2892
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_26"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_11",
+      "category": "gift box",
+      "label": "gift box",
+      "desc": "Green-lidded gift box with Christmas tree pattern and coral ribbon bow",
+      "pos": [
+        -3.4914,
+        0.64,
+        -0.1876
+      ],
+      "size": [
+        0.1754,
+        0.2752,
+        0.1796
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_26"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_12",
+      "category": "gift box",
+      "label": "gift box",
+      "desc": "Round red gift box with green plaid pattern and satin bow",
+      "pos": [
+        -3.5222,
+        2.0275,
+        -0.3124
+      ],
+      "size": [
+        0.472,
+        0.2769,
+        0.4709
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_26"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_13",
+      "category": "children toy",
+      "label": "children toy",
+      "desc": "A ceramic Santa Claus figurine in coral-pink suit holding a blue gift box",
+      "pos": [
+        -3.6163,
+        1.5739,
+        -0.5561
+      ],
+      "size": [
+        0.1406,
+        0.268,
+        0.1398
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_26"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_14",
+      "category": "children toy",
+      "label": "children toy",
+      "desc": "A white snowman toy with gray hat, green striped scarf, orange earmuffs and candy cane",
+      "pos": [
+        -3.7076,
+        1.5739,
+        -0.3366
+      ],
+      "size": [
+        0.1285,
+        0.269,
+        0.1286
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_26"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_15",
+      "category": "children easel",
+      "label": "children easel",
+      "desc": "A wooden children's easel with dual paper sheets, paint tray, and colorful artwork",
+      "pos": [
+        -3.0355,
+        0.0,
+        0.566
+      ],
+      "size": [
+        0.607,
+        1.2807,
+        0.7581
+      ],
+      "rot": [
+        -0.0,
+        0.538459,
+        0.0,
+        0.842652
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_16",
+      "category": "children toy",
+      "label": "children toy",
+      "desc": "A white and natural wood rocking horse toy with curved runners",
+      "pos": [
+        -2.9139,
+        0.0,
+        -0.4891
+      ],
+      "size": [
+        0.8175,
+        0.6026,
+        0.3728
+      ],
+      "rot": [
+        -0.0,
+        0.87562,
+        0.0,
+        0.483
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_17",
+      "category": "children toy",
+      "label": "children toy",
+      "desc": "Natural wooden building blocks in geometric shapes with arched and stepped designs",
+      "pos": [
+        -2.1619,
+        0.01,
+        -0.7069
+      ],
+      "size": [
+        0.2428,
+        0.1742,
+        0.2125
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_24"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_18",
+      "category": "children toy",
+      "label": "children toy",
+      "desc": "Natural wood building blocks in various geometric shapes stacked together",
+      "pos": [
+        -1.8125,
+        0.0,
+        -0.0926
+      ],
+      "size": [
+        0.2245,
+        0.2421,
+        0.2174
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_19",
+      "category": "children toy",
+      "label": "children toy",
+      "desc": "Rainbow colored wooden xylophone with seven pastel bars",
+      "pos": [
+        -0.8506,
+        0.01,
+        -1.8702
+      ],
+      "size": [
+        0.2881,
+        0.0132,
+        0.0783
+      ],
+      "rot": [
+        -0.0,
+        0.375821,
+        0.0,
+        0.926692
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_24"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_20",
+      "category": "toy car",
+      "label": "toy car",
+      "desc": "Wooden toy car with natural finish, grey wheels, and orange translucent driver figure",
+      "pos": [
+        -0.5334,
+        0.0134,
+        -0.5909
+      ],
+      "size": [
+        0.2583,
+        0.1281,
+        0.0995
+      ],
+      "rot": [
+        -0.0,
+        0.342198,
+        0.0,
+        0.939628
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_24"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_21",
+      "category": "children toy",
+      "label": "children toy",
+      "desc": "Black slot car racing track with curved sections and red-white barriers",
+      "pos": [
+        -1.066,
+        0.0098,
+        -1.0772
+      ],
+      "size": [
+        1.1939,
+        0.0401,
+        1.0864
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_24"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_22",
+      "category": "children toy",
+      "label": "children toy",
+      "desc": "Natural wood building blocks stacked in creative arrangement",
+      "pos": [
+        -1.2717,
+        0.0134,
+        -0.3695
+      ],
+      "size": [
+        0.2444,
+        0.1601,
+        0.035
+      ],
+      "rot": [
+        -0.0,
+        -0.432235,
+        -0.0,
+        0.901761
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_24"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_23",
+      "category": "toy car",
+      "label": "toy car",
+      "desc": "A natural wood toy car with visible grain texture and wire steering wheel",
+      "pos": [
+        -0.3977,
+        0.01,
+        -1.6524
+      ],
+      "size": [
+        0.2307,
+        0.0964,
+        0.1001
+      ],
+      "rot": [
+        -0.0,
+        -0.492005,
+        0.0,
+        0.870592
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_24"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_24",
+      "category": "carpet",
+      "label": "carpet",
+      "desc": "Modern geometric patchwork carpet in muted gray, teal, pink, and olive tones",
+      "pos": [
+        -1.1916,
+        0.0,
+        -1.2268
+      ],
+      "size": [
+        2.4,
+        0.01,
+        1.7
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_25",
+      "category": "bunk bed",
+      "label": "bunk bed",
+      "desc": "Blue bunk bed with integrated staircase, safety railings, and gray bedding",
+      "pos": [
+        -2.4646,
+        0.0,
+        -2.4954
+      ],
+      "size": [
+        2.7021,
+        2.233,
+        2.5835
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_26",
+      "category": "storage locker",
+      "label": "storage locker",
+      "desc": "A tall gray modular storage cabinet with asymmetrical compartments and small drawers",
+      "pos": [
+        -3.6002,
+        0.0,
+        -0.8728
+      ],
+      "size": [
+        1.7009,
+        2.0275,
+        0.549
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_27",
+      "category": "tv cabinet",
+      "label": "tv cabinet",
+      "desc": "A light gray wooden TV cabinet with two open shelves and two drawers with round knobs on tapered legs",
+      "pos": [
+        -0.1387,
+        0.0,
+        -3.3711
+      ],
+      "size": [
+        1.4946,
+        0.6533,
+        0.6063
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_28",
+      "category": "bookshelf",
+      "label": "bookshelf",
+      "desc": "A compact gray rounded bookshelf with retro TV-shaped frame and colorful books",
+      "pos": [
+        -0.0,
+        0.0,
+        0.3287
+      ],
+      "size": [
+        0.5647,
+        0.3898,
+        0.2818
+      ],
+      "rot": [
+        -0.0,
+        0.317592,
+        0.0,
+        0.948228
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_29",
+      "category": "single sofa chair",
+      "label": "single sofa chair",
+      "desc": "A beige woven bean bag chair with mustard yellow cushion",
+      "pos": [
+        -1.4428,
+        0.0,
+        1.3669
+      ],
+      "size": [
+        0.9082,
+        0.7409,
+        1.0373
+      ],
+      "rot": [
+        -0.0,
+        0.940018,
+        0.0,
+        0.341124
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_30",
+      "category": "beach ball",
+      "label": "beach ball",
+      "desc": "A blue and gray striped beach ball with vertical panels",
+      "pos": [
+        -3.503,
+        0.0462,
+        -1.3934
+      ],
+      "size": [
+        0.4385,
+        0.4553,
+        0.4385
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_26"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_31",
+      "category": "children tent",
+      "label": "children tent",
+      "desc": "Blue teepee tent with white tree pattern and wooden poles",
+      "pos": [
+        1.0945,
+        0.0,
+        -1.7016
+      ],
+      "size": [
+        1.1023,
+        1.6005,
+        1.1217
+      ],
+      "rot": [
+        -0.0,
+        -0.396259,
+        -0.0,
+        0.918139
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    }
+  ],
+  "scene_complexity": "S2_medium"
+}

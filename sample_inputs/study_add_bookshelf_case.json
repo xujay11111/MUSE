@@ -1,0 +1,96 @@
+{
+  "case_name": "study_add_bookshelf",
+  "prompt": "Create a study with one desk, one office chair, and one bookshelf.",
+  "run_mode": "single_room",
+  "initial_scene": {
+    "room_type": "studyroom",
+    "room_envelope": {
+      "bounds_bottom": [
+        [
+          -2.6,
+          0.0,
+          2.2
+        ],
+        [
+          2.6,
+          0.0,
+          2.2
+        ],
+        [
+          2.6,
+          0.0,
+          -2.2
+        ],
+        [
+          -2.6,
+          0.0,
+          -2.2
+        ]
+      ],
+      "bounds_top": [
+        [
+          -2.6,
+          2.8,
+          2.2
+        ],
+        [
+          2.6,
+          2.8,
+          2.2
+        ],
+        [
+          2.6,
+          2.8,
+          -2.2
+        ],
+        [
+          -2.6,
+          2.8,
+          -2.2
+        ]
+      ]
+    },
+    "objects": [
+      {
+        "uid": "desk_1",
+        "desc": "writing desk",
+        "size": [
+          1.4,
+          0.75,
+          0.7
+        ],
+        "pos": [
+          0.0,
+          0.0,
+          -0.55
+        ],
+        "rot": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      {
+        "uid": "chair_1",
+        "desc": "office chair",
+        "size": [
+          0.6,
+          1.0,
+          0.6
+        ],
+        "pos": [
+          0.0,
+          0.0,
+          -1.05
+        ],
+        "rot": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      }
+    ]
+  }
+}

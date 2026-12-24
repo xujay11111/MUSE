@@ -1,0 +1,1304 @@
+{
+  "room_type": "dining_room",
+  "room_id": "imaginarium_diningroom_07",
+  "layout_mode": "single_room",
+  "source": "imaginarium",
+  "room_envelope": {
+    "bounds_bottom": [
+      [
+        -2.599,
+        0.0,
+        0.0014
+      ],
+      [
+        1.0606,
+        0.0,
+        0.0014
+      ],
+      [
+        1.0606,
+        0.0,
+        -3.766
+      ],
+      [
+        -2.599,
+        0.0,
+        -3.766
+      ]
+    ],
+    "bounds_top": [
+      [
+        -2.599,
+        4.0,
+        0.0014
+      ],
+      [
+        1.0606,
+        4.0,
+        0.0014
+      ],
+      [
+        1.0606,
+        4.0,
+        -3.766
+      ],
+      [
+        -2.599,
+        4.0,
+        -3.766
+      ]
+    ]
+  },
+  "floor": {
+    "id": "floor",
+    "polygon": [
+      [
+        -2.599,
+        0.0,
+        0.0014
+      ],
+      [
+        1.0606,
+        0.0,
+        0.0014
+      ],
+      [
+        1.0606,
+        0.0,
+        -3.766
+      ],
+      [
+        -2.599,
+        0.0,
+        -3.766
+      ]
+    ]
+  },
+  "walls": [
+    {
+      "id": "imaginarium_diningroom_07_north",
+      "room_id": "imaginarium_diningroom_07",
+      "direction": "north",
+      "segment": [
+        [
+          -2.599,
+          0.0014
+        ],
+        [
+          1.0606,
+          0.0014
+        ]
+      ],
+      "polygon": [
+        [
+          -2.599,
+          0.0,
+          0.0014
+        ],
+        [
+          -2.599,
+          4.0,
+          0.0014
+        ],
+        [
+          1.0606,
+          4.0,
+          0.0014
+        ],
+        [
+          1.0606,
+          0.0,
+          0.0014
+        ]
+      ],
+      "width": 3.6595,
+      "height": 4.0,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_diningroom_07_east",
+      "room_id": "imaginarium_diningroom_07",
+      "direction": "east",
+      "segment": [
+        [
+          1.0606,
+          0.0014
+        ],
+        [
+          1.0606,
+          -3.766
+        ]
+      ],
+      "polygon": [
+        [
+          1.0606,
+          0.0,
+          0.0014
+        ],
+        [
+          1.0606,
+          4.0,
+          0.0014
+        ],
+        [
+          1.0606,
+          4.0,
+          -3.766
+        ],
+        [
+          1.0606,
+          0.0,
+          -3.766
+        ]
+      ],
+      "width": 3.7674,
+      "height": 4.0,
+      "thickness": 0.08,
+      "outward_normal": [
+        1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_diningroom_07_south",
+      "room_id": "imaginarium_diningroom_07",
+      "direction": "south",
+      "segment": [
+        [
+          1.0606,
+          -3.766
+        ],
+        [
+          -2.599,
+          -3.766
+        ]
+      ],
+      "polygon": [
+        [
+          1.0606,
+          0.0,
+          -3.766
+        ],
+        [
+          1.0606,
+          4.0,
+          -3.766
+        ],
+        [
+          -2.599,
+          4.0,
+          -3.766
+        ],
+        [
+          -2.599,
+          0.0,
+          -3.766
+        ]
+      ],
+      "width": 3.6595,
+      "height": 4.0,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        -1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_diningroom_07_west",
+      "room_id": "imaginarium_diningroom_07",
+      "direction": "west",
+      "segment": [
+        [
+          -2.599,
+          -3.766
+        ],
+        [
+          -2.599,
+          0.0014
+        ]
+      ],
+      "polygon": [
+        [
+          -2.599,
+          0.0,
+          -3.766
+        ],
+        [
+          -2.599,
+          4.0,
+          -3.766
+        ],
+        [
+          -2.599,
+          4.0,
+          0.0014
+        ],
+        [
+          -2.599,
+          0.0,
+          0.0014
+        ]
+      ],
+      "width": 3.7674,
+      "height": 4.0,
+      "thickness": 0.08,
+      "outward_normal": [
+        -1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    }
+  ],
+  "objects": [
+    {
+      "uid": "obj_1",
+      "category": "chandelier",
+      "label": "chandelier",
+      "desc": "Gold-toned chandelier with six arms and white pleated fabric shades",
+      "pos": [
+        -0.7823,
+        2.1974,
+        -1.7649
+      ],
+      "size": [
+        0.4198,
+        0.5244,
+        0.3828
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_2",
+      "category": "fruit",
+      "label": "fruit",
+      "desc": "A green avocado with textured pebbled skin",
+      "pos": [
+        -0.8893,
+        0.8124,
+        -1.0711
+      ],
+      "size": [
+        0.0754,
+        0.0613,
+        0.0601
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_38"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_3",
+      "category": "fruit",
+      "label": "fruit",
+      "desc": "A round pomegranate with reddish-pink textured skin and brown stem",
+      "pos": [
+        -0.9331,
+        0.8124,
+        -1.174
+      ],
+      "size": [
+        0.1143,
+        0.115,
+        0.1154
+      ],
+      "rot": [
+        -2e-06,
+        0.0,
+        1e-06,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_38"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_4",
+      "category": "book",
+      "label": "book",
+      "desc": "A finance book with gray and white cover featuring road landscape imagery",
+      "pos": [
+        0.6989,
+        0.8246,
+        -0.7439
+      ],
+      "size": [
+        0.1958,
+        0.0256,
+        0.2979
+      ],
+      "rot": [
+        -0.000231,
+        -0.096213,
+        0.001546,
+        0.99536
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_37"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_5",
+      "category": "book",
+      "label": "book",
+      "desc": "A white modern architecture book with minimalist geometric cover design",
+      "pos": [
+        0.7225,
+        0.7996,
+        -0.7557
+      ],
+      "size": [
+        0.2103,
+        0.0253,
+        0.3012
+      ],
+      "rot": [
+        1e-06,
+        -0.096213,
+        0.0,
+        0.995361
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_37"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_6",
+      "category": "water cup",
+      "label": "water cup",
+      "desc": "A matte dark gray ceramic mug with black coffee and foam",
+      "pos": [
+        -1.0022,
+        0.8132,
+        -1.4239
+      ],
+      "size": [
+        0.081,
+        0.0978,
+        0.1072
+      ],
+      "rot": [
+        0.0,
+        0.868831,
+        0.0,
+        -0.495108
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_38"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_7",
+      "category": "water cup",
+      "label": "water cup",
+      "desc": "A matte dark gray ceramic mug with black coffee and foam",
+      "pos": [
+        -0.5098,
+        0.8132,
+        -0.898
+      ],
+      "size": [
+        0.081,
+        0.0978,
+        0.1072
+      ],
+      "rot": [
+        -0.0,
+        -0.160654,
+        0.0,
+        0.987011
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_38"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_8",
+      "category": "small potted plant",
+      "label": "small potted plant",
+      "desc": "White ceramic vase with golden autumn maple leaves on branches",
+      "pos": [
+        0.8412,
+        0.797,
+        -0.9484
+      ],
+      "size": [
+        0.2157,
+        0.3206,
+        0.1465
+      ],
+      "rot": [
+        1e-06,
+        -0.707107,
+        1e-06,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_37"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_9",
+      "category": "wall mounted picture frame",
+      "label": "wall mounted picture frame",
+      "desc": "Rose gold metal frame displaying delicate pink pressed flower artwork",
+      "pos": [
+        0.8509,
+        0.7996,
+        -0.5429
+      ],
+      "size": [
+        0.1147,
+        0.1477,
+        0.1003
+      ],
+      "rot": [
+        1e-06,
+        -0.311953,
+        0.0,
+        0.950098
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_37"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_10",
+      "category": "small potted plant",
+      "label": "small potted plant",
+      "desc": "Cream calla lilies in a clear glass cylinder vase with green stems",
+      "pos": [
+        -0.6527,
+        0.8124,
+        -1.4553
+      ],
+      "size": [
+        0.1845,
+        0.432,
+        0.181
+      ],
+      "rot": [
+        -3e-06,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_38"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_11",
+      "category": "kitchen cabinet",
+      "label": "kitchen cabinet",
+      "desc": "Two-drawer kitchen cabinet with light wood front panels and gray concrete countertop",
+      "pos": [
+        -1.1777,
+        0.0,
+        -3.4468
+      ],
+      "size": [
+        0.6,
+        0.85,
+        0.6
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_12",
+      "category": "microwave oven",
+      "label": "microwave oven",
+      "desc": "A white compact microwave oven with two round control dials",
+      "pos": [
+        0.3957,
+        0.8976,
+        -3.559
+      ],
+      "size": [
+        0.4993,
+        0.2598,
+        0.2534
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_39"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_13",
+      "category": "kitchen utensil",
+      "label": "kitchen utensil",
+      "desc": "A wooden pepper mill with white ceramic top and tapered body",
+      "pos": [
+        -0.9869,
+        0.85,
+        -3.6653
+      ],
+      "size": [
+        0.0429,
+        0.169,
+        0.0429
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_11"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_14",
+      "category": "kitchen utensil",
+      "label": "kitchen utensil",
+      "desc": "A wooden pepper mill with dark gray cap and tapered body",
+      "pos": [
+        -0.9251,
+        0.85,
+        -3.6722
+      ],
+      "size": [
+        0.0429,
+        0.169,
+        0.0429
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_11"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_15",
+      "category": "small potted plant",
+      "label": "small potted plant",
+      "desc": "Green succulent in white textured ceramic pot",
+      "pos": [
+        0.28,
+        1.1575,
+        -3.5696
+      ],
+      "size": [
+        0.2294,
+        0.2241,
+        0.1774
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_39"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_16",
+      "category": "kettle",
+      "label": "kettle",
+      "desc": "A smooth white ceramic pitcher with rounded body and curved handle",
+      "pos": [
+        -0.3423,
+        0.8124,
+        -1.1527
+      ],
+      "size": [
+        0.1981,
+        0.2271,
+        0.1694
+      ],
+      "rot": [
+        -0.0,
+        0.783556,
+        -0.0,
+        0.621321
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_38"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_17",
+      "category": "wall mounted picture frame",
+      "label": "wall mounted picture frame",
+      "desc": "A wooden picture frame with black and white coastal cityscape photograph",
+      "pos": [
+        0.2347,
+        1.343,
+        -3.743
+      ],
+      "size": [
+        1.0545,
+        0.7704,
+        0.0461
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_18",
+      "category": "electric kitchen mixer",
+      "label": "electric kitchen mixer",
+      "desc": "A red stand mixer with white control buttons and stainless steel bowl",
+      "pos": [
+        -1.1467,
+        0.8317,
+        -3.5916
+      ],
+      "size": [
+        0.1855,
+        0.3185,
+        0.32
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_11"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_19",
+      "category": "carpet",
+      "label": "carpet",
+      "desc": "Modern geometric patchwork carpet in muted gray, teal, pink, and olive tones",
+      "pos": [
+        -0.5842,
+        0.0,
+        -1.6537
+      ],
+      "size": [
+        3.1295,
+        0.013,
+        2.2167
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_20",
+      "category": "trash bin",
+      "label": "trash bin",
+      "desc": "A beige plastic rectangular trash bin with foot pedal and mounting hooks",
+      "pos": [
+        -1.2808,
+        0.0,
+        -3.0171
+      ],
+      "size": [
+        0.3852,
+        0.5727,
+        0.3194
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_21",
+      "category": "power strip",
+      "label": "power strip",
+      "desc": "A white rectangular wall outlet plate with two standard three-prong sockets",
+      "pos": [
+        -0.771,
+        1.0194,
+        -3.7654
+      ],
+      "size": [
+        0.1029,
+        0.1521,
+        0.01
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_22",
+      "category": "snack",
+      "label": "snack",
+      "desc": "Brown paper coffee bag with gray label reading 'Coffee Pod Hot Chocolate'",
+      "pos": [
+        -0.3107,
+        0.8124,
+        -1.4661
+      ],
+      "size": [
+        0.2361,
+        0.347,
+        0.1095
+      ],
+      "rot": [
+        -1e-06,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_38"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_23",
+      "category": "wine glass",
+      "label": "wine glass",
+      "desc": "A dark gray matte wine glass with round base",
+      "pos": [
+        0.2684,
+        0.8917,
+        -3.258
+      ],
+      "size": [
+        0.0667,
+        0.1485,
+        0.0667
+      ],
+      "rot": [
+        -1e-06,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_39"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_24",
+      "category": "wooden venetian blind",
+      "label": "wooden venetian blind",
+      "desc": "Beige horizontal wooden venetian blind with pull cords",
+      "pos": [
+        0.915,
+        0.0189,
+        -1.9608
+      ],
+      "size": [
+        1.5776,
+        1.7437,
+        0.0936
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_25",
+      "category": "wooden venetian blind",
+      "label": "wooden venetian blind",
+      "desc": "Beige horizontal wooden venetian blind with pull cords",
+      "pos": [
+        0.915,
+        0.7288,
+        -1.9608
+      ],
+      "size": [
+        1.5776,
+        1.7437,
+        0.0936
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_26",
+      "category": "bar stool",
+      "label": "bar stool",
+      "desc": "Gray upholstered bar stool with vertical channel tufting and metal legs",
+      "pos": [
+        0.2554,
+        0.0,
+        -1.6265
+      ],
+      "size": [
+        0.493,
+        0.9107,
+        0.4647
+      ],
+      "rot": [
+        -0.0,
+        -0.558994,
+        -0.0,
+        0.829171
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_27",
+      "category": "bar stool",
+      "label": "bar stool",
+      "desc": "Gray upholstered bar stool with vertical channel tufting and metal legs",
+      "pos": [
+        -0.4585,
+        0.0,
+        -0.8136
+      ],
+      "size": [
+        0.493,
+        0.9107,
+        0.4647
+      ],
+      "rot": [
+        0.0,
+        0.990027,
+        0.0,
+        -0.140877
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_28",
+      "category": "bar stool",
+      "label": "bar stool",
+      "desc": "Gray upholstered bar stool with vertical channel tufting and metal legs",
+      "pos": [
+        -1.3026,
+        0.0,
+        -1.2773
+      ],
+      "size": [
+        0.493,
+        0.9107,
+        0.4647
+      ],
+      "rot": [
+        -0.0,
+        0.777578,
+        0.0,
+        0.628787
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_29",
+      "category": "bar stool",
+      "label": "bar stool",
+      "desc": "Gray upholstered bar stool with vertical channel tufting and metal legs",
+      "pos": [
+        -0.6721,
+        0.0,
+        -2.0329
+      ],
+      "size": [
+        0.493,
+        0.9107,
+        0.4647
+      ],
+      "rot": [
+        -0.0,
+        0.06697,
+        0.0,
+        0.997755
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_30",
+      "category": "vase plant",
+      "label": "vase plant",
+      "desc": "Beige ceramic vase with green eucalyptus branches",
+      "pos": [
+        0.7444,
+        0.8862,
+        -3.3242
+      ],
+      "size": [
+        0.3272,
+        0.4936,
+        0.2152
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_39"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_31",
+      "category": "cutting board",
+      "label": "cutting board",
+      "desc": "Rectangular wooden cutting board with juice groove and rounded edges",
+      "pos": [
+        -0.0926,
+        0.8927,
+        -3.3922
+      ],
+      "size": [
+        0.4694,
+        0.0217,
+        0.2986
+      ],
+      "rot": [
+        -0.0,
+        0.962115,
+        0.0,
+        0.272645
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_39"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_32",
+      "category": "small bowl",
+      "label": "small bowl",
+      "desc": "White ceramic bowl with brown decorative band",
+      "pos": [
+        0.5053,
+        1.1575,
+        -3.5579
+      ],
+      "size": [
+        0.0938,
+        0.0304,
+        0.0933
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_39"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_33",
+      "category": "seasoning bottle or jar",
+      "label": "seasoning bottle or jar",
+      "desc": "Matte black cylindrical pepper mill with wooden top",
+      "pos": [
+        -0.035,
+        0.8927,
+        -3.6377
+      ],
+      "size": [
+        0.0768,
+        0.2113,
+        0.0768
+      ],
+      "rot": [
+        -1e-06,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_39"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_34",
+      "category": "seasoning bottle or jar",
+      "label": "seasoning bottle or jar",
+      "desc": "White ceramic seasoning bottle with wooden cork stopper",
+      "pos": [
+        0.0556,
+        0.8927,
+        -3.6245
+      ],
+      "size": [
+        0.0768,
+        0.2113,
+        0.0768
+      ],
+      "rot": [
+        -1e-06,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_39"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_35",
+      "category": "food bag",
+      "label": "food bag",
+      "desc": "A rolled-top brown paper lunch bag with textured kraft surface",
+      "pos": [
+        -0.5924,
+        0.8124,
+        -1.7025
+      ],
+      "size": [
+        0.2173,
+        0.2205,
+        0.0923
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_38"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_36",
+      "category": "kitchen knife",
+      "label": "kitchen knife",
+      "desc": "A dark-handled kitchen knife with elongated blade",
+      "pos": [
+        -0.0315,
+        0.9126,
+        -3.3626
+      ],
+      "size": [
+        0.0373,
+        0.0151,
+        0.3144
+      ],
+      "rot": [
+        -1e-06,
+        0.223344,
+        0.0,
+        0.97474
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_39"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_37",
+      "category": "storage locker",
+      "label": "storage locker",
+      "desc": "Gray three-drawer wooden chest with tapered legs and round knobs",
+      "pos": [
+        0.7631,
+        0.0,
+        -0.7744
+      ],
+      "size": [
+        0.6515,
+        0.7996,
+        0.3917
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_38",
+      "category": "coffee table",
+      "label": "coffee table",
+      "desc": "Round dark metal bistro table with curved pedestal base and decorative feet",
+      "pos": [
+        -0.5529,
+        0.0,
+        -1.3698
+      ],
+      "size": [
+        1.2007,
+        0.8124,
+        1.2007
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_39",
+      "category": "kitchen cabinet",
+      "label": "kitchen cabinet",
+      "desc": "Olive green kitchen cabinet with sink, double doors and four drawers, wooden countertop",
+      "pos": [
+        0.0223,
+        0.0,
+        -3.4387
+      ],
+      "size": [
+        1.7835,
+        1.2965,
+        0.6098
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    }
+  ],
+  "scene_complexity": "S2_medium"
+}

@@ -1,0 +1,662 @@
+{
+  "case": "01_study_add_bookshelf",
+  "stage": "stage2_edit",
+  "mode": "offline_sample",
+  "result": {
+    "user_request": "Add a standing floor lamp in the right corner of the study without moving the desk or bookshelf.",
+    "design_brief": {
+      "original_request": "Add a standing floor lamp in the right corner of the study without moving the desk or bookshelf.",
+      "room_type": "studyroom",
+      "requirements": [
+        {
+          "id": "req_1",
+          "type": "hard",
+          "text": "preserve writing desk and bookshelf",
+          "priority": 0
+        },
+        {
+          "id": "req_2",
+          "type": "hard",
+          "text": "add one standing floor lamp in the right corner",
+          "priority": 1
+        }
+      ]
+    },
+    "initial_scene": {
+      "room_type": "studyroom",
+      "room_envelope": {
+        "bounds_bottom": [
+          [
+            2.6,
+            0.0,
+            2.2
+          ],
+          [
+            2.6,
+            0.0,
+            -2.2
+          ],
+          [
+            -2.6,
+            0.0,
+            -2.2
+          ],
+          [
+            -2.6,
+            0.0,
+            2.2
+          ]
+        ],
+        "bounds_top": [
+          [
+            2.6,
+            2.8,
+            2.2
+          ],
+          [
+            2.6,
+            2.8,
+            -2.2
+          ],
+          [
+            -2.6,
+            2.8,
+            -2.2
+          ],
+          [
+            -2.6,
+            2.8,
+            2.2
+          ]
+        ]
+      },
+      "objects": [
+        {
+          "uid": "desk_1",
+          "desc": "writing desk",
+          "size": [
+            1.4,
+            0.75,
+            0.7
+          ],
+          "pos": [
+            0.0,
+            0.0,
+            -0.55
+          ],
+          "rot": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "uid": "chair_1",
+          "desc": "office chair",
+          "size": [
+            0.6,
+            1.0,
+            0.6
+          ],
+          "pos": [
+            0.0,
+            0.0,
+            0.25
+          ],
+          "rot": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "uid": "bookshelf_1",
+          "desc": "tall oak bookshelf",
+          "size": [
+            1.0,
+            1.85,
+            0.38
+          ],
+          "pos": [
+            -1.75,
+            0.0,
+            -1.75
+          ],
+          "rot": [
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    "final_scene": {
+      "room_type": "studyroom",
+      "room_envelope": {
+        "bounds_bottom": [
+          [
+            2.6,
+            0.0,
+            2.2
+          ],
+          [
+            2.6,
+            0.0,
+            -2.2
+          ],
+          [
+            -2.6,
+            0.0,
+            -2.2
+          ],
+          [
+            -2.6,
+            0.0,
+            2.2
+          ]
+        ],
+        "bounds_top": [
+          [
+            2.6,
+            2.8,
+            2.2
+          ],
+          [
+            2.6,
+            2.8,
+            -2.2
+          ],
+          [
+            -2.6,
+            2.8,
+            -2.2
+          ],
+          [
+            -2.6,
+            2.8,
+            2.2
+          ]
+        ]
+      },
+      "objects": [
+        {
+          "uid": "desk_1",
+          "desc": "writing desk",
+          "size": [
+            1.4,
+            0.75,
+            0.7
+          ],
+          "pos": [
+            0.0,
+            0.0,
+            -0.55
+          ],
+          "rot": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "uid": "chair_1",
+          "desc": "office chair",
+          "size": [
+            0.6,
+            1.0,
+            0.6
+          ],
+          "pos": [
+            0.0,
+            0.0,
+            0.25
+          ],
+          "rot": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "uid": "bookshelf_1",
+          "desc": "tall oak bookshelf",
+          "size": [
+            1.0,
+            1.85,
+            0.38
+          ],
+          "pos": [
+            -1.75,
+            0.0,
+            -1.75
+          ],
+          "rot": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "uid": "lamp_1",
+          "desc": "standing floor lamp",
+          "size": [
+            0.4,
+            1.65,
+            0.4
+          ],
+          "pos": [
+            1.45,
+            0.0,
+            -1.55
+          ],
+          "rot": [
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    "turns": [
+      {
+        "turn_index": 1,
+        "planner_tool_calls": [
+          {
+            "tool": "add_object",
+            "arguments": {
+              "desc": "standing floor lamp",
+              "pos": [
+                1.45,
+                0.0,
+                -1.55
+              ],
+              "size": [
+                0.4,
+                1.65,
+                0.4
+              ]
+            }
+          }
+        ],
+        "executor_run_result": {
+          "resolved_scene": {
+            "room_type": "studyroom",
+            "room_envelope": {
+              "bounds_bottom": [
+                [
+                  2.6,
+                  0.0,
+                  2.2
+                ],
+                [
+                  2.6,
+                  0.0,
+                  -2.2
+                ],
+                [
+                  -2.6,
+                  0.0,
+                  -2.2
+                ],
+                [
+                  -2.6,
+                  0.0,
+                  2.2
+                ]
+              ],
+              "bounds_top": [
+                [
+                  2.6,
+                  2.8,
+                  2.2
+                ],
+                [
+                  2.6,
+                  2.8,
+                  -2.2
+                ],
+                [
+                  -2.6,
+                  2.8,
+                  -2.2
+                ],
+                [
+                  -2.6,
+                  2.8,
+                  2.2
+                ]
+              ]
+            },
+            "objects": [
+              {
+                "uid": "desk_1",
+                "desc": "writing desk",
+                "size": [
+                  1.4,
+                  0.75,
+                  0.7
+                ],
+                "pos": [
+                  0.0,
+                  0.0,
+                  -0.55
+                ],
+                "rot": [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              },
+              {
+                "uid": "chair_1",
+                "desc": "office chair",
+                "size": [
+                  0.6,
+                  1.0,
+                  0.6
+                ],
+                "pos": [
+                  0.0,
+                  0.0,
+                  0.25
+                ],
+                "rot": [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              },
+              {
+                "uid": "bookshelf_1",
+                "desc": "tall oak bookshelf",
+                "size": [
+                  1.0,
+                  1.85,
+                  0.38
+                ],
+                "pos": [
+                  -1.75,
+                  0.0,
+                  -1.75
+                ],
+                "rot": [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              },
+              {
+                "uid": "lamp_1",
+                "desc": "standing floor lamp",
+                "size": [
+                  0.4,
+                  1.65,
+                  0.4
+                ],
+                "pos": [
+                  1.45,
+                  0.0,
+                  -1.55
+                ],
+                "rot": [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              }
+            ]
+          },
+          "changed_ids": [
+            "lamp_1"
+          ],
+          "status": "success"
+        },
+        "feedback": {
+          "requirement_status": [
+            {
+              "id": "req_1",
+              "status": "satisfied",
+              "reason": "verified by hard requirement verifier"
+            },
+            {
+              "id": "req_2",
+              "status": "satisfied",
+              "reason": "verified by hard requirement verifier"
+            }
+          ],
+          "issues": [],
+          "suggested_next_focus_requirement_id": "",
+          "should_terminate": true,
+          "terminate_reason": "All primary requirements are satisfied."
+        },
+        "working_memory_before": {
+          "turn_index": 0,
+          "current_focus_requirement_id": "req_2",
+          "completed_requirement_ids": [
+            "req_1"
+          ],
+          "pending_requirement_ids": [
+            "req_2"
+          ],
+          "protected_ids": [
+            "desk_1",
+            "bookshelf_1"
+          ],
+          "transform_protected_ids": [
+            "desk_1",
+            "bookshelf_1"
+          ],
+          "target_ids": [],
+          "recent_actions": [],
+          "scene_summary": {
+            "anchor_objects": [
+              "desk_1",
+              "bookshelf_1"
+            ],
+            "summary": [
+              "desk_1 protected in working memory",
+              "bookshelf_1 protected in working memory"
+            ]
+          },
+          "active_issues": [
+            {
+              "id": "issue_req_2",
+              "category": "count",
+              "severity": "high",
+              "requirement_id": "req_2",
+              "message": "floor lamp is missing"
+            }
+          ]
+        },
+        "working_memory_after": {
+          "turn_index": 1,
+          "current_focus_requirement_id": "",
+          "completed_requirement_ids": [
+            "req_1",
+            "req_2"
+          ],
+          "pending_requirement_ids": [],
+          "protected_ids": [
+            "desk_1",
+            "bookshelf_1"
+          ],
+          "transform_protected_ids": [
+            "desk_1",
+            "bookshelf_1"
+          ],
+          "target_ids": [
+            "lamp_1"
+          ],
+          "recent_actions": [
+            {
+              "turn_index": 1,
+              "action": "add_object x1 (lamp_1)",
+              "changed_ids": [
+                "lamp_1"
+              ],
+              "result": "success",
+              "tool_names": [
+                "add_object"
+              ],
+              "focus_requirement_id": "req_2",
+              "focus_status_after": "satisfied"
+            }
+          ],
+          "scene_summary": {
+            "anchor_objects": [
+              "desk_1",
+              "bookshelf_1",
+              "lamp_1"
+            ],
+            "summary": [
+              "Added standing floor lamp while preserving desk_1 and bookshelf_1."
+            ]
+          },
+          "active_issues": []
+        }
+      }
+    ],
+    "status": "completed",
+    "stop_reason": "All primary requirements are satisfied.",
+    "initial_feedback": {
+      "requirement_status": [
+        {
+          "id": "req_1",
+          "status": "satisfied",
+          "reason": "already satisfied in initial scene"
+        },
+        {
+          "id": "req_2",
+          "status": "unsatisfied",
+          "reason": "pending execution"
+        }
+      ],
+      "issues": [
+        {
+          "id": "issue_req_2",
+          "category": "count",
+          "severity": "high",
+          "requirement_id": "req_2",
+          "message": "floor lamp is missing"
+        }
+      ],
+      "suggested_next_focus_requirement_id": "req_2",
+      "should_terminate": false,
+      "terminate_reason": ""
+    },
+    "final_feedback": {
+      "requirement_status": [
+        {
+          "id": "req_1",
+          "status": "satisfied",
+          "reason": "verified by hard requirement verifier"
+        },
+        {
+          "id": "req_2",
+          "status": "satisfied",
+          "reason": "verified by hard requirement verifier"
+        }
+      ],
+      "issues": [],
+      "suggested_next_focus_requirement_id": "",
+      "should_terminate": true,
+      "terminate_reason": "All primary requirements are satisfied."
+    },
+    "initial_working_memory": {
+      "turn_index": 0,
+      "current_focus_requirement_id": "req_2",
+      "completed_requirement_ids": [
+        "req_1"
+      ],
+      "pending_requirement_ids": [
+        "req_2"
+      ],
+      "protected_ids": [
+        "desk_1",
+        "bookshelf_1"
+      ],
+      "transform_protected_ids": [
+        "desk_1",
+        "bookshelf_1"
+      ],
+      "target_ids": [],
+      "recent_actions": [],
+      "scene_summary": {
+        "anchor_objects": [
+          "desk_1",
+          "bookshelf_1"
+        ],
+        "summary": [
+          "desk_1 protected in working memory",
+          "bookshelf_1 protected in working memory"
+        ]
+      },
+      "active_issues": [
+        {
+          "id": "issue_req_2",
+          "category": "count",
+          "severity": "high",
+          "requirement_id": "req_2",
+          "message": "floor lamp is missing"
+        }
+      ]
+    },
+    "final_working_memory": {
+      "turn_index": 1,
+      "current_focus_requirement_id": "",
+      "completed_requirement_ids": [
+        "req_1",
+        "req_2"
+      ],
+      "pending_requirement_ids": [],
+      "protected_ids": [
+        "desk_1",
+        "bookshelf_1"
+      ],
+      "transform_protected_ids": [
+        "desk_1",
+        "bookshelf_1"
+      ],
+      "target_ids": [
+        "lamp_1"
+      ],
+      "recent_actions": [
+        {
+          "turn_index": 1,
+          "action": "add_object x1 (lamp_1)",
+          "changed_ids": [
+            "lamp_1"
+          ],
+          "result": "success",
+          "tool_names": [
+            "add_object"
+          ],
+          "focus_requirement_id": "req_2",
+          "focus_status_after": "satisfied"
+        }
+      ],
+      "scene_summary": {
+        "anchor_objects": [
+          "desk_1",
+          "bookshelf_1",
+          "lamp_1"
+        ],
+        "summary": [
+          "Added standing floor lamp while preserving desk_1 and bookshelf_1."
+        ]
+      },
+      "active_issues": []
+    }
+  }
+}

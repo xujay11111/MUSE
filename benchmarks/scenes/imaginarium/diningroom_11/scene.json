@@ -1,0 +1,1302 @@
+{
+  "room_type": "dining_room",
+  "room_id": "imaginarium_diningroom_11",
+  "layout_mode": "single_room",
+  "source": "imaginarium",
+  "room_envelope": {
+    "bounds_bottom": [
+      [
+        -5.4206,
+        0.0,
+        1.6952
+      ],
+      [
+        -0.1078,
+        0.0,
+        1.6952
+      ],
+      [
+        -0.1078,
+        0.0,
+        -2.9498
+      ],
+      [
+        -5.4206,
+        0.0,
+        -2.9498
+      ]
+    ],
+    "bounds_top": [
+      [
+        -5.4206,
+        4.0,
+        1.6952
+      ],
+      [
+        -0.1078,
+        4.0,
+        1.6952
+      ],
+      [
+        -0.1078,
+        4.0,
+        -2.9498
+      ],
+      [
+        -5.4206,
+        4.0,
+        -2.9498
+      ]
+    ]
+  },
+  "floor": {
+    "id": "floor",
+    "polygon": [
+      [
+        -5.4206,
+        0.0,
+        1.6952
+      ],
+      [
+        -0.1078,
+        0.0,
+        1.6952
+      ],
+      [
+        -0.1078,
+        0.0,
+        -2.9498
+      ],
+      [
+        -5.4206,
+        0.0,
+        -2.9498
+      ]
+    ]
+  },
+  "walls": [
+    {
+      "id": "imaginarium_diningroom_11_north",
+      "room_id": "imaginarium_diningroom_11",
+      "direction": "north",
+      "segment": [
+        [
+          -5.4206,
+          1.6952
+        ],
+        [
+          -0.1078,
+          1.6952
+        ]
+      ],
+      "polygon": [
+        [
+          -5.4206,
+          0.0,
+          1.6952
+        ],
+        [
+          -5.4206,
+          4.0,
+          1.6952
+        ],
+        [
+          -0.1078,
+          4.0,
+          1.6952
+        ],
+        [
+          -0.1078,
+          0.0,
+          1.6952
+        ]
+      ],
+      "width": 5.3128,
+      "height": 4.0,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_diningroom_11_east",
+      "room_id": "imaginarium_diningroom_11",
+      "direction": "east",
+      "segment": [
+        [
+          -0.1078,
+          1.6952
+        ],
+        [
+          -0.1078,
+          -2.9498
+        ]
+      ],
+      "polygon": [
+        [
+          -0.1078,
+          0.0,
+          1.6952
+        ],
+        [
+          -0.1078,
+          4.0,
+          1.6952
+        ],
+        [
+          -0.1078,
+          4.0,
+          -2.9498
+        ],
+        [
+          -0.1078,
+          0.0,
+          -2.9498
+        ]
+      ],
+      "width": 4.645,
+      "height": 4.0,
+      "thickness": 0.08,
+      "outward_normal": [
+        1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_diningroom_11_south",
+      "room_id": "imaginarium_diningroom_11",
+      "direction": "south",
+      "segment": [
+        [
+          -0.1078,
+          -2.9498
+        ],
+        [
+          -5.4206,
+          -2.9498
+        ]
+      ],
+      "polygon": [
+        [
+          -0.1078,
+          0.0,
+          -2.9498
+        ],
+        [
+          -0.1078,
+          4.0,
+          -2.9498
+        ],
+        [
+          -5.4206,
+          4.0,
+          -2.9498
+        ],
+        [
+          -5.4206,
+          0.0,
+          -2.9498
+        ]
+      ],
+      "width": 5.3128,
+      "height": 4.0,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        -1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_diningroom_11_west",
+      "room_id": "imaginarium_diningroom_11",
+      "direction": "west",
+      "segment": [
+        [
+          -5.4206,
+          -2.9498
+        ],
+        [
+          -5.4206,
+          1.6952
+        ]
+      ],
+      "polygon": [
+        [
+          -5.4206,
+          0.0,
+          -2.9498
+        ],
+        [
+          -5.4206,
+          4.0,
+          -2.9498
+        ],
+        [
+          -5.4206,
+          4.0,
+          1.6952
+        ],
+        [
+          -5.4206,
+          0.0,
+          1.6952
+        ]
+      ],
+      "width": 4.645,
+      "height": 4.0,
+      "thickness": 0.08,
+      "outward_normal": [
+        -1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    }
+  ],
+  "objects": [
+    {
+      "uid": "obj_1",
+      "category": "storage locker",
+      "label": "storage locker",
+      "desc": "Rich mahogany wooden dresser with brass handles and four drawers",
+      "pos": [
+        -2.9138,
+        0.0,
+        -2.4884
+      ],
+      "size": [
+        1.2275,
+        0.9202,
+        0.5367
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_2",
+      "category": "fruit",
+      "label": "fruit",
+      "desc": "A cross-section slice of lemon with yellow-green rind and translucent flesh segments",
+      "pos": [
+        -2.8369,
+        0.8072,
+        0.7868
+      ],
+      "size": [
+        0.0642,
+        0.0634,
+        0.0563
+      ],
+      "rot": [
+        -0.0,
+        0.529666,
+        0.0,
+        0.848206
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_13"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_3",
+      "category": "plate",
+      "label": "plate",
+      "desc": "A shallow white marble plate with natural gray veining",
+      "pos": [
+        -2.2684,
+        0.7558,
+        0.3197
+      ],
+      "size": [
+        0.1897,
+        0.02,
+        0.1732
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_36"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_4",
+      "category": "small potted plant",
+      "label": "small potted plant",
+      "desc": "Cream calla lilies in a clear glass cylinder vase with green stems",
+      "pos": [
+        -3.0475,
+        0.7545,
+        0.507
+      ],
+      "size": [
+        0.1845,
+        0.432,
+        0.181
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_36"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_5",
+      "category": "backrest chair",
+      "label": "backrest chair",
+      "desc": "Dark brown wooden chair with carved X-pattern backrest and turned legs",
+      "pos": [
+        -4.0596,
+        0.0,
+        0.4413
+      ],
+      "size": [
+        0.4837,
+        0.9507,
+        0.49
+      ],
+      "rot": [
+        0.0,
+        0.445128,
+        -0.0,
+        0.895467
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_6",
+      "category": "backrest chair",
+      "label": "backrest chair",
+      "desc": "Dark brown wooden chair with carved X-pattern backrest and turned legs",
+      "pos": [
+        -1.6889,
+        0.0,
+        0.7146
+      ],
+      "size": [
+        0.4837,
+        0.9507,
+        0.49
+      ],
+      "rot": [
+        0.0,
+        -0.480752,
+        -0.0,
+        0.876857
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_7",
+      "category": "large potted plant",
+      "label": "large potted plant",
+      "desc": "Tropical banana plant with large green leaves in white ribbed ceramic pot",
+      "pos": [
+        -0.6561,
+        0.0,
+        -1.1694
+      ],
+      "size": [
+        0.8883,
+        1.4495,
+        0.9124
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_8",
+      "category": "wine cabinet",
+      "label": "wine cabinet",
+      "desc": "Dark gray wooden hutch cabinet with glass doors and arched crown",
+      "pos": [
+        -1.1909,
+        0.0,
+        -2.4177
+      ],
+      "size": [
+        2.0218,
+        2.2351,
+        0.6698
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_9",
+      "category": "book",
+      "label": "book",
+      "desc": "A gray metal bookend holding multiple books and magazines upright",
+      "pos": [
+        -1.4245,
+        0.9118,
+        -2.5413
+      ],
+      "size": [
+        0.1283,
+        0.1797,
+        0.2553
+      ],
+      "rot": [
+        -6.9e-05,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_8"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_10",
+      "category": "magazine",
+      "label": "magazine",
+      "desc": "Stack of white glossy magazines with interior design cover photo",
+      "pos": [
+        -1.1833,
+        0.9118,
+        -2.4626
+      ],
+      "size": [
+        0.2502,
+        0.0386,
+        0.3238
+      ],
+      "rot": [
+        -6.9e-05,
+        -0.133207,
+        -9e-06,
+        0.991088
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_8"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_11",
+      "category": "plate",
+      "label": "plate",
+      "desc": "Three nested matte black ceramic plates with smooth concentric design",
+      "pos": [
+        -3.3041,
+        0.7545,
+        0.8181
+      ],
+      "size": [
+        0.237,
+        0.0318,
+        0.2371
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_36"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_12",
+      "category": "small desktop electronic device",
+      "label": "small desktop electronic device",
+      "desc": "Gray rectangular digital alarm clock with LED display showing time, humidity, and temperature",
+      "pos": [
+        -2.5647,
+        0.9182,
+        -2.4002
+      ],
+      "size": [
+        0.2065,
+        0.0963,
+        0.0619
+      ],
+      "rot": [
+        0.0,
+        -0.098816,
+        -0.0,
+        0.995106
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_1"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_13",
+      "category": "plate",
+      "label": "plate",
+      "desc": "A stack of five white ceramic plates with visible ridged edges",
+      "pos": [
+        -2.8012,
+        0.7529,
+        0.79
+      ],
+      "size": [
+        0.2005,
+        0.0687,
+        0.2005
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_36"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_14",
+      "category": "snack",
+      "label": "snack",
+      "desc": "White bowl filled with round orange-colored fruits or snacks",
+      "pos": [
+        -3.2791,
+        0.9202,
+        -2.4549
+      ],
+      "size": [
+        0.2536,
+        0.1464,
+        0.2527
+      ],
+      "rot": [
+        0.0,
+        -0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_1"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_15",
+      "category": "tv remote control",
+      "label": "tv remote control",
+      "desc": "A gray TV remote control with colorful function buttons",
+      "pos": [
+        -3.0279,
+        0.9202,
+        -2.3989
+      ],
+      "size": [
+        0.0663,
+        0.0251,
+        0.265
+      ],
+      "rot": [
+        0.0,
+        -0.181446,
+        0.0,
+        0.983401
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_1"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_16",
+      "category": "plate",
+      "label": "plate",
+      "desc": "A translucent white shallow bowl with smooth curved edges",
+      "pos": [
+        -3.6399,
+        0.7721,
+        0.3678
+      ],
+      "size": [
+        0.1301,
+        0.0358,
+        0.1302
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_36"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_17",
+      "category": "sculpture",
+      "label": "sculpture",
+      "desc": "A terracotta angel figurine with wings and flowing robe in praying pose",
+      "pos": [
+        -0.4403,
+        0.9118,
+        -2.533
+      ],
+      "size": [
+        0.201,
+        0.3911,
+        0.2172
+      ],
+      "rot": [
+        -6.9e-05,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_8"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_18",
+      "category": "gift box",
+      "label": "gift box",
+      "desc": "Rectangular gift box with beige snowflake pattern and cream ribbon bow",
+      "pos": [
+        -4.2403,
+        0.0,
+        -1.361
+      ],
+      "size": [
+        0.6368,
+        0.1661,
+        0.448
+      ],
+      "rot": [
+        0.0,
+        0.340244,
+        0.0,
+        0.940337
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_19",
+      "category": "gift box",
+      "label": "gift box",
+      "desc": "Green-lidded gift box with Christmas tree pattern and coral ribbon bow",
+      "pos": [
+        -3.9094,
+        0.0,
+        -1.62
+      ],
+      "size": [
+        0.1754,
+        0.2752,
+        0.1796
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_20",
+      "category": "children toy",
+      "label": "children toy",
+      "desc": "A ceramic Santa Claus figurine in coral-pink suit holding a blue gift box",
+      "pos": [
+        -1.6667,
+        0.9069,
+        -2.3986
+      ],
+      "size": [
+        0.1406,
+        0.268,
+        0.1398
+      ],
+      "rot": [
+        -6.8e-05,
+        -0.175618,
+        -1.2e-05,
+        0.984458
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_8"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_21",
+      "category": "children toy",
+      "label": "children toy",
+      "desc": "A white snowman toy with gray hat, green striped scarf, orange earmuffs and candy cane",
+      "pos": [
+        -1.876,
+        0.9069,
+        -2.399
+      ],
+      "size": [
+        0.1285,
+        0.269,
+        0.1286
+      ],
+      "rot": [
+        -6.2e-05,
+        0.455762,
+        3.2e-05,
+        0.890102
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_8"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_22",
+      "category": "christmas tree",
+      "label": "christmas tree",
+      "desc": "Decorated Christmas tree with gold star topper, red candles, pink and purple ornaments on grey stand",
+      "pos": [
+        -3.9338,
+        0.0,
+        -2.0529
+      ],
+      "size": [
+        1.1547,
+        1.818,
+        1.2457
+      ],
+      "rot": [
+        0.0,
+        -0.233029,
+        -0.0,
+        0.97247
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_23",
+      "category": "fruit basket",
+      "label": "fruit basket",
+      "desc": "White perforated ceramic fruit bowl filled with assorted fresh fruits",
+      "pos": [
+        -0.7922,
+        0.9301,
+        -2.3815
+      ],
+      "size": [
+        0.2406,
+        0.1299,
+        0.2285
+      ],
+      "rot": [
+        -6.9e-05,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_8"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_24",
+      "category": "food",
+      "label": "food",
+      "desc": "Decorative blue and white plate with assorted open-faced sandwiches and garnishes",
+      "pos": [
+        -2.2994,
+        0.7512,
+        0.6659
+      ],
+      "size": [
+        0.3014,
+        0.041,
+        0.3014
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_36"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_25",
+      "category": "food",
+      "label": "food",
+      "desc": "Decorative blue and white plate with assorted open-faced sandwiches and garnishes",
+      "pos": [
+        -3.5738,
+        0.7512,
+        0.5896
+      ],
+      "size": [
+        0.3014,
+        0.041,
+        0.3014
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_36"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_26",
+      "category": "toy car",
+      "label": "toy car",
+      "desc": "A cream and coral pink children's tricycle with four wheels and handlebar grips",
+      "pos": [
+        -3.31,
+        0.0,
+        -1.5163
+      ],
+      "size": [
+        0.6723,
+        0.4271,
+        0.4103
+      ],
+      "rot": [
+        0.0,
+        0.982751,
+        -0.0,
+        -0.184932
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_27",
+      "category": "toy car",
+      "label": "toy car",
+      "desc": "A handcrafted wooden vintage car toy with curved roof and visible cabin structure",
+      "pos": [
+        -4.4033,
+        0.0004,
+        -1.8025
+      ],
+      "size": [
+        0.455,
+        0.302,
+        0.1978
+      ],
+      "rot": [
+        -0.001239,
+        0.835567,
+        0.001881,
+        0.549384
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_28",
+      "category": "bottled milk",
+      "label": "bottled milk",
+      "desc": "Tall glass bottle with beige liquid and blue-bordered label",
+      "pos": [
+        -2.579,
+        0.7545,
+        0.4823
+      ],
+      "size": [
+        0.0509,
+        0.2025,
+        0.051
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_36"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_29",
+      "category": "beverage",
+      "label": "beverage",
+      "desc": "Gray beverage can with wooden lid and guitar graphic design",
+      "pos": [
+        -3.332,
+        0.7545,
+        0.5589
+      ],
+      "size": [
+        0.0491,
+        0.1266,
+        0.0491
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_36"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_30",
+      "category": "beverage",
+      "label": "beverage",
+      "desc": "A blue soda can with white text and illustrated drum graphic",
+      "pos": [
+        -3.2724,
+        0.7545,
+        0.6307
+      ],
+      "size": [
+        0.0491,
+        0.0872,
+        0.0491
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_36"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_31",
+      "category": "packaging waste",
+      "label": "packaging waste",
+      "desc": "A coral red aluminum soda can with white vertical text",
+      "pos": [
+        -2.4815,
+        0.7545,
+        0.3714
+      ],
+      "size": [
+        0.0491,
+        0.0872,
+        0.0491
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_36"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_32",
+      "category": "carpet",
+      "label": "carpet",
+      "desc": "Gray rectangular carpet with subtle textured pattern",
+      "pos": [
+        -2.9084,
+        0.0,
+        -0.03
+      ],
+      "size": [
+        3.2367,
+        0.01,
+        2.5505
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_33",
+      "category": "wall mounted picture frame",
+      "label": "wall mounted picture frame",
+      "desc": "A dark gray framed picture with abstract geometric mandala artwork",
+      "pos": [
+        -4.3551,
+        1.5403,
+        -2.7753
+      ],
+      "size": [
+        0.508,
+        0.6096,
+        0.0178
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_34",
+      "category": "large potted plant",
+      "label": "large potted plant",
+      "desc": "A tall Monstera plant with dark green split leaves in a gray marbled ceramic pot",
+      "pos": [
+        -4.8815,
+        0.0,
+        -2.1099
+      ],
+      "size": [
+        0.9597,
+        1.38,
+        0.7393
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_35",
+      "category": "wall mounted lcd tv",
+      "label": "wall mounted lcd tv",
+      "desc": "A large flat-screen black LCD TV with slim profile",
+      "pos": [
+        -3.0389,
+        1.0753,
+        -2.7414
+      ],
+      "size": [
+        1.5819,
+        0.9156,
+        0.139
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_36",
+      "category": "dining table",
+      "label": "dining table",
+      "desc": "Dark wood dining table with curved cabriole legs",
+      "pos": [
+        -2.9189,
+        0.0,
+        0.4873
+      ],
+      "size": [
+        1.8268,
+        0.7554,
+        1.078
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_37",
+      "category": "chandelier",
+      "label": "chandelier",
+      "desc": "White spherical pendant lamp with vertical slatted geometric pattern",
+      "pos": [
+        -2.3649,
+        2.1986,
+        -0.7747
+      ],
+      "size": [
+        0.3942,
+        0.7727,
+        0.3889
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_38",
+      "category": "chandelier",
+      "label": "chandelier",
+      "desc": "White spherical pendant lamp with vertical slatted geometric pattern",
+      "pos": [
+        -3.6589,
+        2.1986,
+        -0.7747
+      ],
+      "size": [
+        0.3942,
+        0.7727,
+        0.3889
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_39",
+      "category": "candlestick holder",
+      "label": "candlestick holder",
+      "desc": "A bronze three-arm candelabra with striped decorative spheres and tapered candles",
+      "pos": [
+        -2.8972,
+        0.7507,
+        0.5863
+      ],
+      "size": [
+        0.1774,
+        0.3223,
+        0.069
+      ],
+      "rot": [
+        -0.0,
+        0.148951,
+        0.0,
+        0.988845
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_36"
+      },
+      "editable": true
+    }
+  ],
+  "scene_complexity": "S2_medium"
+}

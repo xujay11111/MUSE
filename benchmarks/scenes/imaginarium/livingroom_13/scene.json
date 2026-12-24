@@ -1,0 +1,1462 @@
+{
+  "room_type": "living_room",
+  "room_id": "imaginarium_livingroom_13",
+  "layout_mode": "single_room",
+  "source": "imaginarium",
+  "room_envelope": {
+    "bounds_bottom": [
+      [
+        -4.0432,
+        0.0,
+        0.6125
+      ],
+      [
+        4.1663,
+        0.0,
+        0.6125
+      ],
+      [
+        4.1663,
+        0.0,
+        -4.5128
+      ],
+      [
+        -4.0432,
+        0.0,
+        -4.5128
+      ]
+    ],
+    "bounds_top": [
+      [
+        -4.0432,
+        3.95,
+        0.6125
+      ],
+      [
+        4.1663,
+        3.95,
+        0.6125
+      ],
+      [
+        4.1663,
+        3.95,
+        -4.5128
+      ],
+      [
+        -4.0432,
+        3.95,
+        -4.5128
+      ]
+    ]
+  },
+  "floor": {
+    "id": "floor",
+    "polygon": [
+      [
+        -4.0432,
+        0.0,
+        0.6125
+      ],
+      [
+        4.1663,
+        0.0,
+        0.6125
+      ],
+      [
+        4.1663,
+        0.0,
+        -4.5128
+      ],
+      [
+        -4.0432,
+        0.0,
+        -4.5128
+      ]
+    ]
+  },
+  "walls": [
+    {
+      "id": "imaginarium_livingroom_13_north",
+      "room_id": "imaginarium_livingroom_13",
+      "direction": "north",
+      "segment": [
+        [
+          -4.0432,
+          0.6125
+        ],
+        [
+          4.1663,
+          0.6125
+        ]
+      ],
+      "polygon": [
+        [
+          -4.0432,
+          0.0,
+          0.6125
+        ],
+        [
+          -4.0432,
+          3.95,
+          0.6125
+        ],
+        [
+          4.1663,
+          3.95,
+          0.6125
+        ],
+        [
+          4.1663,
+          0.0,
+          0.6125
+        ]
+      ],
+      "width": 8.2095,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_livingroom_13_east",
+      "room_id": "imaginarium_livingroom_13",
+      "direction": "east",
+      "segment": [
+        [
+          4.1663,
+          0.6125
+        ],
+        [
+          4.1663,
+          -4.5128
+        ]
+      ],
+      "polygon": [
+        [
+          4.1663,
+          0.0,
+          0.6125
+        ],
+        [
+          4.1663,
+          3.95,
+          0.6125
+        ],
+        [
+          4.1663,
+          3.95,
+          -4.5128
+        ],
+        [
+          4.1663,
+          0.0,
+          -4.5128
+        ]
+      ],
+      "width": 5.1253,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_livingroom_13_south",
+      "room_id": "imaginarium_livingroom_13",
+      "direction": "south",
+      "segment": [
+        [
+          4.1663,
+          -4.5128
+        ],
+        [
+          -4.0432,
+          -4.5128
+        ]
+      ],
+      "polygon": [
+        [
+          4.1663,
+          0.0,
+          -4.5128
+        ],
+        [
+          4.1663,
+          3.95,
+          -4.5128
+        ],
+        [
+          -4.0432,
+          3.95,
+          -4.5128
+        ],
+        [
+          -4.0432,
+          0.0,
+          -4.5128
+        ]
+      ],
+      "width": 8.2095,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        -1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_livingroom_13_west",
+      "room_id": "imaginarium_livingroom_13",
+      "direction": "west",
+      "segment": [
+        [
+          -4.0432,
+          -4.5128
+        ],
+        [
+          -4.0432,
+          0.6125
+        ]
+      ],
+      "polygon": [
+        [
+          -4.0432,
+          0.0,
+          -4.5128
+        ],
+        [
+          -4.0432,
+          3.95,
+          -4.5128
+        ],
+        [
+          -4.0432,
+          3.95,
+          0.6125
+        ],
+        [
+          -4.0432,
+          0.0,
+          0.6125
+        ]
+      ],
+      "width": 5.1253,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        -1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    }
+  ],
+  "objects": [
+    {
+      "uid": "obj_1",
+      "category": "portable radio",
+      "label": "portable radio",
+      "desc": "A vintage gray portable radio with beige mesh speaker and carry handle",
+      "pos": [
+        -1.6835,
+        0.5124,
+        -1.9538
+      ],
+      "size": [
+        0.2542,
+        0.2219,
+        0.0951
+      ],
+      "rot": [
+        -0.0,
+        0.375212,
+        -0.0,
+        0.926939
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_27"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_2",
+      "category": "cardboard box",
+      "label": "cardboard box",
+      "desc": "A sealed brown cardboard shipping box with printed labels and recycling symbols",
+      "pos": [
+        -3.4581,
+        0.1574,
+        -3.2041
+      ],
+      "size": [
+        0.3532,
+        0.3092,
+        0.3534
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_44"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_3",
+      "category": "cardboard box",
+      "label": "cardboard box",
+      "desc": "A sealed brown cardboard shipping box with printed labels and recycling symbols",
+      "pos": [
+        -3.4581,
+        1.0377,
+        -3.2041
+      ],
+      "size": [
+        0.3532,
+        0.3092,
+        0.3534
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_44"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_4",
+      "category": "stack of paper",
+      "label": "stack of paper",
+      "desc": "A folded stack of newspapers with black and white photographs and text",
+      "pos": [
+        -3.6017,
+        0.4443,
+        0.0017
+      ],
+      "size": [
+        0.2622,
+        0.0602,
+        0.2085
+      ],
+      "rot": [
+        0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_22"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_5",
+      "category": "stack of paper",
+      "label": "stack of paper",
+      "desc": "A folded stack of newspapers with black and white photographs and text",
+      "pos": [
+        -3.6017,
+        0.4443,
+        -0.3101
+      ],
+      "size": [
+        0.2622,
+        0.0602,
+        0.2085
+      ],
+      "rot": [
+        0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_22"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_6",
+      "category": "stack of paper",
+      "label": "stack of paper",
+      "desc": "A folded stack of newspapers with black and white photographs and text",
+      "pos": [
+        -3.3572,
+        1.9974,
+        -2.1262
+      ],
+      "size": [
+        0.2622,
+        0.0602,
+        0.2085
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_44"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_7",
+      "category": "a stack of banknotes",
+      "label": "a stack of banknotes",
+      "desc": "A stack of US hundred dollar bills wrapped with yellow band",
+      "pos": [
+        -2.0849,
+        0.3942,
+        -2.9635
+      ],
+      "size": [
+        0.1765,
+        0.0375,
+        0.2822
+      ],
+      "rot": [
+        -8.2e-05,
+        0.881418,
+        0.000925,
+        0.472336
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_8"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_8",
+      "category": "military box",
+      "label": "military box",
+      "desc": "Weathered dark green military ammunition box with metal handles and latch",
+      "pos": [
+        -2.3857,
+        0.0,
+        -3.209
+      ],
+      "size": [
+        1.5451,
+        0.8247,
+        2.0967
+      ],
+      "rot": [
+        -0.0,
+        0.881419,
+        0.0,
+        0.472336
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_9",
+      "category": "rope",
+      "label": "rope",
+      "desc": "Coiled gray rope bundle with thick twisted fibers",
+      "pos": [
+        -2.3419,
+        0.8102,
+        -3.4039
+      ],
+      "size": [
+        0.5075,
+        0.0751,
+        0.1243
+      ],
+      "rot": [
+        -0.000712,
+        0.28868,
+        0.000596,
+        0.957425
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_8"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_10",
+      "category": "rope",
+      "label": "rope",
+      "desc": "Coiled gray rope bundle with thick twisted fibers",
+      "pos": [
+        -0.3515,
+        0.5104,
+        -2.8717
+      ],
+      "size": [
+        0.5075,
+        0.0751,
+        0.1243
+      ],
+      "rot": [
+        -0.07597,
+        0.000117,
+        0.001539,
+        0.997109
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_45"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_11",
+      "category": "display board",
+      "label": "display board",
+      "desc": "A reversible gray whiteboard on metal stand with dual support legs",
+      "pos": [
+        1.324,
+        0.0,
+        -3.5871
+      ],
+      "size": [
+        1.6824,
+        1.8114,
+        0.39
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_12",
+      "category": "rifle",
+      "label": "rifle",
+      "desc": "A dark brown wooden bolt-action rifle with traditional stock",
+      "pos": [
+        0.8793,
+        0.597,
+        -2.7427
+      ],
+      "size": [
+        1.6642,
+        0.1049,
+        0.2836
+      ],
+      "rot": [
+        0.462862,
+        -0.051265,
+        0.051182,
+        0.883465
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_45"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_13",
+      "category": "cup",
+      "label": "cup",
+      "desc": "A gray ceramic mug with vertical handle",
+      "pos": [
+        -0.079,
+        0.3565,
+        -1.7218
+      ],
+      "size": [
+        0.0399,
+        0.0555,
+        0.0511
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_15"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_14",
+      "category": "large wooden crate",
+      "label": "large wooden crate",
+      "desc": "Large wooden crate covered with dark teal weathered tarp",
+      "pos": [
+        2.9786,
+        0.0,
+        -2.4404
+      ],
+      "size": [
+        2.8444,
+        1.0053,
+        1.8516
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_15",
+      "category": "military box",
+      "label": "military box",
+      "desc": "Weathered wooden military crate with metal clasps and reinforced corners",
+      "pos": [
+        -0.1829,
+        0.0,
+        -1.5764
+      ],
+      "size": [
+        2.2066,
+        0.3824,
+        0.5114
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_16",
+      "category": "food can",
+      "label": "food can",
+      "desc": "An open rectangular metal can with brown beans inside",
+      "pos": [
+        -0.4647,
+        0.3565,
+        -1.4721
+      ],
+      "size": [
+        0.134,
+        0.1421,
+        0.0843
+      ],
+      "rot": [
+        -0.0,
+        0.716456,
+        0.0,
+        0.697632
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_15"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_17",
+      "category": "food can",
+      "label": "food can",
+      "desc": "An open rectangular tin can with pink meat product inside",
+      "pos": [
+        -0.3412,
+        0.3565,
+        -1.76
+      ],
+      "size": [
+        0.134,
+        0.1429,
+        0.1002
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_15"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_18",
+      "category": "food can",
+      "label": "food can",
+      "desc": "An open rectangular tin can with pink meat product inside",
+      "pos": [
+        0.0746,
+        0.3565,
+        -1.76
+      ],
+      "size": [
+        0.134,
+        0.1429,
+        0.1002
+      ],
+      "rot": [
+        -0.0,
+        0.283035,
+        0.0,
+        0.95911
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_15"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_19",
+      "category": "empty cardboard box",
+      "label": "empty cardboard box",
+      "desc": "Brown cardboard storage box with open lid and printed label",
+      "pos": [
+        -1.0877,
+        0.4004,
+        -3.2178
+      ],
+      "size": [
+        0.3719,
+        0.187,
+        0.3566
+      ],
+      "rot": [
+        2e-06,
+        0.707107,
+        2e-06,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_8"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_20",
+      "category": "carpet",
+      "label": "carpet",
+      "desc": "A dark gray rectangular carpet with subtle textured surface",
+      "pos": [
+        0.3294,
+        0.0,
+        -1.9903
+      ],
+      "size": [
+        2.6926,
+        0.0598,
+        1.7941
+      ],
+      "rot": [
+        -0.0,
+        -0.665136,
+        -0.0,
+        0.746723
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_21",
+      "category": "carpet",
+      "label": "carpet",
+      "desc": "A dark gray rectangular carpet with subtle textured surface",
+      "pos": [
+        2.6503,
+        0.0,
+        -2.1332
+      ],
+      "size": [
+        2.1541,
+        0.0389,
+        1.9197
+      ],
+      "rot": [
+        0.0,
+        0.998196,
+        0.0,
+        -0.060036
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_22",
+      "category": "cardboard box",
+      "label": "cardboard box",
+      "desc": "Weathered brown cardboard box with recycling symbol and tape seals",
+      "pos": [
+        -3.6352,
+        0.0,
+        -0.1909
+      ],
+      "size": [
+        0.7067,
+        0.4446,
+        0.4208
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_23",
+      "category": "cardboard box",
+      "label": "cardboard box",
+      "desc": "Weathered brown cardboard box with recycling symbol and tape seals",
+      "pos": [
+        -3.6352,
+        0.1574,
+        -2.5081
+      ],
+      "size": [
+        0.7067,
+        0.4446,
+        0.4208
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_44"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_24",
+      "category": "cardboard box",
+      "label": "cardboard box",
+      "desc": "Weathered brown cardboard box with recycling symbol and tape seals",
+      "pos": [
+        -3.4608,
+        2.9001,
+        -3.2548
+      ],
+      "size": [
+        0.7067,
+        0.4446,
+        0.4208
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_44"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_25",
+      "category": "cardboard box",
+      "label": "cardboard box",
+      "desc": "A worn brown cardboard box with recycling symbol and tape seals",
+      "pos": [
+        -3.4975,
+        2.9001,
+        -2.3659
+      ],
+      "size": [
+        0.6356,
+        0.3882,
+        0.3675
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_44"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_26",
+      "category": "backrest chair",
+      "label": "backrest chair",
+      "desc": "Dark brown wooden chair with vertical slat backrest",
+      "pos": [
+        -2.6424,
+        0.0,
+        -2.2337
+      ],
+      "size": [
+        0.5468,
+        1.1915,
+        0.5319
+      ],
+      "rot": [
+        0.0,
+        0.952492,
+        0.0,
+        -0.304564
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_27",
+      "category": "backrest chair",
+      "label": "backrest chair",
+      "desc": "Dark brown wooden chair with vertical slat backrest",
+      "pos": [
+        -1.6786,
+        0.0,
+        -1.9538
+      ],
+      "size": [
+        0.5468,
+        1.1915,
+        0.5319
+      ],
+      "rot": [
+        -0.0,
+        0.375212,
+        0.0,
+        0.926939
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_28",
+      "category": "hanging cloth",
+      "label": "hanging cloth",
+      "desc": "Gray tattered banner with red cross symbol and handwritten text",
+      "pos": [
+        -1.9313,
+        1.9165,
+        -3.7462
+      ],
+      "size": [
+        2.0074,
+        0.6818,
+        0.0699
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_29",
+      "category": "hanging cloth",
+      "label": "hanging cloth",
+      "desc": "Large patchwork hanging cloth with gray, olive, and rust-colored fabric panels",
+      "pos": [
+        2.0008,
+        0.0,
+        -3.7415
+      ],
+      "size": [
+        3.5459,
+        4.1907,
+        0.3296
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_30",
+      "category": "hanging cloth",
+      "label": "hanging cloth",
+      "desc": "Large patchwork hanging cloth with gray, olive, and rust-colored fabric panels",
+      "pos": [
+        -1.5498,
+        0.0,
+        -3.7415
+      ],
+      "size": [
+        3.5459,
+        4.1907,
+        0.3296
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_31",
+      "category": "ceiling fan",
+      "label": "ceiling fan",
+      "desc": "A brass ceiling fan with five dark wooden blades and cylindrical motor housing",
+      "pos": [
+        -1.6326,
+        3.2805,
+        -1.9266
+      ],
+      "size": [
+        0.9182,
+        0.5695,
+        0.9495
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_32",
+      "category": "ceiling fan",
+      "label": "ceiling fan",
+      "desc": "A brass ceiling fan with five dark wooden blades and cylindrical motor housing",
+      "pos": [
+        1.9634,
+        3.2805,
+        -1.9266
+      ],
+      "size": [
+        0.9182,
+        0.5695,
+        0.9495
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_33",
+      "category": "military helmet",
+      "label": "military helmet",
+      "desc": "Olive green military helmet with mesh netting texture",
+      "pos": [
+        3.2948,
+        0.9112,
+        -1.8162
+      ],
+      "size": [
+        0.2899,
+        0.1977,
+        0.3158
+      ],
+      "rot": [
+        1.0,
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_14"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_34",
+      "category": "military helmet",
+      "label": "military helmet",
+      "desc": "Olive green military helmet with mesh netting texture",
+      "pos": [
+        -0.2896,
+        0.5289,
+        -2.6916
+      ],
+      "size": [
+        0.2899,
+        0.1977,
+        0.3158
+      ],
+      "rot": [
+        -0.00149,
+        -6.2e-05,
+        -0.041754,
+        0.999127
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_45"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_35",
+      "category": "office cardboard box",
+      "label": "office cardboard box",
+      "desc": "A brown cardboard office box with recycling symbol and blue label area",
+      "pos": [
+        -3.3472,
+        1.9989,
+        -2.6302
+      ],
+      "size": [
+        0.4686,
+        0.2486,
+        0.3378
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_44"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_36",
+      "category": "flamethrower",
+      "label": "flamethrower",
+      "desc": "Olive green military flamethrower with dual fuel tanks and shoulder straps",
+      "pos": [
+        3.3863,
+        0.0,
+        -0.6814
+      ],
+      "size": [
+        1.3062,
+        0.8876,
+        0.8049
+      ],
+      "rot": [
+        -0.0,
+        -0.46782,
+        -0.0,
+        0.883824
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_37",
+      "category": "discarded wooden board",
+      "label": "discarded wooden board",
+      "desc": "Two weathered brown wooden planks with worn surfaces",
+      "pos": [
+        -2.4723,
+        0.0073,
+        -1.0545
+      ],
+      "size": [
+        2.9816,
+        0.0365,
+        0.9257
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.002449,
+        0.999997
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_38",
+      "category": "chandelier",
+      "label": "chandelier",
+      "desc": "A minimalist pendant light with gray concrete cone shade and dark cord",
+      "pos": [
+        0.0042,
+        2.8813,
+        -0.9701
+      ],
+      "size": [
+        0.1412,
+        0.9687,
+        0.141
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_39",
+      "category": "military box",
+      "label": "military box",
+      "desc": "Olive green metal ammunition box with hinged lid and side handle",
+      "pos": [
+        -3.6406,
+        1.0377,
+        -2.1396
+      ],
+      "size": [
+        0.2814,
+        0.1492,
+        0.1202
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_44"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_40",
+      "category": "military box",
+      "label": "military box",
+      "desc": "Olive green metal ammunition box with hinged lid and side handle",
+      "pos": [
+        -3.4688,
+        1.0377,
+        -2.1386
+      ],
+      "size": [
+        0.2814,
+        0.1492,
+        0.1202
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_44"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_41",
+      "category": "military box",
+      "label": "military box",
+      "desc": "Open olive green military ammo box filled with rifle cartridges",
+      "pos": [
+        -3.3787,
+        1.0377,
+        -2.5103
+      ],
+      "size": [
+        0.2814,
+        0.1428,
+        0.2272
+      ],
+      "rot": [
+        -0.0,
+        0.416501,
+        0.0,
+        0.909135
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_44"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_42",
+      "category": "heavy machine gun",
+      "label": "heavy machine gun",
+      "desc": "Dark gray heavy machine gun with long barrel and tactical rail system",
+      "pos": [
+        -1.3675,
+        0.7903,
+        -3.6965
+      ],
+      "size": [
+        1.485,
+        0.1828,
+        0.2527
+      ],
+      "rot": [
+        -0.000854,
+        0.0,
+        0.000365,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_8"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_43",
+      "category": "a stack of sticky notes",
+      "label": "a stack of sticky notes",
+      "desc": "A stack of beige sticky notes with slightly curled top pages",
+      "pos": [
+        -3.2506,
+        1.0377,
+        -2.0194
+      ],
+      "size": [
+        0.05,
+        0.0315,
+        0.0501
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_44"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_44",
+      "category": "storage rack",
+      "label": "storage rack",
+      "desc": "A tall dark brown wooden four-tier open storage shelf with minimalist design",
+      "pos": [
+        -3.4779,
+        0.0,
+        -2.7727
+      ],
+      "size": [
+        1.8819,
+        2.9856,
+        0.7674
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_45",
+      "category": "multi person sofa",
+      "label": "multi person sofa",
+      "desc": "Worn gray three-seater sofa with distressed fabric texture",
+      "pos": [
+        0.4007,
+        0.0,
+        -2.8426
+      ],
+      "size": [
+        2.5551,
+        1.1428,
+        1.0492
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    }
+  ],
+  "scene_complexity": "S2_medium"
+}

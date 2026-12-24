@@ -1,0 +1,839 @@
+{
+  "room_type": "living_room",
+  "room_id": "e2a_living_room",
+  "layout_mode": "single_room",
+  "source": "e2a",
+  "room_envelope": {
+    "bounds_bottom": [
+      [
+        -5.8924,
+        0.0,
+        1.6496
+      ],
+      [
+        2.756,
+        0.0,
+        1.6496
+      ],
+      [
+        2.756,
+        0.0,
+        -6.2628
+      ],
+      [
+        -5.8924,
+        0.0,
+        -6.2628
+      ]
+    ],
+    "bounds_top": [
+      [
+        -5.8924,
+        2.95,
+        1.6496
+      ],
+      [
+        2.756,
+        2.95,
+        1.6496
+      ],
+      [
+        2.756,
+        2.95,
+        -6.2628
+      ],
+      [
+        -5.8924,
+        2.95,
+        -6.2628
+      ]
+    ]
+  },
+  "floor": {
+    "id": "floor",
+    "polygon": [
+      [
+        -5.8924,
+        0.0,
+        1.6496
+      ],
+      [
+        2.756,
+        0.0,
+        1.6496
+      ],
+      [
+        2.756,
+        0.0,
+        -6.2628
+      ],
+      [
+        -5.8924,
+        0.0,
+        -6.2628
+      ]
+    ]
+  },
+  "walls": [
+    {
+      "id": "e2a_living_room_north",
+      "room_id": "e2a_living_room",
+      "direction": "north",
+      "segment": [
+        [
+          -5.8924,
+          1.6496
+        ],
+        [
+          2.756,
+          1.6496
+        ]
+      ],
+      "polygon": [
+        [
+          -5.8924,
+          0.0,
+          1.6496
+        ],
+        [
+          -5.8924,
+          2.95,
+          1.6496
+        ],
+        [
+          2.756,
+          2.95,
+          1.6496
+        ],
+        [
+          2.756,
+          0.0,
+          1.6496
+        ]
+      ],
+      "width": 8.6485,
+      "height": 2.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "e2a_living_room_east",
+      "room_id": "e2a_living_room",
+      "direction": "east",
+      "segment": [
+        [
+          2.756,
+          1.6496
+        ],
+        [
+          2.756,
+          -6.2628
+        ]
+      ],
+      "polygon": [
+        [
+          2.756,
+          0.0,
+          1.6496
+        ],
+        [
+          2.756,
+          2.95,
+          1.6496
+        ],
+        [
+          2.756,
+          2.95,
+          -6.2628
+        ],
+        [
+          2.756,
+          0.0,
+          -6.2628
+        ]
+      ],
+      "width": 7.9125,
+      "height": 2.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "e2a_living_room_south",
+      "room_id": "e2a_living_room",
+      "direction": "south",
+      "segment": [
+        [
+          2.756,
+          -6.2628
+        ],
+        [
+          -5.8924,
+          -6.2628
+        ]
+      ],
+      "polygon": [
+        [
+          2.756,
+          0.0,
+          -6.2628
+        ],
+        [
+          2.756,
+          2.95,
+          -6.2628
+        ],
+        [
+          -5.8924,
+          2.95,
+          -6.2628
+        ],
+        [
+          -5.8924,
+          0.0,
+          -6.2628
+        ]
+      ],
+      "width": 8.6485,
+      "height": 2.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        -1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "e2a_living_room_west",
+      "room_id": "e2a_living_room",
+      "direction": "west",
+      "segment": [
+        [
+          -5.8924,
+          -6.2628
+        ],
+        [
+          -5.8924,
+          1.6496
+        ]
+      ],
+      "polygon": [
+        [
+          -5.8924,
+          0.0,
+          -6.2628
+        ],
+        [
+          -5.8924,
+          2.95,
+          -6.2628
+        ],
+        [
+          -5.8924,
+          2.95,
+          1.6496
+        ],
+        [
+          -5.8924,
+          0.0,
+          1.6496
+        ]
+      ],
+      "width": 7.9125,
+      "height": 2.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        -1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    }
+  ],
+  "objects": [
+    {
+      "uid": "obj_2",
+      "category": "television",
+      "label": "television",
+      "desc": "television",
+      "pos": [
+        -4.6406,
+        0.6956,
+        -2.2058
+      ],
+      "size": [
+        0.0774,
+        0.9624,
+        1.693
+      ],
+      "rot": [
+        0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_3",
+      "category": "wall mirror",
+      "label": "wall mirror",
+      "desc": "wall mirror",
+      "pos": [
+        -1.6458,
+        1.1078,
+        -5.511
+      ],
+      "size": [
+        1.2036,
+        1.1845,
+        0.0368
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_4",
+      "category": "potted plant",
+      "label": "potted plant",
+      "desc": "potted plant",
+      "pos": [
+        1.5241,
+        0.0167,
+        -4.9482
+      ],
+      "size": [
+        0.686,
+        1.8107,
+        1.0037
+      ],
+      "rot": [
+        0.0,
+        0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_5",
+      "category": "sectional twin sofa",
+      "label": "sectional twin sofa",
+      "desc": "sectional twin sofa",
+      "pos": [
+        -2.2801,
+        0.032,
+        -3.8056
+      ],
+      "size": [
+        1.5333,
+        0.6838,
+        0.9204
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_6",
+      "category": "sectional quad sofa",
+      "label": "sectional quad sofa",
+      "desc": "sectional quad sofa",
+      "pos": [
+        0.8625,
+        0.0322,
+        -1.1046
+      ],
+      "size": [
+        1.2361,
+        0.9983,
+        3.7143
+      ],
+      "rot": [
+        0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_7",
+      "category": "potted plant",
+      "label": "potted plant",
+      "desc": "potted plant",
+      "pos": [
+        -3.9909,
+        0.0167,
+        -4.9655
+      ],
+      "size": [
+        1.0037,
+        1.8107,
+        0.686
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_8",
+      "category": "table lamp",
+      "label": "table lamp",
+      "desc": "table lamp",
+      "pos": [
+        -1.2806,
+        0.4812,
+        0.4372
+      ],
+      "size": [
+        0.2759,
+        0.4705,
+        0.2745
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_9",
+      "category": "armchair",
+      "label": "armchair",
+      "desc": "armchair",
+      "pos": [
+        -3.4531,
+        0.0322,
+        0.1833
+      ],
+      "size": [
+        1.3419,
+        0.773,
+        1.3745
+      ],
+      "rot": [
+        0.0,
+        0.936909,
+        -0.0,
+        0.349574
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_10",
+      "category": "table lamp",
+      "label": "table lamp",
+      "desc": "table lamp",
+      "pos": [
+        -0.6537,
+        0.0322,
+        -3.9969
+      ],
+      "size": [
+        0.2654,
+        0.8208,
+        0.2719
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_11",
+      "category": "armchair",
+      "label": "armchair",
+      "desc": "armchair",
+      "pos": [
+        -2.1987,
+        0.0322,
+        0.443
+      ],
+      "size": [
+        0.9204,
+        0.8252,
+        0.8401
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        -0.0,
+        -0.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_12",
+      "category": "coffee table",
+      "label": "coffee table",
+      "desc": "coffee table",
+      "pos": [
+        -2.1425,
+        0.0322,
+        -1.6817
+      ],
+      "size": [
+        1.1,
+        0.3536,
+        1.0489
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_13",
+      "category": "wall bookcase",
+      "label": "wall bookcase",
+      "desc": "wall bookcase",
+      "pos": [
+        -4.4457,
+        0.0167,
+        -4.2395
+      ],
+      "size": [
+        0.4166,
+        2.6022,
+        1.6162
+      ],
+      "rot": [
+        0.0,
+        0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_14",
+      "category": "side table",
+      "label": "side table",
+      "desc": "side table",
+      "pos": [
+        -1.3079,
+        0.0322,
+        0.4399
+      ],
+      "size": [
+        0.4838,
+        0.4472,
+        0.4805
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_15",
+      "category": "wall bookcase",
+      "label": "wall bookcase",
+      "desc": "wall bookcase",
+      "pos": [
+        -4.4128,
+        0.0167,
+        -0.0824
+      ],
+      "size": [
+        0.4983,
+        2.6135,
+        1.8047
+      ],
+      "rot": [
+        0.0,
+        0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_16",
+      "category": "side table",
+      "label": "side table",
+      "desc": "side table",
+      "pos": [
+        -2.9074,
+        0.0322,
+        0.5686
+      ],
+      "size": [
+        0.4161,
+        0.8186,
+        0.3678
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_17",
+      "category": "shoe storage",
+      "label": "shoe storage",
+      "desc": "shoe storage",
+      "pos": [
+        -1.6484,
+        0.0167,
+        -5.3568
+      ],
+      "size": [
+        1.4494,
+        0.712,
+        0.475
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_18",
+      "category": "floor lamp",
+      "label": "floor lamp",
+      "desc": "floor lamp",
+      "pos": [
+        -3.6848,
+        0.0167,
+        0.3383
+      ],
+      "size": [
+        0.9819,
+        1.6236,
+        1.1661
+      ],
+      "rot": [
+        0.0,
+        0.951057,
+        -0.0,
+        0.309017
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_19",
+      "category": "coffee table",
+      "label": "coffee table",
+      "desc": "coffee table",
+      "pos": [
+        -1.1559,
+        0.0322,
+        -3.739
+      ],
+      "size": [
+        0.4397,
+        0.4064,
+        0.4368
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_20",
+      "category": "console table",
+      "label": "console table",
+      "desc": "console table",
+      "pos": [
+        -4.6082,
+        0.0167,
+        -2.214
+      ],
+      "size": [
+        0.5007,
+        0.4226,
+        2.4956
+      ],
+      "rot": [
+        0.0,
+        0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_21",
+      "category": "area rug",
+      "label": "area rug",
+      "desc": "area rug",
+      "pos": [
+        0.3718,
+        0.083,
+        -4.9588
+      ],
+      "size": [
+        1.2811,
+        0.0198,
+        0.8776
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_22",
+      "category": "area rug",
+      "label": "area rug",
+      "desc": "area rug",
+      "pos": [
+        -1.4995,
+        0.0,
+        -1.7141
+      ],
+      "size": [
+        3.9934,
+        0.0198,
+        4.1804
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_23",
+      "category": "wall mirror",
+      "label": "wall mirror",
+      "desc": "wall mirror",
+      "pos": [
+        -1.6456,
+        1.6415,
+        -5.4695
+      ],
+      "size": [
+        0.546,
+        0.091,
+        0.546
+      ],
+      "rot": [
+        0.5,
+        -0.5,
+        0.5,
+        -0.5
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    }
+  ],
+  "scene_complexity": "S1_simple",
+  "calibration_scale_factor": 1.82
+}

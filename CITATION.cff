@@ -1,0 +1,57 @@
+cff-version: 1.2.0
+message: "If you use MUSE or AuthorBench in your research, please cite our ICLR 2027 paper."
+title: "MUSE: Agentic 3D Scene Authoring via Memory-Grounded Incremental Requirement Satisfaction"
+type: software
+authors:
+  - family-names: "Xu"
+    given-names: "Ruijie"
+    affiliation: "East China Normal University"
+  - family-names: "Zhu"
+    given-names: "Xinnan"
+    affiliation: "East China Normal University"
+  - family-names: "Ying"
+    given-names: "Jiayu"
+    affiliation: "East China Normal University"
+  - family-names: "Dong"
+    given-names: "Daoguo"
+    affiliation: "Fudan University"
+  - family-names: "Ji"
+    given-names: "Yuzhou"
+    affiliation: "Shanghai Jiao Tong University"
+  - family-names: "Tan"
+    given-names: "Xin"
+    affiliation: "East China Normal University"
+repository-code: "https://github.com/xujay11111/MUSE"
+url: "https://xujay11111.github.io/muse_githubio/"
+license: "MIT"
+abstract: >
+  Official repository for MUSE (ICLR 2027), featuring the memory-grounded
+  closed-loop 3D scene authoring runtime, MUSE Studio interactive workbench,
+  AuthorBench benchmarks with lightweight geometry-only source scenes, and a
+  standalone decoupled AuthorBench scorer.
+keywords:
+  - 3d scene authoring
+  - 3d scene editing
+  - agentic framework
+  - embodied ai
+  - authorbench
+  - iclr 2027
+preferred-citation:
+  type: conference-paper
+  title: "MUSE: Agentic 3D Scene Authoring via Memory-Grounded Incremental Requirement Satisfaction"
+  authors:
+    - family-names: "Xu"
+      given-names: "Ruijie"
+    - family-names: "Zhu"
+      given-names: "Xinnan"
+    - family-names: "Ying"
+      given-names: "Jiayu"
+    - family-names: "Dong"
+      given-names: "Daoguo"
+    - family-names: "Ji"
+      given-names: "Yuzhou"
+    - family-names: "Tan"
+      given-names: "Xin"
+  collection-title: "International Conference on Learning Representations (ICLR)"
+  year: 2027
+  url: "https://arxiv.org/abs/2606.14168"

@@ -1,0 +1,1412 @@
+{
+  "room_type": "dining_room",
+  "room_id": "imaginarium_diningroom_09",
+  "layout_mode": "single_room",
+  "source": "imaginarium",
+  "room_envelope": {
+    "bounds_bottom": [
+      [
+        -4.0588,
+        0.0,
+        0.8104
+      ],
+      [
+        0.779,
+        0.0,
+        0.8104
+      ],
+      [
+        0.779,
+        0.0,
+        -3.1499
+      ],
+      [
+        -4.0588,
+        0.0,
+        -3.1499
+      ]
+    ],
+    "bounds_top": [
+      [
+        -4.0588,
+        4.0,
+        0.8104
+      ],
+      [
+        0.779,
+        4.0,
+        0.8104
+      ],
+      [
+        0.779,
+        4.0,
+        -3.1499
+      ],
+      [
+        -4.0588,
+        4.0,
+        -3.1499
+      ]
+    ]
+  },
+  "floor": {
+    "id": "floor",
+    "polygon": [
+      [
+        -4.0588,
+        0.0,
+        0.8104
+      ],
+      [
+        0.779,
+        0.0,
+        0.8104
+      ],
+      [
+        0.779,
+        0.0,
+        -3.1499
+      ],
+      [
+        -4.0588,
+        0.0,
+        -3.1499
+      ]
+    ]
+  },
+  "walls": [
+    {
+      "id": "imaginarium_diningroom_09_north",
+      "room_id": "imaginarium_diningroom_09",
+      "direction": "north",
+      "segment": [
+        [
+          -4.0588,
+          0.8104
+        ],
+        [
+          0.779,
+          0.8104
+        ]
+      ],
+      "polygon": [
+        [
+          -4.0588,
+          0.0,
+          0.8104
+        ],
+        [
+          -4.0588,
+          4.0,
+          0.8104
+        ],
+        [
+          0.779,
+          4.0,
+          0.8104
+        ],
+        [
+          0.779,
+          0.0,
+          0.8104
+        ]
+      ],
+      "width": 4.8378,
+      "height": 4.0,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_diningroom_09_east",
+      "room_id": "imaginarium_diningroom_09",
+      "direction": "east",
+      "segment": [
+        [
+          0.779,
+          0.8104
+        ],
+        [
+          0.779,
+          -3.1499
+        ]
+      ],
+      "polygon": [
+        [
+          0.779,
+          0.0,
+          0.8104
+        ],
+        [
+          0.779,
+          4.0,
+          0.8104
+        ],
+        [
+          0.779,
+          4.0,
+          -3.1499
+        ],
+        [
+          0.779,
+          0.0,
+          -3.1499
+        ]
+      ],
+      "width": 3.9603,
+      "height": 4.0,
+      "thickness": 0.08,
+      "outward_normal": [
+        1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_diningroom_09_south",
+      "room_id": "imaginarium_diningroom_09",
+      "direction": "south",
+      "segment": [
+        [
+          0.779,
+          -3.1499
+        ],
+        [
+          -4.0588,
+          -3.1499
+        ]
+      ],
+      "polygon": [
+        [
+          0.779,
+          0.0,
+          -3.1499
+        ],
+        [
+          0.779,
+          4.0,
+          -3.1499
+        ],
+        [
+          -4.0588,
+          4.0,
+          -3.1499
+        ],
+        [
+          -4.0588,
+          0.0,
+          -3.1499
+        ]
+      ],
+      "width": 4.8378,
+      "height": 4.0,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        -1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_diningroom_09_west",
+      "room_id": "imaginarium_diningroom_09",
+      "direction": "west",
+      "segment": [
+        [
+          -4.0588,
+          -3.1499
+        ],
+        [
+          -4.0588,
+          0.8104
+        ]
+      ],
+      "polygon": [
+        [
+          -4.0588,
+          0.0,
+          -3.1499
+        ],
+        [
+          -4.0588,
+          4.0,
+          -3.1499
+        ],
+        [
+          -4.0588,
+          4.0,
+          0.8104
+        ],
+        [
+          -4.0588,
+          0.0,
+          0.8104
+        ]
+      ],
+      "width": 3.9603,
+      "height": 4.0,
+      "thickness": 0.08,
+      "outward_normal": [
+        -1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    }
+  ],
+  "objects": [
+    {
+      "uid": "obj_1",
+      "category": "display cabinet",
+      "label": "display cabinet",
+      "desc": "Tall dark wood display cabinet with carved fretwork shelves and lower storage doors",
+      "pos": [
+        -2.2194,
+        0.0,
+        -2.7513
+      ],
+      "size": [
+        0.937,
+        2.1316,
+        0.4046
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_2",
+      "category": "desk",
+      "label": "desk",
+      "desc": "Dark wood Asian-style console table with three decorative brass pull drawers and paneled lower storage",
+      "pos": [
+        0.4147,
+        0.0,
+        -1.4316
+      ],
+      "size": [
+        1.6457,
+        0.7403,
+        0.4288
+      ],
+      "rot": [
+        0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_3",
+      "category": "coffee table",
+      "label": "coffee table",
+      "desc": "A large oval walnut coffee table with ornate carved double pedestal base",
+      "pos": [
+        -2.1597,
+        0.0,
+        -0.7593
+      ],
+      "size": [
+        2.1532,
+        0.672,
+        0.8969
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_4",
+      "category": "storage locker",
+      "label": "storage locker",
+      "desc": "Dark walnut wooden chest with Gothic arched details and three drawers",
+      "pos": [
+        -1.0114,
+        0.0,
+        -2.8072
+      ],
+      "size": [
+        1.2014,
+        1.212,
+        0.5807
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_5",
+      "category": "book",
+      "label": "book",
+      "desc": "A finance book with gray and white cover featuring road landscape imagery",
+      "pos": [
+        -2.4829,
+        1.6208,
+        -2.7763
+      ],
+      "size": [
+        0.1958,
+        0.0256,
+        0.2979
+      ],
+      "rot": [
+        0.000104,
+        0.119123,
+        0.00156,
+        0.992878
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_1"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_6",
+      "category": "book",
+      "label": "book",
+      "desc": "A white modern architecture book with minimalist geometric cover design",
+      "pos": [
+        -2.485,
+        1.5958,
+        -2.7564
+      ],
+      "size": [
+        0.2103,
+        0.0253,
+        0.3012
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_1"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_7",
+      "category": "wall mounted picture frame",
+      "label": "wall mounted picture frame",
+      "desc": "Rose gold metal frame displaying delicate pink pressed flower artwork",
+      "pos": [
+        -2.2351,
+        1.5958,
+        -2.7341
+      ],
+      "size": [
+        0.1147,
+        0.1477,
+        0.1003
+      ],
+      "rot": [
+        -0.0,
+        -0.155892,
+        -0.0,
+        0.987774
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_1"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_8",
+      "category": "small potted plant",
+      "label": "small potted plant",
+      "desc": "Vibrant green rosemary plant in white ceramic pot with saucer",
+      "pos": [
+        -1.9483,
+        2.1266,
+        -2.7553
+      ],
+      "size": [
+        0.2573,
+        0.4399,
+        0.256
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_1"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_9",
+      "category": "small potted plant",
+      "label": "small potted plant",
+      "desc": "Lush green philodendron with white-veined leaves in textured gray ceramic pot",
+      "pos": [
+        -1.9826,
+        1.0988,
+        -2.7042
+      ],
+      "size": [
+        0.289,
+        0.3623,
+        0.3084
+      ],
+      "rot": [
+        -1e-06,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_1"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_10",
+      "category": "large potted plant",
+      "label": "large potted plant",
+      "desc": "Fan palm plant in concrete pot with white wooden stand and pebbles",
+      "pos": [
+        0.083,
+        0.0,
+        -2.6235
+      ],
+      "size": [
+        0.6999,
+        1.2309,
+        0.6798
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_11",
+      "category": "desktop table lamp",
+      "label": "desktop table lamp",
+      "desc": "Modern table lamp with natural wood base and tapered beige linen shade",
+      "pos": [
+        -1.4927,
+        1.212,
+        -2.7782
+      ],
+      "size": [
+        0.2148,
+        0.4491,
+        0.2144
+      ],
+      "rot": [
+        -2e-06,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_4"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_12",
+      "category": "backrest chair",
+      "label": "backrest chair",
+      "desc": "Brown wooden chair with curved bentwood armrests and floral upholstered seat",
+      "pos": [
+        -3.2768,
+        0.0,
+        -1.0996
+      ],
+      "size": [
+        0.474,
+        0.8395,
+        0.467
+      ],
+      "rot": [
+        0.0,
+        0.408854,
+        -0.0,
+        0.9126
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_13",
+      "category": "backrest chair",
+      "label": "backrest chair",
+      "desc": "Brown wooden chair with curved bentwood armrests and floral upholstered seat",
+      "pos": [
+        -2.4063,
+        0.0,
+        0.0595
+      ],
+      "size": [
+        0.474,
+        0.8395,
+        0.467
+      ],
+      "rot": [
+        0.0,
+        0.984579,
+        -0.0,
+        -0.174942
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_14",
+      "category": "backrest chair",
+      "label": "backrest chair",
+      "desc": "Brown wooden chair with curved bentwood armrests and floral upholstered seat",
+      "pos": [
+        -1.4054,
+        0.0,
+        -0.1952
+      ],
+      "size": [
+        0.474,
+        0.8395,
+        0.467
+      ],
+      "rot": [
+        0.0,
+        0.925589,
+        -0.0,
+        -0.378529
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_15",
+      "category": "backrest chair",
+      "label": "backrest chair",
+      "desc": "Brown wooden chair with curved bentwood armrests and floral upholstered seat",
+      "pos": [
+        -1.3642,
+        0.0,
+        -1.5302
+      ],
+      "size": [
+        0.474,
+        0.8395,
+        0.467
+      ],
+      "rot": [
+        0.0,
+        -0.179148,
+        -0.0,
+        0.983822
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_16",
+      "category": "plate",
+      "label": "plate",
+      "desc": "Three nested matte black ceramic plates with smooth concentric design",
+      "pos": [
+        0.3973,
+        0.7168,
+        -2.0224
+      ],
+      "size": [
+        0.237,
+        0.0318,
+        0.2371
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_2"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_17",
+      "category": "plate",
+      "label": "plate",
+      "desc": "Three nested matte black ceramic plates with smooth concentric design",
+      "pos": [
+        -2.9054,
+        0.672,
+        -0.5875
+      ],
+      "size": [
+        0.237,
+        0.0318,
+        0.2371
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_3"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_18",
+      "category": "cup",
+      "label": "cup",
+      "desc": "A white ceramic cup with spiral ribbed texture and handle",
+      "pos": [
+        -1.6039,
+        0.672,
+        -1.0879
+      ],
+      "size": [
+        0.1051,
+        0.0653,
+        0.1258
+      ],
+      "rot": [
+        -0.0,
+        0.957997,
+        -0.0,
+        0.286777
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_3"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_19",
+      "category": "food",
+      "label": "food",
+      "desc": "Three pale pink marshmallow treats on a white plate",
+      "pos": [
+        -1.4985,
+        0.672,
+        -0.5158
+      ],
+      "size": [
+        0.1867,
+        0.0706,
+        0.1867
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_3"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_20",
+      "category": "plastic bottle",
+      "label": "plastic bottle",
+      "desc": "A translucent white plastic bottle with horizontal ribbed texture and cylindrical cap",
+      "pos": [
+        -1.484,
+        0.672,
+        -0.8156
+      ],
+      "size": [
+        0.0837,
+        0.2825,
+        0.0836
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_3"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_21",
+      "category": "snack",
+      "label": "snack",
+      "desc": "White bowl filled with round orange-colored fruits or snacks",
+      "pos": [
+        -2.4167,
+        1.1077,
+        -2.7647
+      ],
+      "size": [
+        0.2536,
+        0.1464,
+        0.2527
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_1"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_22",
+      "category": "small potted plant",
+      "label": "small potted plant",
+      "desc": "Green succulent in white textured ceramic pot",
+      "pos": [
+        0.3725,
+        0.7168,
+        -0.8389
+      ],
+      "size": [
+        0.2294,
+        0.2241,
+        0.1774
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_2"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_23",
+      "category": "teapot",
+      "label": "teapot",
+      "desc": "A white porcelain teapot with flame-shaped finial and dual handles",
+      "pos": [
+        -2.8596,
+        0.669,
+        -0.9407
+      ],
+      "size": [
+        0.1809,
+        0.1736,
+        0.1375
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_3"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_24",
+      "category": "food sack",
+      "label": "food sack",
+      "desc": "A beige burlap sack filled with dark round objects",
+      "pos": [
+        0.3266,
+        0.0,
+        -0.3251
+      ],
+      "size": [
+        0.5792,
+        0.6949,
+        0.538
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_25",
+      "category": "cutlery set",
+      "label": "cutlery set",
+      "desc": "A stack of white marble-textured plates with subtle red speckles",
+      "pos": [
+        -2.025,
+        0.672,
+        -0.9246
+      ],
+      "size": [
+        0.2009,
+        0.0419,
+        0.2008
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_3"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_26",
+      "category": "fruit basket",
+      "label": "fruit basket",
+      "desc": "White perforated ceramic fruit bowl filled with assorted fresh fruits",
+      "pos": [
+        0.4062,
+        0.7416,
+        -1.7258
+      ],
+      "size": [
+        0.2406,
+        0.1299,
+        0.2285
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_2"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_27",
+      "category": "microwave oven",
+      "label": "microwave oven",
+      "desc": "A white textured microwave oven with rectangular window and dual control knobs",
+      "pos": [
+        0.4061,
+        0.7168,
+        -1.2912
+      ],
+      "size": [
+        0.415,
+        0.2468,
+        0.3012
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_2"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_28",
+      "category": "teacup",
+      "label": "teacup",
+      "desc": "White porcelain teacup and saucer with gray floral pattern and gold trim",
+      "pos": [
+        -2.4793,
+        0.672,
+        -0.4272
+      ],
+      "size": [
+        0.149,
+        0.0704,
+        0.1554
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_3"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_29",
+      "category": "boxed food",
+      "label": "boxed food",
+      "desc": "Nestl\u00e9 Fitness chocolate cereal box with brown and cream design",
+      "pos": [
+        -1.962,
+        1.5958,
+        -2.7513
+      ],
+      "size": [
+        0.138,
+        0.197,
+        0.0357
+      ],
+      "rot": [
+        -0.0,
+        -0.685413,
+        -0.0,
+        0.728154
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_1"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_30",
+      "category": "boxed food",
+      "label": "boxed food",
+      "desc": "Light blue Kellogg's Rice Krispies cereal box with colorful cartoon characters",
+      "pos": [
+        -1.8754,
+        1.5958,
+        -2.7337
+      ],
+      "size": [
+        0.1371,
+        0.2094,
+        0.0391
+      ],
+      "rot": [
+        -0.0,
+        -0.756362,
+        -0.0,
+        0.654153
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_1"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_31",
+      "category": "fruit",
+      "label": "fruit",
+      "desc": "A green watermelon with dark striped pattern",
+      "pos": [
+        -2.5178,
+        0.672,
+        -0.8694
+      ],
+      "size": [
+        0.3391,
+        0.2456,
+        0.2457
+      ],
+      "rot": [
+        0.0,
+        -0.448852,
+        -0.0,
+        0.893606
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_3"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_32",
+      "category": "carpet",
+      "label": "carpet",
+      "desc": "A terracotta Persian-style carpet with gray medallion and corner motifs",
+      "pos": [
+        -1.7277,
+        0.0,
+        -1.3736
+      ],
+      "size": [
+        3.3144,
+        0.01,
+        2.2447
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_33",
+      "category": "trash bin",
+      "label": "trash bin",
+      "desc": "A simple black plastic cylindrical waste bin with rolled rim",
+      "pos": [
+        -3.0239,
+        0.0,
+        -0.5545
+      ],
+      "size": [
+        0.2407,
+        0.28,
+        0.242
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_34",
+      "category": "beverage bottle",
+      "label": "beverage bottle",
+      "desc": "Dark brown glass bottle with red and white label band",
+      "pos": [
+        -2.0829,
+        1.5958,
+        -2.7972
+      ],
+      "size": [
+        0.0694,
+        0.2739,
+        0.0694
+      ],
+      "rot": [
+        -0.0,
+        0.668975,
+        0.0,
+        0.743285
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_1"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_35",
+      "category": "curtain",
+      "label": "curtain",
+      "desc": "A taupe linen tab-top curtain panel with wooden rod and finials",
+      "pos": [
+        0.7301,
+        0.4582,
+        -0.7026
+      ],
+      "size": [
+        1.4475,
+        1.9194,
+        0.0822
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_36",
+      "category": "curtain",
+      "label": "curtain",
+      "desc": "A taupe linen tab-top curtain panel with wooden rod and finials",
+      "pos": [
+        0.7301,
+        0.4582,
+        -2.2164
+      ],
+      "size": [
+        1.4475,
+        1.9194,
+        0.0822
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_37",
+      "category": "fruit",
+      "label": "fruit",
+      "desc": "A round orange peach with characteristic center seam",
+      "pos": [
+        0.3936,
+        0.9622,
+        -1.3735
+      ],
+      "size": [
+        0.0823,
+        0.0808,
+        0.0807
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_2"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_38",
+      "category": "wall mounted picture frame",
+      "label": "wall mounted picture frame",
+      "desc": "A black and white portrait photograph of a seated man in dark t-shirt",
+      "pos": [
+        -0.9236,
+        1.2027,
+        -3.0547
+      ],
+      "size": [
+        0.7839,
+        1.2032,
+        0.03
+      ],
+      "rot": [
+        -0.029033,
+        0.0,
+        -0.0,
+        0.999578
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_4"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_39",
+      "category": "frying pan",
+      "label": "frying pan",
+      "desc": "A dark gray non-stick frying pan with flat base and low sides",
+      "pos": [
+        -1.9158,
+        0.672,
+        -0.4708
+      ],
+      "size": [
+        0.3158,
+        0.0323,
+        0.5354
+      ],
+      "rot": [
+        -0.0,
+        0.269149,
+        -0.0,
+        0.963099
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_3"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_40",
+      "category": "desktop tissue box",
+      "label": "desktop tissue box",
+      "desc": "White rectangular tissue box with floral pattern and tissues",
+      "pos": [
+        -2.3775,
+        0.672,
+        -0.6634
+      ],
+      "size": [
+        0.2,
+        0.1249,
+        0.1
+      ],
+      "rot": [
+        0.0,
+        -0.260623,
+        -0.0,
+        0.965441
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_3"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_41",
+      "category": "speaker",
+      "label": "speaker",
+      "desc": "A vintage wooden bookshelf speaker with dual drivers and dark walnut finish",
+      "pos": [
+        -0.5863,
+        1.212,
+        -2.7209
+      ],
+      "size": [
+        0.254,
+        0.4044,
+        0.292
+      ],
+      "rot": [
+        0.0,
+        -0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_4"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_42",
+      "category": "vase",
+      "label": "vase",
+      "desc": "A dark brown teardrop-shaped vase with angled cylindrical neck",
+      "pos": [
+        -2.4182,
+        2.1266,
+        -2.7568
+      ],
+      "size": [
+        0.1215,
+        0.2514,
+        0.121
+      ],
+      "rot": [
+        0.0,
+        0.426348,
+        -0.0,
+        0.904559
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_1"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_43",
+      "category": "chandelier",
+      "label": "chandelier",
+      "desc": "Cylindrical woven rattan pendant lamp with ribbed texture",
+      "pos": [
+        -2.2347,
+        1.8878,
+        -0.889
+      ],
+      "size": [
+        0.2993,
+        0.7175,
+        0.2985
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    }
+  ],
+  "scene_complexity": "S2_medium"
+}

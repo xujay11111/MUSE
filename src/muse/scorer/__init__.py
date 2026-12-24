@@ -1,0 +1,98 @@
+"""Standalone, decoupled AuthorBench scorer package (zero ``VIGA_agent`` dependencies)."""
+
+from __future__ import annotations
+
+from .evaluator import (
+    SUMMARY_TSV_COLUMNS,
+    AuthorBenchScorer,
+    ScorerConfig,
+    evaluate_case,
+    summarize_breakdowns,
+    summarize_construction_main,
+    summarize_editing_main,
+    summarize_goal_kinds,
+    summarize_overall,
+    summarize_results,
+    summary_tsv_rows,
+)
+from .geometry import (
+    SceneObjectView,
+    build_footprint,
+    direction_relation_holds,
+    extract_yaw,
+    footprint_overlap_ratio_xz,
+    geometry_unchanged,
+    obb_corners_3d,
+    point_in_polygon_xz,
+    rotation_l1_delta,
+    rotation_matrix_from_rot,
+)
+from .matcher import (
+    CaseAwareLabelMatcher,
+    build_case_label_matcher,
+    collect_scene_object_views,
+    load_taxonomy,
+)
+from .physics import PhysicsResult, evaluate_physics, obb_boxes_collide, obb_is_oob
+from .predicates import (
+    ALL_FAMILIES,
+    GOAL_KIND_FAMILY,
+    PredicateThresholds,
+    check_scene_goals,
+    compute_ucr,
+    evaluate_preserve_checks,
+    linear_sum_assignment_min_cost,
+)
+from .schema import (
+    DEFAULT_CEILING_HEIGHT,
+    RoomContext,
+    WallSegment,
+    extract_room_context,
+    load_benchmark_cases,
+    normalize_scene,
+)
+
+__all__ = [
+    "ALL_FAMILIES",
+    "AuthorBenchScorer",
+    "CaseAwareLabelMatcher",
+    "DEFAULT_CEILING_HEIGHT",
+    "GOAL_KIND_FAMILY",
+    "PhysicsResult",
+    "PredicateThresholds",
+    "RoomContext",
+    "SUMMARY_TSV_COLUMNS",
+    "SceneObjectView",
+    "ScorerConfig",
+    "WallSegment",
+    "build_case_label_matcher",
+    "build_footprint",
+    "check_scene_goals",
+    "collect_scene_object_views",
+    "compute_ucr",
+    "direction_relation_holds",
+    "evaluate_case",
+    "evaluate_physics",
+    "evaluate_preserve_checks",
+    "extract_room_context",
+    "extract_yaw",
+    "footprint_overlap_ratio_xz",
+    "geometry_unchanged",
+    "linear_sum_assignment_min_cost",
+    "load_benchmark_cases",
+    "load_taxonomy",
+    "normalize_scene",
+    "obb_boxes_collide",
+    "obb_corners_3d",
+    "obb_is_oob",
+    "point_in_polygon_xz",
+    "rotation_l1_delta",
+    "rotation_matrix_from_rot",
+    "summarize_breakdowns",
+    "summarize_construction_main",
+    "summarize_editing_main",
+    "summarize_goal_kinds",
+    "summarize_overall",
+    "summarize_results",
+    "summary_tsv_rows",
+]

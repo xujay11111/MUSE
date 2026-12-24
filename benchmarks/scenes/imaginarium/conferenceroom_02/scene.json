@@ -1,0 +1,1836 @@
+{
+  "room_type": "office",
+  "room_id": "imaginarium_conferenceroom_02",
+  "layout_mode": "single_room",
+  "source": "imaginarium",
+  "room_envelope": {
+    "bounds_bottom": [
+      [
+        -4.5831,
+        0.0,
+        2.3031
+      ],
+      [
+        3.8684,
+        0.0,
+        2.3031
+      ],
+      [
+        3.8684,
+        0.0,
+        -3.9129
+      ],
+      [
+        -4.5831,
+        0.0,
+        -3.9129
+      ]
+    ],
+    "bounds_top": [
+      [
+        -4.5831,
+        3.9473,
+        2.3031
+      ],
+      [
+        3.8684,
+        3.9473,
+        2.3031
+      ],
+      [
+        3.8684,
+        3.9473,
+        -3.9129
+      ],
+      [
+        -4.5831,
+        3.9473,
+        -3.9129
+      ]
+    ]
+  },
+  "floor": {
+    "id": "floor",
+    "polygon": [
+      [
+        -4.5831,
+        0.0,
+        2.3031
+      ],
+      [
+        3.8684,
+        0.0,
+        2.3031
+      ],
+      [
+        3.8684,
+        0.0,
+        -3.9129
+      ],
+      [
+        -4.5831,
+        0.0,
+        -3.9129
+      ]
+    ]
+  },
+  "walls": [
+    {
+      "id": "imaginarium_conferenceroom_02_north",
+      "room_id": "imaginarium_conferenceroom_02",
+      "direction": "north",
+      "segment": [
+        [
+          -4.5831,
+          2.3031
+        ],
+        [
+          3.8684,
+          2.3031
+        ]
+      ],
+      "polygon": [
+        [
+          -4.5831,
+          0.0,
+          2.3031
+        ],
+        [
+          -4.5831,
+          3.9473,
+          2.3031
+        ],
+        [
+          3.8684,
+          3.9473,
+          2.3031
+        ],
+        [
+          3.8684,
+          0.0,
+          2.3031
+        ]
+      ],
+      "width": 8.4515,
+      "height": 3.9473,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_conferenceroom_02_east",
+      "room_id": "imaginarium_conferenceroom_02",
+      "direction": "east",
+      "segment": [
+        [
+          3.8684,
+          2.3031
+        ],
+        [
+          3.8684,
+          -3.9129
+        ]
+      ],
+      "polygon": [
+        [
+          3.8684,
+          0.0,
+          2.3031
+        ],
+        [
+          3.8684,
+          3.9473,
+          2.3031
+        ],
+        [
+          3.8684,
+          3.9473,
+          -3.9129
+        ],
+        [
+          3.8684,
+          0.0,
+          -3.9129
+        ]
+      ],
+      "width": 6.2161,
+      "height": 3.9473,
+      "thickness": 0.08,
+      "outward_normal": [
+        1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_conferenceroom_02_south",
+      "room_id": "imaginarium_conferenceroom_02",
+      "direction": "south",
+      "segment": [
+        [
+          3.8684,
+          -3.9129
+        ],
+        [
+          -4.5831,
+          -3.9129
+        ]
+      ],
+      "polygon": [
+        [
+          3.8684,
+          0.0,
+          -3.9129
+        ],
+        [
+          3.8684,
+          3.9473,
+          -3.9129
+        ],
+        [
+          -4.5831,
+          3.9473,
+          -3.9129
+        ],
+        [
+          -4.5831,
+          0.0,
+          -3.9129
+        ]
+      ],
+      "width": 8.4515,
+      "height": 3.9473,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        -1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_conferenceroom_02_west",
+      "room_id": "imaginarium_conferenceroom_02",
+      "direction": "west",
+      "segment": [
+        [
+          -4.5831,
+          -3.9129
+        ],
+        [
+          -4.5831,
+          2.3031
+        ]
+      ],
+      "polygon": [
+        [
+          -4.5831,
+          0.0,
+          -3.9129
+        ],
+        [
+          -4.5831,
+          3.9473,
+          -3.9129
+        ],
+        [
+          -4.5831,
+          3.9473,
+          2.3031
+        ],
+        [
+          -4.5831,
+          0.0,
+          2.3031
+        ]
+      ],
+      "width": 6.2161,
+      "height": 3.9473,
+      "thickness": 0.08,
+      "outward_normal": [
+        -1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    }
+  ],
+  "objects": [
+    {
+      "uid": "obj_1",
+      "category": "book",
+      "label": "book",
+      "desc": "A finance book with gray and white cover featuring road landscape imagery",
+      "pos": [
+        1.2496,
+        0.819,
+        0.3056
+      ],
+      "size": [
+        0.1958,
+        0.0256,
+        0.2979
+      ],
+      "rot": [
+        0.000271,
+        0.224941,
+        0.001539,
+        0.974371
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_59"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_2",
+      "category": "book",
+      "label": "book",
+      "desc": "A white modern architecture book with minimalist geometric cover design",
+      "pos": [
+        1.2551,
+        0.794,
+        0.3038
+      ],
+      "size": [
+        0.2103,
+        0.0253,
+        0.3012
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_59"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_3",
+      "category": "book",
+      "label": "book",
+      "desc": "A white magazine titled 'MARK' with black and white architectural photography cover",
+      "pos": [
+        -3.9573,
+        0.7193,
+        0.7662
+      ],
+      "size": [
+        0.1834,
+        0.0257,
+        0.2807
+      ],
+      "rot": [
+        -1e-06,
+        0.707107,
+        1e-06,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_58"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_4",
+      "category": "book",
+      "label": "book",
+      "desc": "A white-framed art book with vintage sepia-toned photography cover",
+      "pos": [
+        -3.9554,
+        0.6852,
+        0.7736
+      ],
+      "size": [
+        0.229,
+        0.0342,
+        0.3134
+      ],
+      "rot": [
+        0.0,
+        0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_58"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_5",
+      "category": "small potted plant",
+      "label": "small potted plant",
+      "desc": "White ceramic vase with golden autumn maple leaves on branches",
+      "pos": [
+        -3.8715,
+        0.64,
+        -2.344
+      ],
+      "size": [
+        0.2157,
+        0.3206,
+        0.1465
+      ],
+      "rot": [
+        -0.0,
+        0.508209,
+        0.0,
+        0.861234
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_9"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_6",
+      "category": "large potted plant",
+      "label": "large potted plant",
+      "desc": "Snake plant with silver-green banded leaves in white textured ceramic pot",
+      "pos": [
+        -3.9514,
+        1.649,
+        -2.2958
+      ],
+      "size": [
+        0.1696,
+        0.4415,
+        0.1699
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_9"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_7",
+      "category": "large potted plant",
+      "label": "large potted plant",
+      "desc": "A golden-brown palm plant with feathery fronds in white ribbed pot",
+      "pos": [
+        1.0946,
+        0.0,
+        -2.9266
+      ],
+      "size": [
+        1.1791,
+        1.4006,
+        1.2604
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_8",
+      "category": "desktop photo frame",
+      "label": "desktop photo frame",
+      "desc": "Dark gray framed photo with white matting and wooden easel stand",
+      "pos": [
+        -3.9381,
+        0.6852,
+        -1.7115
+      ],
+      "size": [
+        0.2008,
+        0.2497,
+        0.1003
+      ],
+      "rot": [
+        0.0,
+        0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_58"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_9",
+      "category": "storage shelf",
+      "label": "storage shelf",
+      "desc": "A tall five-tier storage shelf with light wood shelves and black metal frame",
+      "pos": [
+        -4.0281,
+        0.0,
+        -2.3016
+      ],
+      "size": [
+        0.5933,
+        2.1416,
+        0.5024
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_10",
+      "category": "folder",
+      "label": "folder",
+      "desc": "A gray lever arch binder with green label window",
+      "pos": [
+        -3.9611,
+        0.6852,
+        0.6087
+      ],
+      "size": [
+        0.0796,
+        0.3377,
+        0.2704
+      ],
+      "rot": [
+        0.0,
+        0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_58"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_11",
+      "category": "folder",
+      "label": "folder",
+      "desc": "A gray lever arch binder with green label window",
+      "pos": [
+        -3.9656,
+        0.6848,
+        0.5315
+      ],
+      "size": [
+        0.0796,
+        0.3377,
+        0.2704
+      ],
+      "rot": [
+        0.0,
+        0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_58"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_12",
+      "category": "scattered paper",
+      "label": "scattered paper",
+      "desc": "Folded newspaper with visible text and grid pattern photograph",
+      "pos": [
+        -3.9109,
+        0.6852,
+        0.2542
+      ],
+      "size": [
+        0.25,
+        0.0106,
+        0.1773
+      ],
+      "rot": [
+        0.0,
+        0.795889,
+        -0.0,
+        0.605443
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_58"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_13",
+      "category": "scattered paper",
+      "label": "scattered paper",
+      "desc": "Folded newspaper with visible headlines and printed text",
+      "pos": [
+        -3.8878,
+        0.6852,
+        -0.0716
+      ],
+      "size": [
+        0.3085,
+        0.0279,
+        0.2634
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_58"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_14",
+      "category": "office chair",
+      "label": "office chair",
+      "desc": "A gray high-back office chair with quilted upholstery and five-wheel base",
+      "pos": [
+        -1.6777,
+        0.0,
+        -1.8744
+      ],
+      "size": [
+        0.6914,
+        1.2063,
+        0.7184
+      ],
+      "rot": [
+        -0.0,
+        0.212149,
+        0.0,
+        0.977237
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_15",
+      "category": "office chair",
+      "label": "office chair",
+      "desc": "A gray high-back office chair with quilted upholstery and five-wheel base",
+      "pos": [
+        -0.5317,
+        0.0,
+        -2.0798
+      ],
+      "size": [
+        0.6914,
+        1.2063,
+        0.7184
+      ],
+      "rot": [
+        -0.0,
+        -0.053163,
+        -0.0,
+        0.998586
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_16",
+      "category": "office chair",
+      "label": "office chair",
+      "desc": "A gray high-back office chair with quilted upholstery and five-wheel base",
+      "pos": [
+        -1.4948,
+        0.0,
+        1.2433
+      ],
+      "size": [
+        0.6914,
+        1.2063,
+        0.7184
+      ],
+      "rot": [
+        0.0,
+        0.970249,
+        0.0,
+        -0.242111
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_17",
+      "category": "office chair",
+      "label": "office chair",
+      "desc": "A gray high-back office chair with quilted upholstery and five-wheel base",
+      "pos": [
+        -0.0526,
+        0.0,
+        1.0535
+      ],
+      "size": [
+        0.6914,
+        1.2063,
+        0.7184
+      ],
+      "rot": [
+        -0.0,
+        0.968943,
+        0.0,
+        0.247284
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_18",
+      "category": "office chair",
+      "label": "office chair",
+      "desc": "A gray high-back office chair with quilted upholstery and five-wheel base",
+      "pos": [
+        1.0604,
+        0.0,
+        -1.7796
+      ],
+      "size": [
+        0.6914,
+        1.2063,
+        0.7184
+      ],
+      "rot": [
+        -0.0,
+        -0.281043,
+        -0.0,
+        0.959695
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_19",
+      "category": "office chair",
+      "label": "office chair",
+      "desc": "A gray high-back office chair with quilted upholstery and five-wheel base",
+      "pos": [
+        1.7326,
+        0.0,
+        1.4787
+      ],
+      "size": [
+        0.6914,
+        1.2063,
+        0.7184
+      ],
+      "rot": [
+        0.0,
+        0.999745,
+        0.0,
+        -0.022592
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_20",
+      "category": "wall mounted lamp holder",
+      "label": "wall mounted lamp holder",
+      "desc": "A sleek black linear pendant light with minimalist suspended design",
+      "pos": [
+        -1.877,
+        2.7718,
+        -0.549
+      ],
+      "size": [
+        1.2767,
+        0.8524,
+        0.0696
+      ],
+      "rot": [
+        0.0,
+        -0.0,
+        -1.0,
+        0.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_21",
+      "category": "wall mounted lamp holder",
+      "label": "wall mounted lamp holder",
+      "desc": "A sleek black linear pendant light with minimalist suspended design",
+      "pos": [
+        -0.3975,
+        2.7718,
+        -0.549
+      ],
+      "size": [
+        1.2767,
+        0.8524,
+        0.0696
+      ],
+      "rot": [
+        0.0,
+        -0.0,
+        -1.0,
+        0.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_22",
+      "category": "wall mounted lamp holder",
+      "label": "wall mounted lamp holder",
+      "desc": "A sleek black linear pendant light with minimalist suspended design",
+      "pos": [
+        1.082,
+        2.772,
+        -0.549
+      ],
+      "size": [
+        1.2767,
+        0.8524,
+        0.0696
+      ],
+      "rot": [
+        0.0,
+        -0.0,
+        -1.0,
+        0.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_23",
+      "category": "sculpture",
+      "label": "sculpture",
+      "desc": "A sleek silver metallic spiral sculpture on dark gray base",
+      "pos": [
+        -3.9095,
+        0.6852,
+        -1.3576
+      ],
+      "size": [
+        0.2165,
+        0.2648,
+        0.2165
+      ],
+      "rot": [
+        0.0,
+        0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_58"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_24",
+      "category": "book",
+      "label": "book",
+      "desc": "A gray metal bookend holding multiple books and magazines upright",
+      "pos": [
+        -3.9474,
+        1.1442,
+        -2.2202
+      ],
+      "size": [
+        0.1767,
+        0.3166,
+        0.3515
+      ],
+      "rot": [
+        -0.0,
+        0.682878,
+        0.0,
+        0.730533
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_9"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_25",
+      "category": "magazine",
+      "label": "magazine",
+      "desc": "A rolled white magazine with architectural yacht designs and technical diagrams",
+      "pos": [
+        -1.4608,
+        0.794,
+        -0.8333
+      ],
+      "size": [
+        0.2471,
+        0.0543,
+        0.297
+      ],
+      "rot": [
+        0.0,
+        0.962831,
+        0.0,
+        0.270106
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_59"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_26",
+      "category": "magazine",
+      "label": "magazine",
+      "desc": "Stack of white glossy magazines with interior design cover photo",
+      "pos": [
+        -1.0441,
+        0.794,
+        -0.7668
+      ],
+      "size": [
+        0.2502,
+        0.0386,
+        0.3238
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_59"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_27",
+      "category": "book",
+      "label": "book",
+      "desc": "Open fashion magazine with photography spreads and cream-colored pages",
+      "pos": [
+        -0.4234,
+        0.794,
+        -0.9149
+      ],
+      "size": [
+        0.3882,
+        0.0518,
+        0.2394
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_59"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_28",
+      "category": "clock",
+      "label": "clock",
+      "desc": "A minimalist gray round wall clock with simple hour markers",
+      "pos": [
+        -4.2462,
+        1.9406,
+        -3.0749
+      ],
+      "size": [
+        0.5845,
+        0.5845,
+        0.1035
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_29",
+      "category": "pen holder",
+      "label": "pen holder",
+      "desc": "A gray rectangular pen holder with circular embossed emblem",
+      "pos": [
+        -0.2098,
+        1.15,
+        -3.1617
+      ],
+      "size": [
+        0.0884,
+        0.146,
+        0.0884
+      ],
+      "rot": [
+        -1e-06,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_42"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_30",
+      "category": "desktop pen holder",
+      "label": "desktop pen holder",
+      "desc": "A gray rectangular pen holder with embossed circular logo",
+      "pos": [
+        -0.8715,
+        0.794,
+        0.0
+      ],
+      "size": [
+        0.0884,
+        0.2016,
+        0.0989
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_59"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_31",
+      "category": "pen holder",
+      "label": "pen holder",
+      "desc": "A beige rectangular pen holder with circular logo emblem",
+      "pos": [
+        0.6171,
+        0.794,
+        0.1663
+      ],
+      "size": [
+        0.0884,
+        0.156,
+        0.0884
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_59"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_32",
+      "category": "pen holder",
+      "label": "pen holder",
+      "desc": "A beige rectangular pen holder with circular logo emblem",
+      "pos": [
+        -0.398,
+        1.15,
+        -3.1493
+      ],
+      "size": [
+        0.0884,
+        0.156,
+        0.0884
+      ],
+      "rot": [
+        -1e-06,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_42"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_33",
+      "category": "pen",
+      "label": "pen",
+      "desc": "A blue and white ballpoint pen with transparent grip section",
+      "pos": [
+        0.9285,
+        0.794,
+        -0.9289
+      ],
+      "size": [
+        0.01,
+        0.01,
+        0.1431
+      ],
+      "rot": [
+        -0.0,
+        -0.269553,
+        0.0,
+        0.962986
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_59"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_34",
+      "category": "display board",
+      "label": "display board",
+      "desc": "A gray rectangular display board with colorful sticky notes and push pins",
+      "pos": [
+        -0.2114,
+        1.454,
+        -3.5147
+      ],
+      "size": [
+        2.5004,
+        1.2923,
+        0.1707
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_35",
+      "category": "display board",
+      "label": "display board",
+      "desc": "A gray rectangular display board with colorful sticky notes and push pins",
+      "pos": [
+        -2.7605,
+        1.4495,
+        -3.5103
+      ],
+      "size": [
+        2.5004,
+        1.2923,
+        0.1707
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_36",
+      "category": "desktop mouse",
+      "label": "desktop mouse",
+      "desc": "A minimalist white wireless mouse with smooth matte finish",
+      "pos": [
+        0.835,
+        0.794,
+        0.3895
+      ],
+      "size": [
+        0.0529,
+        0.0285,
+        0.1133
+      ],
+      "rot": [
+        -0.0,
+        0.389705,
+        0.0,
+        0.92094
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_59"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_37",
+      "category": "desktop mouse",
+      "label": "desktop mouse",
+      "desc": "A minimalist white wireless mouse with smooth matte finish",
+      "pos": [
+        1.2964,
+        0.794,
+        -0.8454
+      ],
+      "size": [
+        0.0529,
+        0.0285,
+        0.1133
+      ],
+      "rot": [
+        0.0,
+        0.719971,
+        0.0,
+        0.694004
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_59"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_38",
+      "category": "pen",
+      "label": "pen",
+      "desc": "A wooden pencil with pink eraser and sharpened graphite tip",
+      "pos": [
+        0.8942,
+        0.794,
+        0.2202
+      ],
+      "size": [
+        0.0118,
+        0.0118,
+        0.2097
+      ],
+      "rot": [
+        -0.0,
+        0.164033,
+        0.0,
+        0.986455
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_59"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_39",
+      "category": "coffee machine",
+      "label": "coffee machine",
+      "desc": "A white coffee maker with glass carafe and gray brew basket",
+      "pos": [
+        0.2985,
+        1.15,
+        -3.1197
+      ],
+      "size": [
+        0.2171,
+        0.3117,
+        0.2338
+      ],
+      "rot": [
+        -1e-06,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_43"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_40",
+      "category": "desktop projector",
+      "label": "desktop projector",
+      "desc": "A light gray desktop projector with ribbed texture and circular lens",
+      "pos": [
+        -2.1594,
+        0.7886,
+        -0.1531
+      ],
+      "size": [
+        0.2903,
+        0.1038,
+        0.2274
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_59"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_41",
+      "category": "book",
+      "label": "book",
+      "desc": "A thick dark brown leather-bound book with ornate gold globe emblem and corner decorations",
+      "pos": [
+        -3.894,
+        0.3785,
+        -1.0636
+      ],
+      "size": [
+        0.1897,
+        0.0372,
+        0.2555
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_58"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_42",
+      "category": "file cabinet",
+      "label": "file cabinet",
+      "desc": "A tall beige file cabinet with four drawers and metal label holders",
+      "pos": [
+        -0.3182,
+        0.0,
+        -3.1482
+      ],
+      "size": [
+        0.5,
+        1.15,
+        0.403
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_43",
+      "category": "file cabinet",
+      "label": "file cabinet",
+      "desc": "A tall beige file cabinet with four drawers and metal label holders",
+      "pos": [
+        0.2428,
+        0.0,
+        -3.1528
+      ],
+      "size": [
+        0.5,
+        1.15,
+        0.403
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_44",
+      "category": "computer keyboard",
+      "label": "computer keyboard",
+      "desc": "A sleek silver and gray full-size keyboard with numeric keypad",
+      "pos": [
+        -0.0688,
+        0.794,
+        0.4422
+      ],
+      "size": [
+        0.4387,
+        0.0141,
+        0.1209
+      ],
+      "rot": [
+        -0.0,
+        0.090546,
+        0.0,
+        0.995892
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_59"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_45",
+      "category": "trash bin",
+      "label": "trash bin",
+      "desc": "A simple black plastic cylindrical waste bin with rolled rim",
+      "pos": [
+        1.8094,
+        0.0,
+        0.4543
+      ],
+      "size": [
+        0.2407,
+        0.28,
+        0.242
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_46",
+      "category": "water cup",
+      "label": "water cup",
+      "desc": "A gray ceramic cup with smooth matte finish and curved handle",
+      "pos": [
+        1.3284,
+        0.794,
+        0.0223
+      ],
+      "size": [
+        0.1003,
+        0.0466,
+        0.0813
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_59"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_47",
+      "category": "beverage",
+      "label": "beverage",
+      "desc": "A blue soda can with white text and illustrated drum graphic",
+      "pos": [
+        -0.6316,
+        0.794,
+        0.3331
+      ],
+      "size": [
+        0.0491,
+        0.0872,
+        0.0491
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_59"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_48",
+      "category": "vase plant",
+      "label": "vase plant",
+      "desc": "Beige ceramic vase with green eucalyptus branches",
+      "pos": [
+        -1.2068,
+        0.794,
+        -0.3024
+      ],
+      "size": [
+        0.3272,
+        0.4936,
+        0.2152
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_59"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_49",
+      "category": "vase plant",
+      "label": "vase plant",
+      "desc": "Beige ceramic vase with green eucalyptus branches",
+      "pos": [
+        0.237,
+        0.794,
+        -0.2875
+      ],
+      "size": [
+        0.3272,
+        0.4936,
+        0.2152
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_59"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_50",
+      "category": "laptop computer",
+      "label": "laptop computer",
+      "desc": "A sleek black laptop with thin bezel display and dark keyboard",
+      "pos": [
+        0.4125,
+        0.7897,
+        -0.8339
+      ],
+      "size": [
+        0.55,
+        0.2952,
+        0.3243
+      ],
+      "rot": [
+        0.0,
+        0.997648,
+        0.0,
+        -0.068542
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_59"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_51",
+      "category": "laptop computer",
+      "label": "laptop computer",
+      "desc": "A sleek black laptop with thin bezel display and dark keyboard",
+      "pos": [
+        1.1553,
+        0.7904,
+        -0.4235
+      ],
+      "size": [
+        0.55,
+        0.2952,
+        0.3243
+      ],
+      "rot": [
+        -0.0,
+        0.673838,
+        0.0,
+        0.738879
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_59"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_52",
+      "category": "laptop computer",
+      "label": "laptop computer",
+      "desc": "A sleek black laptop with thin bezel display and dark keyboard",
+      "pos": [
+        -0.1048,
+        0.788,
+        0.1124
+      ],
+      "size": [
+        0.55,
+        0.2952,
+        0.3243
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_59"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_53",
+      "category": "laptop computer",
+      "label": "laptop computer",
+      "desc": "A slim dark gray laptop computer, closed, with minimalist design",
+      "pos": [
+        -1.2926,
+        0.793,
+        0.282
+      ],
+      "size": [
+        0.4664,
+        0.0317,
+        0.3002
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_59"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_54",
+      "category": "large potted plant",
+      "label": "large potted plant",
+      "desc": "Large tropical plant with broad dark green leaves in terracotta pot",
+      "pos": [
+        -3.7822,
+        0.0,
+        -3.0722
+      ],
+      "size": [
+        1.0026,
+        1.6245,
+        1.192
+      ],
+      "rot": [
+        -0.0,
+        -0.23936,
+        -0.0,
+        0.970931
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_55",
+      "category": "carpet",
+      "label": "carpet",
+      "desc": "A long narrow dark brown textured runner carpet with subtle gradient",
+      "pos": [
+        -0.4151,
+        0.0,
+        -0.591
+      ],
+      "size": [
+        5.6204,
+        0.071,
+        3.6637
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_56",
+      "category": "wall mounted lcd tv",
+      "label": "wall mounted lcd tv",
+      "desc": "A large flat-screen black LCD TV with slim profile",
+      "pos": [
+        -4.2756,
+        1.0161,
+        -0.2971
+      ],
+      "size": [
+        1.9341,
+        1.1195,
+        0.17
+      ],
+      "rot": [
+        0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_57",
+      "category": "single sofa chair",
+      "label": "single sofa chair",
+      "desc": "Brown leather swivel lounge chair with high wingback and cushioned seat",
+      "pos": [
+        2.9749,
+        0.0,
+        -0.0083
+      ],
+      "size": [
+        1.16,
+        1.276,
+        1.0743
+      ],
+      "rot": [
+        -0.0,
+        -0.488436,
+        -0.0,
+        0.8726
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_58",
+      "category": "tv cabinet",
+      "label": "tv cabinet",
+      "desc": "Long dark brown wooden TV cabinet with center drawers and side cabinets",
+      "pos": [
+        -4.0133,
+        0.0,
+        -0.462
+      ],
+      "size": [
+        2.9897,
+        0.6852,
+        0.6272
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_59",
+      "category": "conference table",
+      "label": "conference table",
+      "desc": "A long dark walnut wood conference table with panel legs",
+      "pos": [
+        -0.4554,
+        0.0,
+        -0.2682
+      ],
+      "size": [
+        4.1474,
+        0.794,
+        1.7558
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    }
+  ],
+  "scene_complexity": "S2_medium"
+}

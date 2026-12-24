@@ -1,0 +1,1248 @@
+{
+  "room_type": "living_room",
+  "room_id": "imaginarium_livingroom_08",
+  "layout_mode": "single_room",
+  "source": "imaginarium",
+  "room_envelope": {
+    "bounds_bottom": [
+      [
+        -2.3791,
+        0.0,
+        2.9412
+      ],
+      [
+        2.7024,
+        0.0,
+        2.9412
+      ],
+      [
+        2.7024,
+        0.0,
+        -3.6365
+      ],
+      [
+        -2.3791,
+        0.0,
+        -3.6365
+      ]
+    ],
+    "bounds_top": [
+      [
+        -2.3791,
+        3.9758,
+        2.9412
+      ],
+      [
+        2.7024,
+        3.9758,
+        2.9412
+      ],
+      [
+        2.7024,
+        3.9758,
+        -3.6365
+      ],
+      [
+        -2.3791,
+        3.9758,
+        -3.6365
+      ]
+    ]
+  },
+  "floor": {
+    "id": "floor",
+    "polygon": [
+      [
+        -2.3791,
+        0.0,
+        2.9412
+      ],
+      [
+        2.7024,
+        0.0,
+        2.9412
+      ],
+      [
+        2.7024,
+        0.0,
+        -3.6365
+      ],
+      [
+        -2.3791,
+        0.0,
+        -3.6365
+      ]
+    ]
+  },
+  "walls": [
+    {
+      "id": "imaginarium_livingroom_08_north",
+      "room_id": "imaginarium_livingroom_08",
+      "direction": "north",
+      "segment": [
+        [
+          -2.3791,
+          2.9412
+        ],
+        [
+          2.7024,
+          2.9412
+        ]
+      ],
+      "polygon": [
+        [
+          -2.3791,
+          0.0,
+          2.9412
+        ],
+        [
+          -2.3791,
+          3.9758,
+          2.9412
+        ],
+        [
+          2.7024,
+          3.9758,
+          2.9412
+        ],
+        [
+          2.7024,
+          0.0,
+          2.9412
+        ]
+      ],
+      "width": 5.0815,
+      "height": 3.9758,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_livingroom_08_east",
+      "room_id": "imaginarium_livingroom_08",
+      "direction": "east",
+      "segment": [
+        [
+          2.7024,
+          2.9412
+        ],
+        [
+          2.7024,
+          -3.6365
+        ]
+      ],
+      "polygon": [
+        [
+          2.7024,
+          0.0,
+          2.9412
+        ],
+        [
+          2.7024,
+          3.9758,
+          2.9412
+        ],
+        [
+          2.7024,
+          3.9758,
+          -3.6365
+        ],
+        [
+          2.7024,
+          0.0,
+          -3.6365
+        ]
+      ],
+      "width": 6.5777,
+      "height": 3.9758,
+      "thickness": 0.08,
+      "outward_normal": [
+        1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_livingroom_08_south",
+      "room_id": "imaginarium_livingroom_08",
+      "direction": "south",
+      "segment": [
+        [
+          2.7024,
+          -3.6365
+        ],
+        [
+          -2.3791,
+          -3.6365
+        ]
+      ],
+      "polygon": [
+        [
+          2.7024,
+          0.0,
+          -3.6365
+        ],
+        [
+          2.7024,
+          3.9758,
+          -3.6365
+        ],
+        [
+          -2.3791,
+          3.9758,
+          -3.6365
+        ],
+        [
+          -2.3791,
+          0.0,
+          -3.6365
+        ]
+      ],
+      "width": 5.0815,
+      "height": 3.9758,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        -1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_livingroom_08_west",
+      "room_id": "imaginarium_livingroom_08",
+      "direction": "west",
+      "segment": [
+        [
+          -2.3791,
+          -3.6365
+        ],
+        [
+          -2.3791,
+          2.9412
+        ]
+      ],
+      "polygon": [
+        [
+          -2.3791,
+          0.0,
+          -3.6365
+        ],
+        [
+          -2.3791,
+          3.9758,
+          -3.6365
+        ],
+        [
+          -2.3791,
+          3.9758,
+          2.9412
+        ],
+        [
+          -2.3791,
+          0.0,
+          2.9412
+        ]
+      ],
+      "width": 6.5777,
+      "height": 3.9758,
+      "thickness": 0.08,
+      "outward_normal": [
+        -1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    }
+  ],
+  "objects": [
+    {
+      "uid": "obj_1",
+      "category": "tv cabinet",
+      "label": "tv cabinet",
+      "desc": "Dark wood TV cabinet with vertical slat doors and warm interior lighting",
+      "pos": [
+        2.3305,
+        0.0,
+        -0.2568
+      ],
+      "size": [
+        2.44,
+        0.6801,
+        0.52
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_2",
+      "category": "handbag",
+      "label": "handbag",
+      "desc": "A white leather tote bag with gold chain straps and circular logo charm",
+      "pos": [
+        0.4502,
+        0.648,
+        2.3634
+      ],
+      "size": [
+        0.3917,
+        0.2322,
+        0.1524
+      ],
+      "rot": [
+        -0.0,
+        0.785947,
+        0.0,
+        0.618294
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_5"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_3",
+      "category": "pillow",
+      "label": "pillow",
+      "desc": "A dark gray rectangular pillow with soft fabric texture",
+      "pos": [
+        1.0133,
+        0.624,
+        2.6276
+      ],
+      "size": [
+        0.6969,
+        0.3454,
+        0.2769
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        0.0,
+        -2e-06
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_5"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_4",
+      "category": "conference table",
+      "label": "conference table",
+      "desc": "Modern coffee table with light wood top and dark metal geometric frame",
+      "pos": [
+        -0.0676,
+        0.0,
+        -0.904
+      ],
+      "size": [
+        1.3983,
+        0.5085,
+        0.7627
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_5",
+      "category": "wardrobe",
+      "label": "wardrobe",
+      "desc": "Light wood wardrobe with white sliding doors and open shelving compartments",
+      "pos": [
+        1.4645,
+        0.0,
+        2.4101
+      ],
+      "size": [
+        2.4005,
+        2.5689,
+        0.7578
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        0.0,
+        -2e-06
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_6",
+      "category": "large potted plant",
+      "label": "large potted plant",
+      "desc": "Tropical banana plant with large green leaves in white ribbed ceramic pot",
+      "pos": [
+        -1.8495,
+        0.0,
+        -2.7303
+      ],
+      "size": [
+        0.8883,
+        1.4495,
+        0.9124
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        0.0,
+        -2e-06
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_7",
+      "category": "portable radio",
+      "label": "portable radio",
+      "desc": "A vintage brown wooden radio with cream front panel and two round knobs",
+      "pos": [
+        -1.0226,
+        0.5508,
+        2.39
+      ],
+      "size": [
+        0.4041,
+        0.2704,
+        0.1998
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        0.0,
+        -2e-06
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_18"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_8",
+      "category": "globe",
+      "label": "globe",
+      "desc": "A light blue and beige desktop globe with gray stand and meridian ring",
+      "pos": [
+        1.9343,
+        2.5689,
+        2.295
+      ],
+      "size": [
+        0.4607,
+        0.6682,
+        0.428
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        0.0,
+        -2e-06
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_5"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_9",
+      "category": "file storage box",
+      "label": "file storage box",
+      "desc": "A gray cardboard storage box with 'THE YELLOW' text and label panels",
+      "pos": [
+        0.8979,
+        2.5689,
+        2.4166
+      ],
+      "size": [
+        0.6013,
+        0.3269,
+        0.356
+      ],
+      "rot": [
+        0.0,
+        0.971755,
+        0.0,
+        -0.235994
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_5"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_10",
+      "category": "litter debris",
+      "label": "litter debris",
+      "desc": "Crumpled newspaper and cardboard packaging debris",
+      "pos": [
+        -0.1324,
+        0.5085,
+        -1.2124
+      ],
+      "size": [
+        0.1105,
+        0.0484,
+        0.0784
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_4"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_11",
+      "category": "scattered paper",
+      "label": "scattered paper",
+      "desc": "Folded newspaper with visible headlines and printed text",
+      "pos": [
+        -0.246,
+        0.5085,
+        -1.1482
+      ],
+      "size": [
+        0.3085,
+        0.0279,
+        0.2634
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_4"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_12",
+      "category": "single sofa chair",
+      "label": "single sofa chair",
+      "desc": "A curved beige upholstered armchair with modern sculptural design",
+      "pos": [
+        0.2849,
+        0.0026,
+        -2.548
+      ],
+      "size": [
+        1.0878,
+        0.6849,
+        0.9865
+      ],
+      "rot": [
+        -0.000346,
+        0.144632,
+        -0.002365,
+        0.989483
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_13",
+      "category": "single sofa chair",
+      "label": "single sofa chair",
+      "desc": "A curved beige upholstered armchair with modern sculptural design",
+      "pos": [
+        -0.0538,
+        0.0,
+        0.8538
+      ],
+      "size": [
+        1.0878,
+        0.6849,
+        0.9865
+      ],
+      "rot": [
+        -0.0,
+        0.972577,
+        0.0,
+        0.232583
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_14",
+      "category": "book",
+      "label": "book",
+      "desc": "A dark hardcover book titled '200 Greatest Songs of All Time' with headphones imagery",
+      "pos": [
+        1.3332,
+        2.0535,
+        2.3379
+      ],
+      "size": [
+        0.0335,
+        0.2904,
+        0.2478
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        0.0,
+        -2e-06
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_5"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_15",
+      "category": "book",
+      "label": "book",
+      "desc": "A hardcover book titled 'The Red Planet' with olive green and orange Mars surface cover",
+      "pos": [
+        1.3695,
+        2.0535,
+        2.3626
+      ],
+      "size": [
+        0.0351,
+        0.3041,
+        0.3041
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        0.0,
+        -2e-06
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_5"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_16",
+      "category": "book",
+      "label": "book",
+      "desc": "A dark gray freelancer guide book with laptop and coffee cup cover image",
+      "pos": [
+        1.4387,
+        2.0535,
+        2.3242
+      ],
+      "size": [
+        0.025,
+        0.3119,
+        0.2349
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        0.0,
+        -2e-06
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_5"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_17",
+      "category": "book",
+      "label": "book",
+      "desc": "A dark hardcover book titled 'Horror Night' with red text and forest imagery",
+      "pos": [
+        1.4059,
+        2.0535,
+        2.3401
+      ],
+      "size": [
+        0.0382,
+        0.2735,
+        0.2741
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        0.0,
+        -2e-06
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_5"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_18",
+      "category": "tv cabinet",
+      "label": "tv cabinet",
+      "desc": "Two-tone TV cabinet with light wood grain and white finish",
+      "pos": [
+        -1.0867,
+        0.0,
+        2.5657
+      ],
+      "size": [
+        2.4183,
+        0.5533,
+        0.7119
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        0.0,
+        -3e-06
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_19",
+      "category": "stack of paper",
+      "label": "stack of paper",
+      "desc": "A folded stack of newspapers with black and white photographs and text",
+      "pos": [
+        1.1806,
+        2.0535,
+        2.2831
+      ],
+      "size": [
+        0.2622,
+        0.0602,
+        0.2085
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        0.0,
+        -2e-06
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_5"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_20",
+      "category": "hanging cloth",
+      "label": "hanging cloth",
+      "desc": "A beige hooded coat with belt ties and front pockets",
+      "pos": [
+        1.3145,
+        0.7507,
+        2.4251
+      ],
+      "size": [
+        0.523,
+        1.1989,
+        0.2032
+      ],
+      "rot": [
+        -0.0,
+        0.720223,
+        -0.0,
+        0.693742
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_5"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_21",
+      "category": "sculpture",
+      "label": "sculpture",
+      "desc": "A terracotta angel figurine with wings and flowing robe in praying pose",
+      "pos": [
+        -1.6366,
+        0.5497,
+        2.4736
+      ],
+      "size": [
+        0.201,
+        0.3911,
+        0.2172
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        0.0,
+        -2e-06
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_18"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_22",
+      "category": "cable",
+      "label": "cable",
+      "desc": "A long coiled gray cable with connectors at both ends",
+      "pos": [
+        1.6767,
+        0.0,
+        1.2539
+      ],
+      "size": [
+        1.3805,
+        0.0714,
+        0.4129
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        0.0,
+        -2e-06
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_23",
+      "category": "fruit basket",
+      "label": "fruit basket",
+      "desc": "White perforated ceramic fruit bowl filled with assorted fresh fruits",
+      "pos": [
+        -0.1966,
+        0.5194,
+        -0.76
+      ],
+      "size": [
+        0.2406,
+        0.1299,
+        0.2285
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_4"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_24",
+      "category": "tea set",
+      "label": "tea set",
+      "desc": "White porcelain tea set with grey floral pattern on wooden tray",
+      "pos": [
+        0.1135,
+        0.5085,
+        -1.0911
+      ],
+      "size": [
+        0.4676,
+        0.179,
+        0.2718
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_4"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_25",
+      "category": "gaming headset",
+      "label": "gaming headset",
+      "desc": "Light gray over-ear gaming headset with circular ear cups and center button",
+      "pos": [
+        2.2452,
+        0.6801,
+        -1.2666
+      ],
+      "size": [
+        0.2018,
+        0.08,
+        0.1942
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_1"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_26",
+      "category": "carpet",
+      "label": "carpet",
+      "desc": "Gray rectangular carpet with subtle textured pattern",
+      "pos": [
+        -0.0218,
+        0.0,
+        -0.6989
+      ],
+      "size": [
+        4.5079,
+        0.0399,
+        2.9512
+      ],
+      "rot": [
+        1.0,
+        -0.0,
+        -0.0,
+        0.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_27",
+      "category": "curtain",
+      "label": "curtain",
+      "desc": "A taupe linen tab-top curtain panel with wooden rod and finials",
+      "pos": [
+        -1.6757,
+        0.9918,
+        2.8914
+      ],
+      "size": [
+        1.3667,
+        1.9194,
+        0.0822
+      ],
+      "rot": [
+        -0.0,
+        1.0,
+        -0.0,
+        2e-06
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_28",
+      "category": "curtain",
+      "label": "curtain",
+      "desc": "A taupe linen tab-top curtain panel with wooden rod and finials",
+      "pos": [
+        -0.2762,
+        0.9918,
+        2.8914
+      ],
+      "size": [
+        1.3667,
+        1.9194,
+        0.0822
+      ],
+      "rot": [
+        -0.0,
+        1.0,
+        -0.0,
+        2e-06
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_29",
+      "category": "small potted plant",
+      "label": "small potted plant",
+      "desc": "Beige ribbed spherical planter with lush green foliage plant",
+      "pos": [
+        0.1358,
+        0.5039,
+        -0.3886
+      ],
+      "size": [
+        0.3638,
+        0.3603,
+        0.2855
+      ],
+      "rot": [
+        -0.0,
+        0.707108,
+        0.0,
+        0.707106
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_4"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_30",
+      "category": "guitar",
+      "label": "guitar",
+      "desc": "A brown classical acoustic guitar with nylon strings and round sound hole",
+      "pos": [
+        -1.5055,
+        0.0,
+        -2.1136
+      ],
+      "size": [
+        0.3827,
+        1.0572,
+        0.0934
+      ],
+      "rot": [
+        -0.0,
+        0.990965,
+        0.134124,
+        -2e-06
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_31",
+      "category": "bulletin board",
+      "label": "bulletin board",
+      "desc": "Cork bulletin board with white frame, pinned documents and yellow sticky note",
+      "pos": [
+        -2.286,
+        1.0174,
+        0.2158
+      ],
+      "size": [
+        1.9152,
+        1.3303,
+        0.0473
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        -1e-06,
+        0.707107
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_32",
+      "category": "large potted plant",
+      "label": "large potted plant",
+      "desc": "Large tropical plant with broad dark green leaves in terracotta pot",
+      "pos": [
+        1.9209,
+        0.0092,
+        1.6129
+      ],
+      "size": [
+        0.7065,
+        1.1447,
+        0.8399
+      ],
+      "rot": [
+        0.003219,
+        0.99996,
+        0.008346,
+        -2.9e-05
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_33",
+      "category": "gramophone",
+      "label": "gramophone",
+      "desc": "Vintage wooden gramophone with cream-colored flared horn and brass accents",
+      "pos": [
+        -0.2846,
+        0.5337,
+        2.4555
+      ],
+      "size": [
+        0.5938,
+        0.7946,
+        0.5377
+      ],
+      "rot": [
+        -0.0,
+        -0.579528,
+        -0.0,
+        0.814953
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_18"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_34",
+      "category": "floor lamp",
+      "label": "floor lamp",
+      "desc": "A vintage bronze floor lamp with curved gooseneck arm and bell-shaped shade",
+      "pos": [
+        -1.5851,
+        0.0,
+        1.4786
+      ],
+      "size": [
+        0.5492,
+        1.9355,
+        0.4099
+      ],
+      "rot": [
+        0.0,
+        0.927391,
+        0.0,
+        -0.374093
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_35",
+      "category": "floor lamp",
+      "label": "floor lamp",
+      "desc": "A bronze torchiere floor lamp with frosted glass bowl shade and decorative tripod base",
+      "pos": [
+        2.2627,
+        0.0,
+        -1.771
+      ],
+      "size": [
+        0.33,
+        1.1367,
+        0.33
+      ],
+      "rot": [
+        -0.0,
+        1.0,
+        0.0,
+        -2e-06
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_36",
+      "category": "wall mounted lcd tv",
+      "label": "wall mounted lcd tv",
+      "desc": "A large curved screen LCD TV with V-shaped stand",
+      "pos": [
+        2.3366,
+        0.6737,
+        -0.4796
+      ],
+      "size": [
+        1.3621,
+        0.8818,
+        0.3098
+      ],
+      "rot": [
+        1e-06,
+        -0.775143,
+        -1e-06,
+        0.631786
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_1"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_37",
+      "category": "multi person sofa",
+      "label": "multi person sofa",
+      "desc": "Long charcoal gray modern sofa with beige and dark accent pillows",
+      "pos": [
+        -1.7464,
+        0.0,
+        -0.4727
+      ],
+      "size": [
+        3.2107,
+        0.7836,
+        1.0185
+      ],
+      "rot": [
+        -0.0,
+        0.70713,
+        0.0,
+        0.707084
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    }
+  ],
+  "scene_complexity": "S2_medium"
+}

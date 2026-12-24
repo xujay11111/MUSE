@@ -1,0 +1,1010 @@
+{
+  "room_type": "bedroom",
+  "room_id": "imaginarium_bedroom_20",
+  "layout_mode": "single_room",
+  "source": "imaginarium",
+  "room_envelope": {
+    "bounds_bottom": [
+      [
+        -3.9,
+        0.0,
+        0.4333
+      ],
+      [
+        2.4506,
+        0.0,
+        0.4333
+      ],
+      [
+        2.4506,
+        0.0,
+        -3.9
+      ],
+      [
+        -3.9,
+        0.0,
+        -3.9
+      ]
+    ],
+    "bounds_top": [
+      [
+        -3.9,
+        3.95,
+        0.4333
+      ],
+      [
+        2.4506,
+        3.95,
+        0.4333
+      ],
+      [
+        2.4506,
+        3.95,
+        -3.9
+      ],
+      [
+        -3.9,
+        3.95,
+        -3.9
+      ]
+    ]
+  },
+  "floor": {
+    "id": "floor",
+    "polygon": [
+      [
+        -3.9,
+        0.0,
+        0.4333
+      ],
+      [
+        2.4506,
+        0.0,
+        0.4333
+      ],
+      [
+        2.4506,
+        0.0,
+        -3.9
+      ],
+      [
+        -3.9,
+        0.0,
+        -3.9
+      ]
+    ]
+  },
+  "walls": [
+    {
+      "id": "imaginarium_bedroom_20_north",
+      "room_id": "imaginarium_bedroom_20",
+      "direction": "north",
+      "segment": [
+        [
+          -3.9,
+          0.4333
+        ],
+        [
+          2.4506,
+          0.4333
+        ]
+      ],
+      "polygon": [
+        [
+          -3.9,
+          0.0,
+          0.4333
+        ],
+        [
+          -3.9,
+          3.95,
+          0.4333
+        ],
+        [
+          2.4506,
+          3.95,
+          0.4333
+        ],
+        [
+          2.4506,
+          0.0,
+          0.4333
+        ]
+      ],
+      "width": 6.3506,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_bedroom_20_east",
+      "room_id": "imaginarium_bedroom_20",
+      "direction": "east",
+      "segment": [
+        [
+          2.4506,
+          0.4333
+        ],
+        [
+          2.4506,
+          -3.9
+        ]
+      ],
+      "polygon": [
+        [
+          2.4506,
+          0.0,
+          0.4333
+        ],
+        [
+          2.4506,
+          3.95,
+          0.4333
+        ],
+        [
+          2.4506,
+          3.95,
+          -3.9
+        ],
+        [
+          2.4506,
+          0.0,
+          -3.9
+        ]
+      ],
+      "width": 4.3332,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_bedroom_20_south",
+      "room_id": "imaginarium_bedroom_20",
+      "direction": "south",
+      "segment": [
+        [
+          2.4506,
+          -3.9
+        ],
+        [
+          -3.9,
+          -3.9
+        ]
+      ],
+      "polygon": [
+        [
+          2.4506,
+          0.0,
+          -3.9
+        ],
+        [
+          2.4506,
+          3.95,
+          -3.9
+        ],
+        [
+          -3.9,
+          3.95,
+          -3.9
+        ],
+        [
+          -3.9,
+          0.0,
+          -3.9
+        ]
+      ],
+      "width": 6.3506,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        -1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_bedroom_20_west",
+      "room_id": "imaginarium_bedroom_20",
+      "direction": "west",
+      "segment": [
+        [
+          -3.9,
+          -3.9
+        ],
+        [
+          -3.9,
+          0.4333
+        ]
+      ],
+      "polygon": [
+        [
+          -3.9,
+          0.0,
+          -3.9
+        ],
+        [
+          -3.9,
+          3.95,
+          -3.9
+        ],
+        [
+          -3.9,
+          3.95,
+          0.4333
+        ],
+        [
+          -3.9,
+          0.0,
+          0.4333
+        ]
+      ],
+      "width": 4.3332,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        -1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    }
+  ],
+  "objects": [
+    {
+      "uid": "obj_1",
+      "category": "wall mounted picture frame",
+      "label": "wall mounted picture frame",
+      "desc": "An oval wooden frame with ornate carved floral borders displaying a traditional Asian pagoda scene",
+      "pos": [
+        -2.6011,
+        2.1352,
+        -3.8697
+      ],
+      "size": [
+        0.513,
+        0.6694,
+        0.0423
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_2",
+      "category": "kettle",
+      "label": "kettle",
+      "desc": "A white minimalist electric kettle with wooden handle and lid knob on square base",
+      "pos": [
+        0.4746,
+        0.6533,
+        -0.8766
+      ],
+      "size": [
+        0.231,
+        0.1617,
+        0.1401
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_25"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_3",
+      "category": "small potted plant",
+      "label": "small potted plant",
+      "desc": "Abundant white daisies with yellow centers in a rustic beige fabric pot",
+      "pos": [
+        -0.6405,
+        0.6533,
+        -0.8877
+      ],
+      "size": [
+        0.3219,
+        0.3465,
+        0.2938
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_25"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_4",
+      "category": "file storage box",
+      "label": "file storage box",
+      "desc": "A gray cardboard storage box with 'THE YELLOW' text and label panels",
+      "pos": [
+        -3.5711,
+        2.0211,
+        -2.1666
+      ],
+      "size": [
+        0.3604,
+        0.1959,
+        0.2134
+      ],
+      "rot": [
+        0.001278,
+        0.707106,
+        0.003593,
+        0.707098
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_15"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_5",
+      "category": "curtain",
+      "label": "curtain",
+      "desc": "Layered curtain with brown side panels and translucent white center drapes",
+      "pos": [
+        2.2932,
+        0.111,
+        -2.0604
+      ],
+      "size": [
+        3.5754,
+        3.6538,
+        0.1241
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_6",
+      "category": "floor lamp",
+      "label": "floor lamp",
+      "desc": "Modern floor lamp with cylindrical white shade and square metal base",
+      "pos": [
+        1.9871,
+        0.0,
+        -3.5671
+      ],
+      "size": [
+        0.5054,
+        1.4896,
+        0.4665
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_7",
+      "category": "alarm clock",
+      "label": "alarm clock",
+      "desc": "Modern cylindrical gray alarm clock with white face on wooden stand",
+      "pos": [
+        1.1939,
+        0.6243,
+        -3.3508
+      ],
+      "size": [
+        0.1203,
+        0.116,
+        0.1203
+      ],
+      "rot": [
+        -0.0,
+        -0.383233,
+        -0.0,
+        0.923652
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_28"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_8",
+      "category": "gaming headset",
+      "label": "gaming headset",
+      "desc": "Gray and beige wireless headphones with circular earcups and Z logo",
+      "pos": [
+        -0.2478,
+        0.6533,
+        -0.823
+      ],
+      "size": [
+        0.2072,
+        0.0939,
+        0.2449
+      ],
+      "rot": [
+        -0.0,
+        0.282589,
+        0.0,
+        0.959241
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_25"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_9",
+      "category": "magazine",
+      "label": "magazine",
+      "desc": "Stack of white glossy magazines with interior design cover photo",
+      "pos": [
+        -1.389,
+        0.6243,
+        -3.4977
+      ],
+      "size": [
+        0.2502,
+        0.0386,
+        0.3238
+      ],
+      "rot": [
+        -0.0,
+        -0.244188,
+        -0.0,
+        0.969728
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_27"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_10",
+      "category": "book",
+      "label": "book",
+      "desc": "Open fashion magazine with photography spreads and cream-colored pages",
+      "pos": [
+        0.1294,
+        0.6533,
+        -0.8136
+      ],
+      "size": [
+        0.3882,
+        0.0518,
+        0.2394
+      ],
+      "rot": [
+        -0.0,
+        0.402244,
+        0.0,
+        0.915533
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_25"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_11",
+      "category": "aromatherapy diffuser",
+      "label": "aromatherapy diffuser",
+      "desc": "White spherical diffuser with natural reed sticks",
+      "pos": [
+        1.3506,
+        0.6243,
+        -3.4952
+      ],
+      "size": [
+        0.1199,
+        0.341,
+        0.1199
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_28"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_12",
+      "category": "folded fabric",
+      "label": "folded fabric",
+      "desc": "A folded blanket with geometric gray and tan southwestern pattern",
+      "pos": [
+        -2.2444,
+        0.4348,
+        -1.7242
+      ],
+      "size": [
+        0.5076,
+        0.0775,
+        0.4906
+      ],
+      "rot": [
+        0.000608,
+        0.436811,
+        -0.001531,
+        0.899552
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_18"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_13",
+      "category": "discarded cloth bag",
+      "label": "discarded cloth bag",
+      "desc": "Weathered brown leather tool bag with worn texture and metal buckles",
+      "pos": [
+        -3.5371,
+        2.0214,
+        -2.8428
+      ],
+      "size": [
+        0.7539,
+        0.3551,
+        0.3045
+      ],
+      "rot": [
+        -0.000322,
+        0.707107,
+        0.001676,
+        0.707105
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_15"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_14",
+      "category": "food",
+      "label": "food",
+      "desc": "A sandwich with lettuce and filling on white bread, served on a round wooden board",
+      "pos": [
+        -1.5151,
+        0.3745,
+        -1.9961
+      ],
+      "size": [
+        0.3034,
+        0.0644,
+        0.3034
+      ],
+      "rot": [
+        -0.003021,
+        -0.77385,
+        0.002473,
+        0.633357
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_26"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_15",
+      "category": "wardrobe",
+      "label": "wardrobe",
+      "desc": "Dark brown wooden wardrobe with ornate carved double doors and decorative molding",
+      "pos": [
+        -3.4771,
+        0.0,
+        -2.5958
+      ],
+      "size": [
+        1.4666,
+        2.075,
+        0.6533
+      ],
+      "rot": [
+        -0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_16",
+      "category": "beverage",
+      "label": "beverage",
+      "desc": "Gray beverage can with wooden lid and guitar graphic design",
+      "pos": [
+        -1.5587,
+        0.3742,
+        -1.7635
+      ],
+      "size": [
+        0.0491,
+        0.1266,
+        0.0491
+      ],
+      "rot": [
+        0.003021,
+        -0.77385,
+        -0.002473,
+        0.633357
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_26"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_17",
+      "category": "sports bag",
+      "label": "sports bag",
+      "desc": "Black cylindrical duffel bag with logo patch and dual handles",
+      "pos": [
+        -0.6369,
+        0.0,
+        -0.1611
+      ],
+      "size": [
+        0.8053,
+        0.3393,
+        0.2887
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_18",
+      "category": "backrest chair",
+      "label": "backrest chair",
+      "desc": "A charcoal gray upholstered lounge chair with wooden legs and curved armrests",
+      "pos": [
+        -2.3535,
+        0.0,
+        -1.842
+      ],
+      "size": [
+        0.8031,
+        0.8725,
+        0.8594
+      ],
+      "rot": [
+        -0.0,
+        0.43681,
+        0.0,
+        0.899554
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_19",
+      "category": "double bed",
+      "label": "double bed",
+      "desc": "A modern gray upholstered double bed with layered bedding and multiple pillows",
+      "pos": [
+        -0.1247,
+        0.002,
+        -2.6716
+      ],
+      "size": [
+        2.2476,
+        0.9881,
+        2.3776
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_20"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_20",
+      "category": "carpet",
+      "label": "carpet",
+      "desc": "Gray rectangular carpet with subtle textured pattern",
+      "pos": [
+        -0.1874,
+        0.0,
+        -2.091
+      ],
+      "size": [
+        3.1745,
+        0.0306,
+        2.261
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_21",
+      "category": "vase",
+      "label": "vase",
+      "desc": "Tall slender white vase with narrow neck and teardrop shape",
+      "pos": [
+        1.5112,
+        0.6243,
+        -3.7692
+      ],
+      "size": [
+        0.1519,
+        0.6993,
+        0.1522
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_28"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_22",
+      "category": "full length mirror",
+      "label": "full length mirror",
+      "desc": "Tall rectangular standing mirror with black frame and base",
+      "pos": [
+        -2.6303,
+        0.0015,
+        -3.7611
+      ],
+      "size": [
+        0.805,
+        1.7916,
+        0.1027
+      ],
+      "rot": [
+        -0.026799,
+        0.0,
+        -0.0,
+        0.999641
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_23",
+      "category": "desktop table lamp",
+      "label": "desktop table lamp",
+      "desc": "Elegant cream marble table lamp with curved vase-shaped base and beige drum shade",
+      "pos": [
+        -1.5896,
+        0.6243,
+        -3.6452
+      ],
+      "size": [
+        0.316,
+        0.4734,
+        0.316
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_27"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_24",
+      "category": "wall mounted picture frame",
+      "label": "wall mounted picture frame",
+      "desc": "Rectangular canvas print featuring a geometric low-poly cat portrait in brown and gray tones",
+      "pos": [
+        -0.094,
+        1.3442,
+        -3.8757
+      ],
+      "size": [
+        1.0228,
+        1.5072,
+        0.0196
+      ],
+      "rot": [
+        3.9e-05,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_25",
+      "category": "tv cabinet",
+      "label": "tv cabinet",
+      "desc": "A light gray wooden TV cabinet with two open shelves and two drawers with round knobs on tapered legs",
+      "pos": [
+        -0.1257,
+        0.0,
+        -0.8292
+      ],
+      "size": [
+        1.4946,
+        0.6533,
+        0.6063
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_26",
+      "category": "bookshelf",
+      "label": "bookshelf",
+      "desc": "A compact gray rounded bookshelf with retro TV-shaped frame and colorful books",
+      "pos": [
+        -1.5136,
+        0.0,
+        -1.8891
+      ],
+      "size": [
+        0.5647,
+        0.3898,
+        0.2818
+      ],
+      "rot": [
+        -0.0,
+        -0.773855,
+        -0.0,
+        0.633362
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_20"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_27",
+      "category": "bedside table",
+      "label": "bedside table",
+      "desc": "Dark walnut wooden nightstand with single drawer and open shelf compartment",
+      "pos": [
+        -1.5667,
+        0.0,
+        -3.5552
+      ],
+      "size": [
+        0.7269,
+        0.6243,
+        0.5617
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_28",
+      "category": "bedside table",
+      "label": "bedside table",
+      "desc": "Dark walnut wooden nightstand with single drawer and open shelf compartment",
+      "pos": [
+        1.3742,
+        0.0,
+        -3.5552
+      ],
+      "size": [
+        0.7269,
+        0.6243,
+        0.5617
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    }
+  ],
+  "scene_complexity": "S1_simple"
+}

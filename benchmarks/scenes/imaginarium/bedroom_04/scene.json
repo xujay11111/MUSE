@@ -1,0 +1,1252 @@
+{
+  "room_type": "bedroom",
+  "room_id": "imaginarium_bedroom_04",
+  "layout_mode": "single_room",
+  "source": "imaginarium",
+  "room_envelope": {
+    "bounds_bottom": [
+      [
+        -4.0922,
+        0.0,
+        0.1972
+      ],
+      [
+        1.8451,
+        0.0,
+        0.1972
+      ],
+      [
+        1.8451,
+        0.0,
+        -3.7355
+      ],
+      [
+        -4.0922,
+        0.0,
+        -3.7355
+      ]
+    ],
+    "bounds_top": [
+      [
+        -4.0922,
+        3.95,
+        0.1972
+      ],
+      [
+        1.8451,
+        3.95,
+        0.1972
+      ],
+      [
+        1.8451,
+        3.95,
+        -3.7355
+      ],
+      [
+        -4.0922,
+        3.95,
+        -3.7355
+      ]
+    ]
+  },
+  "floor": {
+    "id": "floor",
+    "polygon": [
+      [
+        -4.0922,
+        0.0,
+        0.1972
+      ],
+      [
+        1.8451,
+        0.0,
+        0.1972
+      ],
+      [
+        1.8451,
+        0.0,
+        -3.7355
+      ],
+      [
+        -4.0922,
+        0.0,
+        -3.7355
+      ]
+    ]
+  },
+  "walls": [
+    {
+      "id": "imaginarium_bedroom_04_north",
+      "room_id": "imaginarium_bedroom_04",
+      "direction": "north",
+      "segment": [
+        [
+          -4.0922,
+          0.1972
+        ],
+        [
+          1.8451,
+          0.1972
+        ]
+      ],
+      "polygon": [
+        [
+          -4.0922,
+          0.0,
+          0.1972
+        ],
+        [
+          -4.0922,
+          3.95,
+          0.1972
+        ],
+        [
+          1.8451,
+          3.95,
+          0.1972
+        ],
+        [
+          1.8451,
+          0.0,
+          0.1972
+        ]
+      ],
+      "width": 5.9372,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_bedroom_04_east",
+      "room_id": "imaginarium_bedroom_04",
+      "direction": "east",
+      "segment": [
+        [
+          1.8451,
+          0.1972
+        ],
+        [
+          1.8451,
+          -3.7355
+        ]
+      ],
+      "polygon": [
+        [
+          1.8451,
+          0.0,
+          0.1972
+        ],
+        [
+          1.8451,
+          3.95,
+          0.1972
+        ],
+        [
+          1.8451,
+          3.95,
+          -3.7355
+        ],
+        [
+          1.8451,
+          0.0,
+          -3.7355
+        ]
+      ],
+      "width": 3.9327,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_bedroom_04_south",
+      "room_id": "imaginarium_bedroom_04",
+      "direction": "south",
+      "segment": [
+        [
+          1.8451,
+          -3.7355
+        ],
+        [
+          -4.0922,
+          -3.7355
+        ]
+      ],
+      "polygon": [
+        [
+          1.8451,
+          0.0,
+          -3.7355
+        ],
+        [
+          1.8451,
+          3.95,
+          -3.7355
+        ],
+        [
+          -4.0922,
+          3.95,
+          -3.7355
+        ],
+        [
+          -4.0922,
+          0.0,
+          -3.7355
+        ]
+      ],
+      "width": 5.9372,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        -1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_bedroom_04_west",
+      "room_id": "imaginarium_bedroom_04",
+      "direction": "west",
+      "segment": [
+        [
+          -4.0922,
+          -3.7355
+        ],
+        [
+          -4.0922,
+          0.1972
+        ]
+      ],
+      "polygon": [
+        [
+          -4.0922,
+          0.0,
+          -3.7355
+        ],
+        [
+          -4.0922,
+          3.95,
+          -3.7355
+        ],
+        [
+          -4.0922,
+          3.95,
+          0.1972
+        ],
+        [
+          -4.0922,
+          0.0,
+          0.1972
+        ]
+      ],
+      "width": 3.9327,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        -1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    }
+  ],
+  "objects": [
+    {
+      "uid": "obj_1",
+      "category": "desktop ornament",
+      "label": "desktop ornament",
+      "desc": "White rearing horse sculpture on wooden base",
+      "pos": [
+        0.0702,
+        1.5706,
+        -3.4909
+      ],
+      "size": [
+        0.1638,
+        0.22,
+        0.1078
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_27"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_2",
+      "category": "handbag",
+      "label": "handbag",
+      "desc": "A beige leather tote bag with dual handles and detachable shoulder strap",
+      "pos": [
+        -0.2338,
+        0.0283,
+        -1.0066
+      ],
+      "size": [
+        0.296,
+        0.3201,
+        0.2007
+      ],
+      "rot": [
+        0.009309,
+        -0.307883,
+        0.001877,
+        0.951377
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_22"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_3",
+      "category": "pillow",
+      "label": "pillow",
+      "desc": "A light gray pillow with dark gray center band",
+      "pos": [
+        0.1773,
+        0.0316,
+        -1.0087
+      ],
+      "size": [
+        0.5601,
+        0.2439,
+        0.1993
+      ],
+      "rot": [
+        0.004182,
+        -0.307162,
+        0.000214,
+        0.951648
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_22"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_4",
+      "category": "nail polish",
+      "label": "nail polish",
+      "desc": "nail polish with metallic bronze cap and gold band detail",
+      "pos": [
+        -1.3053,
+        0.857,
+        -3.5038
+      ],
+      "size": [
+        0.023,
+        0.0861,
+        0.023
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_37"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_5",
+      "category": "wall mounted picture frame",
+      "label": "wall mounted picture frame",
+      "desc": "Rose gold metal frame displaying delicate pink pressed flower artwork",
+      "pos": [
+        -1.2857,
+        0.764,
+        -3.2619
+      ],
+      "size": [
+        0.1147,
+        0.1477,
+        0.1003
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_37"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_6",
+      "category": "mirror",
+      "label": "mirror",
+      "desc": "An ornate beige wall mirror with carved floral decorative frame",
+      "pos": [
+        -0.8303,
+        1.1739,
+        -3.6288
+      ],
+      "size": [
+        0.8526,
+        1.1274,
+        0.0309
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_7",
+      "category": "double bed",
+      "label": "double bed",
+      "desc": "Modern double bed with padded headboard, beige patterned duvet and gray accent pillows",
+      "pos": [
+        -2.4493,
+        0.0,
+        -2.4854
+      ],
+      "size": [
+        2.3857,
+        1.1413,
+        2.3403
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_8",
+      "category": "plant pot stand",
+      "label": "plant pot stand",
+      "desc": "A beige ceramic vase with chevron textured pattern and tapered form",
+      "pos": [
+        0.3052,
+        1.5706,
+        -3.5974
+      ],
+      "size": [
+        0.1388,
+        0.3229,
+        0.1373
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_27"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_9",
+      "category": "portable radio",
+      "label": "portable radio",
+      "desc": "A vintage brown wooden radio with cream front panel and two round knobs",
+      "pos": [
+        0.4664,
+        0.8508,
+        -3.4248
+      ],
+      "size": [
+        0.4041,
+        0.2704,
+        0.1998
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_27"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_10",
+      "category": "sculpture",
+      "label": "sculpture",
+      "desc": "A sleek silver metallic spiral sculpture on dark gray base",
+      "pos": [
+        0.6137,
+        1.5706,
+        -3.4817
+      ],
+      "size": [
+        0.2165,
+        0.2648,
+        0.2165
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_27"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_11",
+      "category": "hand sanitizer bottle",
+      "label": "hand sanitizer bottle",
+      "desc": "White pump dispenser with natural wood grain cylindrical body",
+      "pos": [
+        -0.333,
+        0.857,
+        -3.5119
+      ],
+      "size": [
+        0.0737,
+        0.1698,
+        0.0737
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_37"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_12",
+      "category": "cup",
+      "label": "cup",
+      "desc": "A dark gray matte ceramic cup with matching saucer",
+      "pos": [
+        -0.8554,
+        0.764,
+        -3.2168
+      ],
+      "size": [
+        0.1569,
+        0.0617,
+        0.1569
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_37"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_13",
+      "category": "skincare product",
+      "label": "skincare product",
+      "desc": "Frosted glass skincare bottle with translucent cone cap and beige middle layer",
+      "pos": [
+        -1.0484,
+        0.764,
+        -3.5132
+      ],
+      "size": [
+        0.1187,
+        0.1574,
+        0.1187
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_37"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_14",
+      "category": "magazine",
+      "label": "magazine",
+      "desc": "A rolled white magazine with architectural yacht designs and technical diagrams",
+      "pos": [
+        -0.0165,
+        0.8887,
+        -3.4863
+      ],
+      "size": [
+        0.2471,
+        0.0543,
+        0.297
+      ],
+      "rot": [
+        -0.002058,
+        -3e-06,
+        -0.001399,
+        0.999997
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_15"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_15",
+      "category": "magazine",
+      "label": "magazine",
+      "desc": "Stack of white glossy magazines with interior design cover photo",
+      "pos": [
+        -0.0217,
+        0.8508,
+        -3.4563
+      ],
+      "size": [
+        0.2502,
+        0.0386,
+        0.3238
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_27"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_16",
+      "category": "aromatherapy diffuser",
+      "label": "aromatherapy diffuser",
+      "desc": "White spherical diffuser with natural reed sticks",
+      "pos": [
+        -0.8088,
+        0.764,
+        -3.4878
+      ],
+      "size": [
+        0.1199,
+        0.341,
+        0.1199
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_37"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_17",
+      "category": "food",
+      "label": "food",
+      "desc": "Three pale pink marshmallow treats on a white plate",
+      "pos": [
+        0.5908,
+        1.2109,
+        -3.4418
+      ],
+      "size": [
+        0.1867,
+        0.0706,
+        0.1867
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_27"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_18",
+      "category": "camera",
+      "label": "camera",
+      "desc": "A white and gray vintage rangefinder camera with dual dials",
+      "pos": [
+        -0.0255,
+        0.4894,
+        -3.432
+      ],
+      "size": [
+        0.1589,
+        0.0898,
+        0.0508
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_27"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_19",
+      "category": "children toy",
+      "label": "children toy",
+      "desc": "A white snowman toy with gray hat, green striped scarf, orange earmuffs and candy cane",
+      "pos": [
+        0.278,
+        1.2109,
+        -3.357
+      ],
+      "size": [
+        0.1285,
+        0.269,
+        0.1286
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_27"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_20",
+      "category": "suitcase",
+      "label": "suitcase",
+      "desc": "Olive green vintage suitcase with travel stickers and worn leather handle",
+      "pos": [
+        -1.2708,
+        0.0,
+        -1.7634
+      ],
+      "size": [
+        0.6938,
+        0.5679,
+        0.2392
+      ],
+      "rot": [
+        -0.0,
+        0.732562,
+        0.0,
+        0.6807
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_21",
+      "category": "gaming speaker",
+      "label": "gaming speaker",
+      "desc": "A dark gray speaker with white dual-cone drivers and front control panel",
+      "pos": [
+        0.4574,
+        0.4894,
+        -3.3671
+      ],
+      "size": [
+        0.1397,
+        0.2396,
+        0.1779
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_27"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_22",
+      "category": "carpet",
+      "label": "carpet",
+      "desc": "A rectangular woven carpet in natural brown tones with textured fabric surface",
+      "pos": [
+        0.0552,
+        0.0,
+        -1.5568
+      ],
+      "size": [
+        2.4917,
+        0.0564,
+        1.6702
+      ],
+      "rot": [
+        -0.0,
+        -0.680558,
+        -0.0,
+        0.732694
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_23",
+      "category": "suitcase",
+      "label": "suitcase",
+      "desc": "Vintage brown leather suitcase with travel stickers and metal corners",
+      "pos": [
+        0.2985,
+        2.0,
+        -3.3886
+      ],
+      "size": [
+        0.6617,
+        0.2444,
+        0.5483
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_27"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_24",
+      "category": "industrial storage bottle or can",
+      "label": "industrial storage bottle or can",
+      "desc": "A beige plastic bottle with white screw cap",
+      "pos": [
+        -0.9219,
+        0.764,
+        -3.4988
+      ],
+      "size": [
+        0.0831,
+        0.1343,
+        0.0831
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_37"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_25",
+      "category": "shower gel",
+      "label": "shower gel",
+      "desc": "A beige tube-shaped shower gel bottle with white cap and pink side panels",
+      "pos": [
+        -1.1909,
+        0.857,
+        -3.5207
+      ],
+      "size": [
+        0.0612,
+        0.1659,
+        0.0429
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_37"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_26",
+      "category": "shopping bag",
+      "label": "shopping bag",
+      "desc": "White paper shopping bag with purple interior and brown handles",
+      "pos": [
+        -0.5905,
+        0.7427,
+        -3.2646
+      ],
+      "size": [
+        0.3649,
+        0.3423,
+        0.1188
+      ],
+      "rot": [
+        -0.0,
+        -0.356567,
+        -0.0,
+        0.93427
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_37"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_27",
+      "category": "tall bookshelf",
+      "label": "tall bookshelf",
+      "desc": "A tall dark brown wooden bookshelf with five open shelves",
+      "pos": [
+        0.302,
+        0.0,
+        -3.449
+      ],
+      "size": [
+        1.0,
+        2.0,
+        0.4
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_28",
+      "category": "floor lamp",
+      "label": "floor lamp",
+      "desc": "Modern minimalist dark gray floor lamp with adjustable arm and dome shade",
+      "pos": [
+        1.2908,
+        0.0007,
+        -3.2136
+      ],
+      "size": [
+        0.2792,
+        1.6875,
+        0.9587
+      ],
+      "rot": [
+        0.001139,
+        -0.460216,
+        -0.002005,
+        0.887804
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_29",
+      "category": "small potted plant",
+      "label": "small potted plant",
+      "desc": "Small potted plant with mottled green and brown leaves in gray square pot",
+      "pos": [
+        0.0382,
+        1.2146,
+        -3.409
+      ],
+      "size": [
+        0.2079,
+        0.2544,
+        0.1878
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_27"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_30",
+      "category": "guitar",
+      "label": "guitar",
+      "desc": "A brown classical acoustic guitar with nylon strings and round sound hole",
+      "pos": [
+        0.2134,
+        0.0,
+        -3.113
+      ],
+      "size": [
+        0.3827,
+        1.0572,
+        0.0934
+      ],
+      "rot": [
+        -0.235698,
+        0.0,
+        -0.0,
+        0.971826
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_31",
+      "category": "tube of lubricant",
+      "label": "tube of lubricant",
+      "desc": "White and turquoise lubricant tube with splash logo and blue cap",
+      "pos": [
+        -1.1279,
+        0.7699,
+        -3.2875
+      ],
+      "size": [
+        0.0612,
+        0.1659,
+        0.0429
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_37"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_32",
+      "category": "wall mounted picture frame",
+      "label": "wall mounted picture frame",
+      "desc": "Rectangular canvas print featuring a geometric low-poly cat portrait in brown and gray tones",
+      "pos": [
+        -2.4743,
+        1.4213,
+        -3.6387
+      ],
+      "size": [
+        1.045,
+        1.54,
+        0.02
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_33",
+      "category": "backrest chair",
+      "label": "backrest chair",
+      "desc": "A mauve quilted backrest chair with circular cutout and tapered legs",
+      "pos": [
+        1.0206,
+        0.022,
+        -2.4799
+      ],
+      "size": [
+        0.9199,
+        0.9327,
+        0.836
+      ],
+      "rot": [
+        -0.013411,
+        -0.41029,
+        -0.014542,
+        0.91174
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_34",
+      "category": "coffee table",
+      "label": "coffee table",
+      "desc": "Gray pedestal side table with brown ceramic bowl on top",
+      "pos": [
+        1.0434,
+        0.0,
+        -1.5362
+      ],
+      "size": [
+        0.4978,
+        0.5767,
+        0.4978
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_35",
+      "category": "backrest chair",
+      "label": "backrest chair",
+      "desc": "Modern upholstered chair with gray seat, taupe backrest, and black metal legs",
+      "pos": [
+        -0.7579,
+        0.0,
+        -2.6006
+      ],
+      "size": [
+        0.5729,
+        0.8461,
+        0.574
+      ],
+      "rot": [
+        -0.0,
+        -0.806731,
+        -0.0,
+        0.590919
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_36",
+      "category": "chandelier",
+      "label": "chandelier",
+      "desc": "Modern multi-arm chandelier with gray spherical shades",
+      "pos": [
+        -0.7877,
+        2.3851,
+        -1.8343
+      ],
+      "size": [
+        0.5424,
+        1.0,
+        0.4833
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        -0.0,
+        -0.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_37",
+      "category": "vanity table",
+      "label": "vanity table",
+      "desc": "A light gray French-style vanity table with curved cabriole legs and multiple drawers",
+      "pos": [
+        -0.8199,
+        0.0,
+        -3.3603
+      ],
+      "size": [
+        1.1683,
+        0.9956,
+        0.5207
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    }
+  ],
+  "scene_complexity": "S2_medium"
+}

@@ -1,0 +1,322 @@
+{
+  "benchmark_name": "navigation_curriculum_benchmark_v1",
+  "description": "A system-compatible navigation curriculum benchmark for geometry-first downstream evaluation. Each case contains one easy create stage followed by two preserve-aware add stages that should form Easy -> Medium -> Hard trajectories without requiring arbitrary free-form language understanding.",
+  "design_targets": {
+    "case_count": 12,
+    "room_types": {
+      "bedroom": 3,
+      "living_room": 3,
+      "dining_room": 3,
+      "study_room": 3
+    },
+    "difficulty_levels_per_case": 3,
+    "constraints": [
+      "single_room_only",
+      "system_compatible_prompts",
+      "explicit_preserve_every_edit",
+      "curriculum_style_additive_difficulty"
+    ]
+  },
+  "cases": [
+    {
+      "case_id": "bedroom_reading_storage_curriculum",
+      "room_type": "bedroom",
+      "create_initial_scene_source": "llm",
+      "create_prompt": "Design a tidy bedroom with one double bed, one nightstand, and one compact desk. Keep the layout open and easy to move through.",
+      "create_expected_present_keywords": ["bed", "nightstand", "desk"],
+      "stages": [
+        {
+          "name": "add_reading_corner",
+          "edit_type": "add",
+          "prompt": "Starting from the current bedroom scene, keep the bed, nightstand, and desk. Add one accent chair, one small side table, and one floor lamp while preserving a clear walking path.",
+          "expected_present_keywords": ["bed", "nightstand", "desk", "accent chair", "side table", "floor lamp"],
+          "expected_absent_keywords": [],
+          "preserve_keywords": ["bed", "nightstand", "desk"]
+        },
+        {
+          "name": "add_bookshelf_and_storage_cabinet",
+          "edit_type": "add",
+          "prompt": "Starting from the current bedroom scene, keep the bed, nightstand, desk, accent chair, side table, and floor lamp. Add one bookshelf and one storage cabinet near the side area while preserving a navigable path.",
+          "expected_present_keywords": ["bed", "nightstand", "desk", "accent chair", "side table", "floor lamp", "bookshelf", "storage cabinet"],
+          "expected_absent_keywords": [],
+          "preserve_keywords": ["bed", "nightstand", "desk", "accent chair", "side table", "floor lamp"]
+        }
+      ]
+    },
+    {
+      "case_id": "bedroom_bench_mirror_curriculum",
+      "room_type": "bedroom",
+      "create_initial_scene_source": "llm",
+      "create_prompt": "Create a simple bedroom with one double bed, one nightstand, and one dresser. Keep the circulation clear.",
+      "create_expected_present_keywords": ["bed", "nightstand", "dresser"],
+      "stages": [
+        {
+          "name": "add_bench_and_standing_mirror",
+          "edit_type": "add",
+          "prompt": "Starting from the current bedroom scene, keep the bed, nightstand, and dresser. Add one upholstered bench and one standing mirror near the dresser while keeping the room easy to move through.",
+          "expected_present_keywords": ["bed", "nightstand", "dresser", "bench", "standing mirror"],
+          "expected_absent_keywords": [],
+          "preserve_keywords": ["bed", "nightstand", "dresser"]
+        },
+        {
+          "name": "add_floor_lamp_and_small_cabinet",
+          "edit_type": "add",
+          "prompt": "Starting from the current bedroom scene, keep the bed, nightstand, dresser, bench, and standing mirror. Add one floor lamp and one small storage cabinet near the dresser without blocking circulation.",
+          "expected_present_keywords": ["bed", "nightstand", "dresser", "bench", "standing mirror", "floor lamp", "storage cabinet"],
+          "expected_absent_keywords": [],
+          "preserve_keywords": ["bed", "nightstand", "dresser", "bench", "standing mirror"]
+        }
+      ]
+    },
+    {
+      "case_id": "bedroom_work_corner_curriculum",
+      "room_type": "bedroom",
+      "create_initial_scene_source": "llm",
+      "create_prompt": "Design a clean bedroom with one double bed, one nightstand, and one compact desk. Keep the center open.",
+      "create_expected_present_keywords": ["bed", "nightstand", "desk"],
+      "stages": [
+        {
+          "name": "add_desk_chair_and_bookshelf",
+          "edit_type": "add",
+          "prompt": "Starting from the current bedroom scene, keep the bed, nightstand, and desk. Add one desk chair and one bookshelf while preserving a clear path around the bed.",
+          "expected_present_keywords": ["bed", "nightstand", "desk", "desk chair", "bookshelf"],
+          "expected_absent_keywords": [],
+          "preserve_keywords": ["bed", "nightstand", "desk"]
+        },
+        {
+          "name": "add_armchair_and_floor_lamp",
+          "edit_type": "add",
+          "prompt": "Starting from the current bedroom scene, keep the bed, nightstand, desk, desk chair, and bookshelf. Add one armchair and one floor lamp in a free corner while preserving navigable space.",
+          "expected_present_keywords": ["bed", "nightstand", "desk", "desk chair", "bookshelf", "armchair", "floor lamp"],
+          "expected_absent_keywords": [],
+          "preserve_keywords": ["bed", "nightstand", "desk", "desk chair", "bookshelf"]
+        }
+      ]
+    },
+    {
+      "case_id": "livingroom_reading_curriculum",
+      "room_type": "living_room",
+      "create_initial_scene_source": "llm",
+      "create_prompt": "Create a clean living room with one sofa, one coffee table, and one TV stand. Keep the center open.",
+      "create_expected_present_keywords": ["sofa", "coffee table", "tv stand"],
+      "stages": [
+        {
+          "name": "add_accent_chair_and_floor_lamp",
+          "edit_type": "add",
+          "prompt": "Starting from the current living room scene, keep the sofa, coffee table, and TV stand. Add one accent chair and one floor lamp without blocking the main circulation.",
+          "expected_present_keywords": ["sofa", "coffee table", "tv stand", "accent chair", "floor lamp"],
+          "expected_absent_keywords": [],
+          "preserve_keywords": ["sofa", "coffee table", "tv stand"]
+        },
+        {
+          "name": "add_side_table_and_bookshelf",
+          "edit_type": "add",
+          "prompt": "Starting from the current living room scene, keep the sofa, coffee table, TV stand, accent chair, and floor lamp. Add one side table and one bookshelf while preserving a navigable path around the seating area.",
+          "expected_present_keywords": ["sofa", "coffee table", "tv stand", "accent chair", "floor lamp", "side table", "bookshelf"],
+          "expected_absent_keywords": [],
+          "preserve_keywords": ["sofa", "coffee table", "tv stand", "accent chair", "floor lamp"]
+        }
+      ]
+    },
+    {
+      "case_id": "livingroom_storage_curriculum",
+      "room_type": "living_room",
+      "create_initial_scene_source": "llm",
+      "create_prompt": "Create a simple modern living room with one sofa, one coffee table, and one TV stand. Keep the circulation clear.",
+      "create_expected_present_keywords": ["sofa", "coffee table", "tv stand"],
+      "stages": [
+        {
+          "name": "add_console_table_and_plant",
+          "edit_type": "add",
+          "prompt": "Starting from the current living room scene, keep the sofa, coffee table, and TV stand. Add one console table and one potted plant along a free wall.",
+          "expected_present_keywords": ["sofa", "coffee table", "tv stand", "console table", "plant"],
+          "expected_absent_keywords": [],
+          "preserve_keywords": ["sofa", "coffee table", "tv stand"]
+        },
+        {
+          "name": "add_armchair_and_side_table",
+          "edit_type": "add",
+          "prompt": "Starting from the current living room scene, keep the sofa, coffee table, TV stand, console table, and plant. Add one armchair and one side table while preserving walking space.",
+          "expected_present_keywords": ["sofa", "coffee table", "tv stand", "console table", "plant", "armchair", "side table"],
+          "expected_absent_keywords": [],
+          "preserve_keywords": ["sofa", "coffee table", "tv stand", "console table", "plant"]
+        }
+      ]
+    },
+    {
+      "case_id": "livingroom_dual_corner_curriculum",
+      "room_type": "living_room",
+      "create_initial_scene_source": "llm",
+      "create_prompt": "Create a minimal living room with one sofa, one coffee table, and one TV stand. Keep the layout simple.",
+      "create_expected_present_keywords": ["sofa", "coffee table", "tv stand"],
+      "stages": [
+        {
+          "name": "add_floor_lamp_and_plant",
+          "edit_type": "add",
+          "prompt": "Starting from the current living room scene, keep the sofa, coffee table, and TV stand. Add one floor lamp and one tall potted plant while keeping the center clear.",
+          "expected_present_keywords": ["sofa", "coffee table", "tv stand", "floor lamp", "plant"],
+          "expected_absent_keywords": [],
+          "preserve_keywords": ["sofa", "coffee table", "tv stand"]
+        },
+        {
+          "name": "add_bookshelf_and_accent_chair",
+          "edit_type": "add",
+          "prompt": "Starting from the current living room scene, keep the sofa, coffee table, TV stand, floor lamp, and plant. Add one bookshelf and one accent chair while preserving a clear path to the seating area.",
+          "expected_present_keywords": ["sofa", "coffee table", "tv stand", "floor lamp", "plant", "bookshelf", "accent chair"],
+          "expected_absent_keywords": [],
+          "preserve_keywords": ["sofa", "coffee table", "tv stand", "floor lamp", "plant"]
+        }
+      ]
+    },
+    {
+      "case_id": "diningroom_hosting_curriculum",
+      "room_type": "dining_room",
+      "create_initial_scene_source": "llm",
+      "create_prompt": "Create a clean dining room with one rectangular dining table, four chairs, and one sideboard. Keep it open and tidy.",
+      "create_expected_present_keywords": ["dining table", "chair", "sideboard"],
+      "stages": [
+        {
+          "name": "add_bar_cart_and_floor_lamp",
+          "edit_type": "add",
+          "prompt": "Starting from the current dining room scene, keep the dining table and sideboard. Add one bar cart and one floor lamp without overcrowding the room.",
+          "expected_present_keywords": ["dining table", "chair", "sideboard", "bar cart", "floor lamp"],
+          "expected_absent_keywords": [],
+          "preserve_keywords": ["dining table", "sideboard"]
+        },
+        {
+          "name": "add_potted_plant_and_storage_cabinet",
+          "edit_type": "add",
+          "prompt": "Starting from the current dining room scene, keep the dining table, chairs, sideboard, bar cart, and floor lamp. Add one potted plant and one storage cabinet while preserving navigable circulation.",
+          "expected_present_keywords": ["dining table", "chair", "sideboard", "bar cart", "floor lamp", "plant", "storage cabinet"],
+          "expected_absent_keywords": [],
+          "preserve_keywords": ["dining table", "chair", "sideboard", "bar cart", "floor lamp"]
+        }
+      ]
+    },
+    {
+      "case_id": "diningroom_serving_curriculum",
+      "room_type": "dining_room",
+      "create_initial_scene_source": "llm",
+      "create_prompt": "Create a tidy dining room with one dining table, four chairs, and one sideboard.",
+      "create_expected_present_keywords": ["dining table", "chair", "sideboard"],
+      "stages": [
+        {
+          "name": "add_plant_and_floor_lamp",
+          "edit_type": "add",
+          "prompt": "Starting from the current dining room scene, keep the dining table and sideboard. Add one potted plant and one floor lamp while keeping the central circulation open.",
+          "expected_present_keywords": ["dining table", "chair", "sideboard", "plant", "floor lamp"],
+          "expected_absent_keywords": [],
+          "preserve_keywords": ["dining table", "sideboard"]
+        },
+        {
+          "name": "add_bar_cart_and_storage_bench",
+          "edit_type": "add",
+          "prompt": "Starting from the current dining room scene, keep the dining table, chairs, sideboard, plant, and floor lamp. Add one bar cart and one storage bench without blocking movement around the table.",
+          "expected_present_keywords": ["dining table", "chair", "sideboard", "plant", "floor lamp", "bar cart", "storage bench"],
+          "expected_absent_keywords": [],
+          "preserve_keywords": ["dining table", "chair", "sideboard", "plant", "floor lamp"]
+        }
+      ]
+    },
+    {
+      "case_id": "diningroom_corner_density_curriculum",
+      "room_type": "dining_room",
+      "create_initial_scene_source": "llm",
+      "create_prompt": "Create a simple dining room with one rectangular dining table, four chairs, and one sideboard. Keep the room easy to move through.",
+      "create_expected_present_keywords": ["dining table", "chair", "sideboard"],
+      "stages": [
+        {
+          "name": "add_small_bar_cart_and_plant",
+          "edit_type": "add",
+          "prompt": "Starting from the current dining room scene, keep the dining table and sideboard. Add one small bar cart and one medium potted plant near a free corner.",
+          "expected_present_keywords": ["dining table", "chair", "sideboard", "bar cart", "plant"],
+          "expected_absent_keywords": [],
+          "preserve_keywords": ["dining table", "sideboard"]
+        },
+        {
+          "name": "add_floor_lamp_and_storage_cabinet",
+          "edit_type": "add",
+          "prompt": "Starting from the current dining room scene, keep the dining table, chairs, sideboard, bar cart, and plant. Add one floor lamp and one storage cabinet while preserving a walking path.",
+          "expected_present_keywords": ["dining table", "chair", "sideboard", "bar cart", "plant", "floor lamp", "storage cabinet"],
+          "expected_absent_keywords": [],
+          "preserve_keywords": ["dining table", "chair", "sideboard", "bar cart", "plant"]
+        }
+      ]
+    },
+    {
+      "case_id": "study_lounge_curriculum",
+      "room_type": "study_room",
+      "create_initial_scene_source": "llm",
+      "create_prompt": "Design a clean study room with one desk, one office chair, and one bookshelf. Keep the layout functional and open.",
+      "create_expected_present_keywords": ["desk", "office chair", "bookshelf"],
+      "stages": [
+        {
+          "name": "add_lounge_chair_and_floor_lamp",
+          "edit_type": "add",
+          "prompt": "Starting from the current study room scene, keep the desk, office chair, and bookshelf. Add one lounge chair and one floor lamp while preserving a clear path to the desk.",
+          "expected_present_keywords": ["desk", "office chair", "bookshelf", "lounge chair", "floor lamp"],
+          "expected_absent_keywords": [],
+          "preserve_keywords": ["desk", "office chair", "bookshelf"]
+        },
+        {
+          "name": "add_storage_cabinet_and_side_table",
+          "edit_type": "add",
+          "prompt": "Starting from the current study room scene, keep the desk, office chair, bookshelf, lounge chair, and floor lamp. Add one storage cabinet and one side table while preserving navigable space.",
+          "expected_present_keywords": ["desk", "office chair", "bookshelf", "lounge chair", "floor lamp", "storage cabinet", "side table"],
+          "expected_absent_keywords": [],
+          "preserve_keywords": ["desk", "office chair", "bookshelf", "lounge chair", "floor lamp"]
+        }
+      ]
+    },
+    {
+      "case_id": "study_dual_zone_curriculum",
+      "room_type": "study_room",
+      "create_initial_scene_source": "llm",
+      "create_prompt": "Create a functional study room with one desk, one office chair, and one bookshelf. Keep the room balanced.",
+      "create_expected_present_keywords": ["desk", "office chair", "bookshelf"],
+      "stages": [
+        {
+          "name": "add_storage_cabinet_and_plant",
+          "edit_type": "add",
+          "prompt": "Starting from the current study room scene, keep the desk, office chair, and bookshelf. Add one storage cabinet and one potted plant while keeping access to the work area clear.",
+          "expected_present_keywords": ["desk", "office chair", "bookshelf", "storage cabinet", "plant"],
+          "expected_absent_keywords": [],
+          "preserve_keywords": ["desk", "office chair", "bookshelf"]
+        },
+        {
+          "name": "add_side_table_and_floor_lamp",
+          "edit_type": "add",
+          "prompt": "Starting from the current study room scene, keep the desk, office chair, bookshelf, storage cabinet, and plant. Add one side table and one floor lamp in a free corner while preserving circulation.",
+          "expected_present_keywords": ["desk", "office chair", "bookshelf", "storage cabinet", "plant", "side table", "floor lamp"],
+          "expected_absent_keywords": [],
+          "preserve_keywords": ["desk", "office chair", "bookshelf", "storage cabinet", "plant"]
+        }
+      ]
+    },
+    {
+      "case_id": "study_reading_storage_curriculum",
+      "room_type": "study_room",
+      "create_initial_scene_source": "llm",
+      "create_prompt": "Design a tidy study room with one desk, one office chair, and one bookshelf. Keep the room uncluttered.",
+      "create_expected_present_keywords": ["desk", "office chair", "bookshelf"],
+      "stages": [
+        {
+          "name": "add_armchair_and_small_table",
+          "edit_type": "add",
+          "prompt": "Starting from the current study room scene, keep the desk, office chair, and bookshelf. Add one armchair and one small table to form a reading corner.",
+          "expected_present_keywords": ["desk", "office chair", "bookshelf", "armchair", "small table"],
+          "expected_absent_keywords": [],
+          "preserve_keywords": ["desk", "office chair", "bookshelf"]
+        },
+        {
+          "name": "add_floor_lamp_and_storage_cabinet",
+          "edit_type": "add",
+          "prompt": "Starting from the current study room scene, keep the desk, office chair, bookshelf, armchair, and small table. Add one floor lamp and one storage cabinet while preserving a clear path to the desk.",
+          "expected_present_keywords": ["desk", "office chair", "bookshelf", "armchair", "small table", "floor lamp", "storage cabinet"],
+          "expected_absent_keywords": [],
+          "preserve_keywords": ["desk", "office chair", "bookshelf", "armchair", "small table"]
+        }
+      ]
+    }
+  ]
+}

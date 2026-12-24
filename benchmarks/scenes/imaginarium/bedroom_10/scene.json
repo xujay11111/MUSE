@@ -1,0 +1,1201 @@
+{
+  "room_type": "bedroom",
+  "room_id": "imaginarium_bedroom_10",
+  "layout_mode": "single_room",
+  "source": "imaginarium",
+  "room_envelope": {
+    "bounds_bottom": [
+      [
+        -5.0861,
+        0.0,
+        1.0067
+      ],
+      [
+        0.7027,
+        0.0,
+        1.0067
+      ],
+      [
+        0.7027,
+        0.0,
+        -3.9004
+      ],
+      [
+        -5.0861,
+        0.0,
+        -3.9004
+      ]
+    ],
+    "bounds_top": [
+      [
+        -5.0861,
+        3.95,
+        1.0067
+      ],
+      [
+        0.7027,
+        3.95,
+        1.0067
+      ],
+      [
+        0.7027,
+        3.95,
+        -3.9004
+      ],
+      [
+        -5.0861,
+        3.95,
+        -3.9004
+      ]
+    ]
+  },
+  "floor": {
+    "id": "floor",
+    "polygon": [
+      [
+        -5.0861,
+        0.0,
+        1.0067
+      ],
+      [
+        0.7027,
+        0.0,
+        1.0067
+      ],
+      [
+        0.7027,
+        0.0,
+        -3.9004
+      ],
+      [
+        -5.0861,
+        0.0,
+        -3.9004
+      ]
+    ]
+  },
+  "walls": [
+    {
+      "id": "imaginarium_bedroom_10_north",
+      "room_id": "imaginarium_bedroom_10",
+      "direction": "north",
+      "segment": [
+        [
+          -5.0861,
+          1.0067
+        ],
+        [
+          0.7027,
+          1.0067
+        ]
+      ],
+      "polygon": [
+        [
+          -5.0861,
+          0.0,
+          1.0067
+        ],
+        [
+          -5.0861,
+          3.95,
+          1.0067
+        ],
+        [
+          0.7027,
+          3.95,
+          1.0067
+        ],
+        [
+          0.7027,
+          0.0,
+          1.0067
+        ]
+      ],
+      "width": 5.7888,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_bedroom_10_east",
+      "room_id": "imaginarium_bedroom_10",
+      "direction": "east",
+      "segment": [
+        [
+          0.7027,
+          1.0067
+        ],
+        [
+          0.7027,
+          -3.9004
+        ]
+      ],
+      "polygon": [
+        [
+          0.7027,
+          0.0,
+          1.0067
+        ],
+        [
+          0.7027,
+          3.95,
+          1.0067
+        ],
+        [
+          0.7027,
+          3.95,
+          -3.9004
+        ],
+        [
+          0.7027,
+          0.0,
+          -3.9004
+        ]
+      ],
+      "width": 4.9071,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_bedroom_10_south",
+      "room_id": "imaginarium_bedroom_10",
+      "direction": "south",
+      "segment": [
+        [
+          0.7027,
+          -3.9004
+        ],
+        [
+          -5.0861,
+          -3.9004
+        ]
+      ],
+      "polygon": [
+        [
+          0.7027,
+          0.0,
+          -3.9004
+        ],
+        [
+          0.7027,
+          3.95,
+          -3.9004
+        ],
+        [
+          -5.0861,
+          3.95,
+          -3.9004
+        ],
+        [
+          -5.0861,
+          0.0,
+          -3.9004
+        ]
+      ],
+      "width": 5.7888,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        -1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_bedroom_10_west",
+      "room_id": "imaginarium_bedroom_10",
+      "direction": "west",
+      "segment": [
+        [
+          -5.0861,
+          -3.9004
+        ],
+        [
+          -5.0861,
+          1.0067
+        ]
+      ],
+      "polygon": [
+        [
+          -5.0861,
+          0.0,
+          -3.9004
+        ],
+        [
+          -5.0861,
+          3.95,
+          -3.9004
+        ],
+        [
+          -5.0861,
+          3.95,
+          1.0067
+        ],
+        [
+          -5.0861,
+          0.0,
+          1.0067
+        ]
+      ],
+      "width": 4.9071,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        -1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    }
+  ],
+  "objects": [
+    {
+      "uid": "obj_1",
+      "category": "portable radio",
+      "label": "portable radio",
+      "desc": "A vintage gray portable radio with beige mesh speaker and carry handle",
+      "pos": [
+        -2.4079,
+        0.7371,
+        -3.0045
+      ],
+      "size": [
+        0.2542,
+        0.2219,
+        0.0951
+      ],
+      "rot": [
+        -0.0,
+        0.314015,
+        0.0,
+        0.949418
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_34"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_2",
+      "category": "plant pot stand",
+      "label": "plant pot stand",
+      "desc": "A beige ceramic vase with chevron textured pattern and tapered form",
+      "pos": [
+        -3.2279,
+        1.1947,
+        -3.3728
+      ],
+      "size": [
+        0.131,
+        0.3049,
+        0.1297
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_28"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_3",
+      "category": "curtain",
+      "label": "curtain",
+      "desc": "Layered curtain with brown side panels and translucent white center drapes",
+      "pos": [
+        -4.1507,
+        0.0356,
+        -1.6174
+      ],
+      "size": [
+        3.8841,
+        3.0437,
+        0.1348
+      ],
+      "rot": [
+        7.1e-05,
+        -0.707107,
+        7.1e-05,
+        0.707107
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_4",
+      "category": "small desktop electronic device",
+      "label": "small desktop electronic device",
+      "desc": "Gray rectangular digital alarm clock with LED display showing time, humidity, and temperature",
+      "pos": [
+        -0.0247,
+        0.487,
+        -3.2927
+      ],
+      "size": [
+        0.15,
+        0.07,
+        0.045
+      ],
+      "rot": [
+        -0.0,
+        -0.314322,
+        -0.0,
+        0.949316
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_35"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_5",
+      "category": "book",
+      "label": "book",
+      "desc": "A white hardcover art book with abstract colorful line design",
+      "pos": [
+        -3.8406,
+        0.8455,
+        -3.4409
+      ],
+      "size": [
+        0.0328,
+        0.3161,
+        0.2762
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_28"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_6",
+      "category": "book",
+      "label": "book",
+      "desc": "A white hardcover art book with abstract colorful line design",
+      "pos": [
+        -3.889,
+        0.8455,
+        -3.4409
+      ],
+      "size": [
+        0.0328,
+        0.3161,
+        0.2762
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_28"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_7",
+      "category": "book",
+      "label": "book",
+      "desc": "A paperback book titled 'Love The Subway' with motion-blurred subway platform cover",
+      "pos": [
+        -3.7277,
+        0.8313,
+        -3.5065
+      ],
+      "size": [
+        0.0328,
+        0.3447,
+        0.2875
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        0.261478,
+        0.965209
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_28"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_8",
+      "category": "book",
+      "label": "book",
+      "desc": "A dark gray freelancer guide book with laptop and coffee cup cover image",
+      "pos": [
+        -3.9431,
+        0.8028,
+        -3.4734
+      ],
+      "size": [
+        0.025,
+        0.3119,
+        0.2349
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_28"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_9",
+      "category": "packaging box",
+      "label": "packaging box",
+      "desc": "Red Christmas lights packaging box with colorful bulb illustrations",
+      "pos": [
+        -3.3449,
+        0.8508,
+        -3.419
+      ],
+      "size": [
+        0.4818,
+        0.072,
+        0.3026
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_28"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_10",
+      "category": "desktop radio",
+      "label": "desktop radio",
+      "desc": "A vintage brown radio with beige accents, grid speaker grille and control knobs",
+      "pos": [
+        -3.3481,
+        0.4894,
+        -3.4323
+      ],
+      "size": [
+        0.4392,
+        0.261,
+        0.1926
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_28"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_11",
+      "category": "office cardboard box",
+      "label": "office cardboard box",
+      "desc": "Brown cardboard storage box with lid and oval handles",
+      "pos": [
+        -3.7871,
+        0.4894,
+        -3.4051
+      ],
+      "size": [
+        0.2995,
+        0.2461,
+        0.4586
+      ],
+      "rot": [
+        -0.0,
+        -0.187134,
+        -0.0,
+        0.982334
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_28"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_12",
+      "category": "office cardboard box",
+      "label": "office cardboard box",
+      "desc": "Gray cardboard storage box with lid and label holder",
+      "pos": [
+        -3.4081,
+        0.1317,
+        -3.3849
+      ],
+      "size": [
+        0.3626,
+        0.2543,
+        0.5335
+      ],
+      "rot": [
+        -0.0,
+        -0.684153,
+        -0.0,
+        0.729339
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_28"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_13",
+      "category": "guitar",
+      "label": "guitar",
+      "desc": "Natural wood acoustic guitar with cutaway body and dark fretboard",
+      "pos": [
+        -3.4315,
+        0.9813,
+        -1.6972
+      ],
+      "size": [
+        0.3331,
+        0.1081,
+        0.9618
+      ],
+      "rot": [
+        0.422871,
+        0.50372,
+        -0.310328,
+        0.686399
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_30"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_14",
+      "category": "landline phone",
+      "label": "landline phone",
+      "desc": "Vintage rotary dial telephone with burgundy wood finish and ornate silver floral medallion",
+      "pos": [
+        0.1251,
+        0.4947,
+        -3.476
+      ],
+      "size": [
+        0.4305,
+        0.2999,
+        0.2501
+      ],
+      "rot": [
+        3.3e-05,
+        -0.0,
+        1.2e-05,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_35"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_15",
+      "category": "towel rack",
+      "label": "towel rack",
+      "desc": "A black metal towel rack with three horizontal bars and mounted base",
+      "pos": [
+        -4.5935,
+        2.5485,
+        -1.5953
+      ],
+      "size": [
+        4.304,
+        0.9453,
+        0.2537
+      ],
+      "rot": [
+        0.5,
+        0.5,
+        -0.5,
+        0.5
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_16",
+      "category": "carpet",
+      "label": "carpet",
+      "desc": "A rectangular woven carpet in natural brown tones with textured fabric surface",
+      "pos": [
+        -1.1558,
+        0.0,
+        -1.421
+      ],
+      "size": [
+        2.4917,
+        0.0564,
+        1.6702
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_17",
+      "category": "book",
+      "label": "book",
+      "desc": "A thick burgundy hardcover book with gold embossed text on cover and spine",
+      "pos": [
+        -3.9829,
+        0.9673,
+        -3.4567
+      ],
+      "size": [
+        0.2114,
+        0.0344,
+        0.2782
+      ],
+      "rot": [
+        0.5,
+        -0.5,
+        -0.5,
+        -0.5
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_28"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_18",
+      "category": "wall mounted picture frame",
+      "label": "wall mounted picture frame",
+      "desc": "Black framed picture displaying ornate temple architecture with dramatic sky",
+      "pos": [
+        -1.1579,
+        1.2177,
+        -3.6189
+      ],
+      "size": [
+        1.9099,
+        1.0296,
+        0.0693
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_19",
+      "category": "beverage can",
+      "label": "beverage can",
+      "desc": "Red aluminum beverage can with condensation droplets and 0.33L marking",
+      "pos": [
+        -2.7853,
+        0.7371,
+        -2.9118
+      ],
+      "size": [
+        0.0893,
+        0.1777,
+        0.0893
+      ],
+      "rot": [
+        -1e-06,
+        0.0,
+        1e-06,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_34"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_20",
+      "category": "paper cup",
+      "label": "paper cup",
+      "desc": "A gray disposable paper cup with horizontal ribbed texture",
+      "pos": [
+        -2.3834,
+        0.4498,
+        -1.0419
+      ],
+      "size": [
+        0.0987,
+        0.1096,
+        0.0987
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_31"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_21",
+      "category": "double bed",
+      "label": "double bed",
+      "desc": "A modern gray upholstered double bed with layered bedding and multiple pillows",
+      "pos": [
+        -1.2019,
+        0.0,
+        -2.6316
+      ],
+      "size": [
+        2.2476,
+        0.9881,
+        2.3776
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_22",
+      "category": "vertically placed book",
+      "label": "vertically placed book",
+      "desc": "A thick yellow hardcover book titled 'SMART BOOK 2018'",
+      "pos": [
+        -3.6623,
+        1.2109,
+        -3.3802
+      ],
+      "size": [
+        0.04,
+        0.2222,
+        0.1596
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_28"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_23",
+      "category": "vertically placed book",
+      "label": "vertically placed book",
+      "desc": "A thick yellow hardcover book titled 'SMART BOOK 2018'",
+      "pos": [
+        -3.619,
+        1.2109,
+        -3.3802
+      ],
+      "size": [
+        0.04,
+        0.2222,
+        0.1596
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_28"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_24",
+      "category": "vertically placed book",
+      "label": "vertically placed book",
+      "desc": "A thick yellow hardcover book titled 'SMART BOOK 2018'",
+      "pos": [
+        -3.4393,
+        1.1211,
+        -3.3802
+      ],
+      "size": [
+        0.04,
+        0.2222,
+        0.1596
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.707107,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_28"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_25",
+      "category": "vertically placed book",
+      "label": "vertically placed book",
+      "desc": "A thick yellow hardcover book titled 'SMART BOOK 2018'",
+      "pos": [
+        -3.4393,
+        1.1585,
+        -3.3802
+      ],
+      "size": [
+        0.04,
+        0.2222,
+        0.1596
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.707107,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_28"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_26",
+      "category": "vertically placed book",
+      "label": "vertically placed book",
+      "desc": "A thick yellow hardcover book titled 'SMART BOOK 2018'",
+      "pos": [
+        -3.4393,
+        1.1991,
+        -3.3802
+      ],
+      "size": [
+        0.04,
+        0.2222,
+        0.1596
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.707107,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_28"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_27",
+      "category": "vertically placed book",
+      "label": "vertically placed book",
+      "desc": "A thick yellow hardcover book titled 'SMART BOOK 2018'",
+      "pos": [
+        -3.7055,
+        1.2109,
+        -3.3802
+      ],
+      "size": [
+        0.04,
+        0.2222,
+        0.1596
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_28"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_28",
+      "category": "tall bookshelf",
+      "label": "tall bookshelf",
+      "desc": "A tall dark brown wooden bookshelf with five open shelves",
+      "pos": [
+        -3.5361,
+        0.0,
+        -3.4482
+      ],
+      "size": [
+        1.0,
+        2.0,
+        0.4
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_29",
+      "category": "small potted plant",
+      "label": "small potted plant",
+      "desc": "Lush green ferns in a rectangular dark brown wooden planter box",
+      "pos": [
+        -3.5561,
+        2.0,
+        -3.5013
+      ],
+      "size": [
+        0.9236,
+        0.5486,
+        0.576
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_28"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_30",
+      "category": "single sofa chair",
+      "label": "single sofa chair",
+      "desc": "A dark brown leather armchair with rolled arms and wooden legs",
+      "pos": [
+        -3.1484,
+        0.0,
+        -1.7077
+      ],
+      "size": [
+        1.0195,
+        1.0347,
+        0.973
+      ],
+      "rot": [
+        -0.0,
+        0.51069,
+        0.0,
+        0.859765
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_31",
+      "category": "coffee table",
+      "label": "coffee table",
+      "desc": "A dark walnut round coffee table with three angled legs and cross support",
+      "pos": [
+        -2.4566,
+        0.0,
+        -1.0694
+      ],
+      "size": [
+        0.46,
+        0.4535,
+        0.4362
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_32",
+      "category": "desktop table lamp",
+      "label": "desktop table lamp",
+      "desc": "A classic table lamp with gray tapered shade and natural wood base",
+      "pos": [
+        -2.7731,
+        0.7308,
+        -3.3009
+      ],
+      "size": [
+        0.3329,
+        0.6456,
+        0.3329
+      ],
+      "rot": [
+        -0.0,
+        -0.0,
+        -1e-06,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_34"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_33",
+      "category": "toolbox",
+      "label": "toolbox",
+      "desc": "A weathered red metal toolbox with black handle and front latch",
+      "pos": [
+        -3.4743,
+        1.5666,
+        -3.4348
+      ],
+      "size": [
+        0.7284,
+        0.3437,
+        0.2554
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_28"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_34",
+      "category": "coffee table",
+      "label": "coffee table",
+      "desc": "A dark wooden pedestal coffee table with turned baluster leg and tripod base",
+      "pos": [
+        -2.5661,
+        0.0,
+        -3.0525
+      ],
+      "size": [
+        1.0087,
+        0.7371,
+        1.0087
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_35",
+      "category": "bedside table",
+      "label": "bedside table",
+      "desc": "A slate blue two-drawer nightstand with rounded bun feet and horizontal bar handles",
+      "pos": [
+        0.1412,
+        0.0,
+        -3.4297
+      ],
+      "size": [
+        0.5424,
+        0.487,
+        0.4732
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    }
+  ],
+  "scene_complexity": "S2_medium"
+}

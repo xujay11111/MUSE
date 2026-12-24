@@ -1,0 +1,1435 @@
+{
+  "room_type": "dining_room",
+  "room_id": "imaginarium_diningroom_06",
+  "layout_mode": "single_room",
+  "source": "imaginarium",
+  "room_envelope": {
+    "bounds_bottom": [
+      [
+        -2.6406,
+        0.0,
+        0.9139
+      ],
+      [
+        1.0528,
+        0.0,
+        0.9139
+      ],
+      [
+        1.0528,
+        0.0,
+        -3.766
+      ],
+      [
+        -2.6406,
+        0.0,
+        -3.766
+      ]
+    ],
+    "bounds_top": [
+      [
+        -2.6406,
+        4.0,
+        0.9139
+      ],
+      [
+        1.0528,
+        4.0,
+        0.9139
+      ],
+      [
+        1.0528,
+        4.0,
+        -3.766
+      ],
+      [
+        -2.6406,
+        4.0,
+        -3.766
+      ]
+    ]
+  },
+  "floor": {
+    "id": "floor",
+    "polygon": [
+      [
+        -2.6406,
+        0.0,
+        0.9139
+      ],
+      [
+        1.0528,
+        0.0,
+        0.9139
+      ],
+      [
+        1.0528,
+        0.0,
+        -3.766
+      ],
+      [
+        -2.6406,
+        0.0,
+        -3.766
+      ]
+    ]
+  },
+  "walls": [
+    {
+      "id": "imaginarium_diningroom_06_north",
+      "room_id": "imaginarium_diningroom_06",
+      "direction": "north",
+      "segment": [
+        [
+          -2.6406,
+          0.9139
+        ],
+        [
+          1.0528,
+          0.9139
+        ]
+      ],
+      "polygon": [
+        [
+          -2.6406,
+          0.0,
+          0.9139
+        ],
+        [
+          -2.6406,
+          4.0,
+          0.9139
+        ],
+        [
+          1.0528,
+          4.0,
+          0.9139
+        ],
+        [
+          1.0528,
+          0.0,
+          0.9139
+        ]
+      ],
+      "width": 3.6933,
+      "height": 4.0,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_diningroom_06_east",
+      "room_id": "imaginarium_diningroom_06",
+      "direction": "east",
+      "segment": [
+        [
+          1.0528,
+          0.9139
+        ],
+        [
+          1.0528,
+          -3.766
+        ]
+      ],
+      "polygon": [
+        [
+          1.0528,
+          0.0,
+          0.9139
+        ],
+        [
+          1.0528,
+          4.0,
+          0.9139
+        ],
+        [
+          1.0528,
+          4.0,
+          -3.766
+        ],
+        [
+          1.0528,
+          0.0,
+          -3.766
+        ]
+      ],
+      "width": 4.6799,
+      "height": 4.0,
+      "thickness": 0.08,
+      "outward_normal": [
+        1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_diningroom_06_south",
+      "room_id": "imaginarium_diningroom_06",
+      "direction": "south",
+      "segment": [
+        [
+          1.0528,
+          -3.766
+        ],
+        [
+          -2.6406,
+          -3.766
+        ]
+      ],
+      "polygon": [
+        [
+          1.0528,
+          0.0,
+          -3.766
+        ],
+        [
+          1.0528,
+          4.0,
+          -3.766
+        ],
+        [
+          -2.6406,
+          4.0,
+          -3.766
+        ],
+        [
+          -2.6406,
+          0.0,
+          -3.766
+        ]
+      ],
+      "width": 3.6933,
+      "height": 4.0,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        -1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_diningroom_06_west",
+      "room_id": "imaginarium_diningroom_06",
+      "direction": "west",
+      "segment": [
+        [
+          -2.6406,
+          -3.766
+        ],
+        [
+          -2.6406,
+          0.9139
+        ]
+      ],
+      "polygon": [
+        [
+          -2.6406,
+          0.0,
+          -3.766
+        ],
+        [
+          -2.6406,
+          4.0,
+          -3.766
+        ],
+        [
+          -2.6406,
+          4.0,
+          0.9139
+        ],
+        [
+          -2.6406,
+          0.0,
+          0.9139
+        ]
+      ],
+      "width": 4.6799,
+      "height": 4.0,
+      "thickness": 0.08,
+      "outward_normal": [
+        -1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    }
+  ],
+  "objects": [
+    {
+      "uid": "obj_1",
+      "category": "vase",
+      "label": "vase",
+      "desc": "A tall tapered white marble vase with natural veining",
+      "pos": [
+        -0.7423,
+        0.7252,
+        -1.7051
+      ],
+      "size": [
+        0.1122,
+        0.4144,
+        0.1122
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_39"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_2",
+      "category": "storage locker",
+      "label": "storage locker",
+      "desc": "Rich mahogany wooden dresser with brass handles and four drawers",
+      "pos": [
+        0.7044,
+        0.0,
+        -1.8645
+      ],
+      "size": [
+        1.2275,
+        0.9202,
+        0.5367
+      ],
+      "rot": [
+        0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_3",
+      "category": "fruit",
+      "label": "fruit",
+      "desc": "A red apple with yellow-orange blush and speckled skin texture",
+      "pos": [
+        -0.9201,
+        0.7207,
+        -1.3091
+      ],
+      "size": [
+        0.0976,
+        0.0854,
+        0.0959
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_39"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_4",
+      "category": "fruit",
+      "label": "fruit",
+      "desc": "A red apple with yellow-orange blush and speckled skin texture",
+      "pos": [
+        -1.0192,
+        0.7207,
+        -1.1865
+      ],
+      "size": [
+        0.0976,
+        0.0854,
+        0.0959
+      ],
+      "rot": [
+        -0.0,
+        -0.707776,
+        -0.0,
+        0.706437
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_39"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_5",
+      "category": "cardboard box",
+      "label": "cardboard box",
+      "desc": "An open cardboard box with recycling symbols and corrugated texture",
+      "pos": [
+        0.4294,
+        2.0533,
+        -3.4292
+      ],
+      "size": [
+        0.6431,
+        0.2938,
+        0.6471
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_42"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_6",
+      "category": "portable radio",
+      "label": "portable radio",
+      "desc": "A vintage brown wooden radio with cream front panel and two round knobs",
+      "pos": [
+        -0.5927,
+        0.9013,
+        -3.4569
+      ],
+      "size": [
+        0.4041,
+        0.2704,
+        0.1998
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_43"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_7",
+      "category": "file storage box",
+      "label": "file storage box",
+      "desc": "A gray cardboard storage box with 'THE YELLOW' text and label panels",
+      "pos": [
+        0.6795,
+        0.0,
+        -2.605
+      ],
+      "size": [
+        0.3604,
+        0.1959,
+        0.2134
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_8",
+      "category": "cardboard box",
+      "label": "cardboard box",
+      "desc": "Brown cardboard box labeled 'Power Pulse Electronic Part' with red stripes",
+      "pos": [
+        0.6544,
+        0.0,
+        -2.929
+      ],
+      "size": [
+        0.2095,
+        0.2992,
+        0.3509
+      ],
+      "rot": [
+        0.0,
+        -0.190235,
+        -0.0,
+        0.981739
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_9",
+      "category": "sculpture",
+      "label": "sculpture",
+      "desc": "A sleek silver metallic spiral sculpture on dark gray base",
+      "pos": [
+        -0.1147,
+        0.9013,
+        -3.4835
+      ],
+      "size": [
+        0.2165,
+        0.2648,
+        0.2165
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_43"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_10",
+      "category": "book",
+      "label": "book",
+      "desc": "Open fashion magazine with photography spreads and cream-colored pages",
+      "pos": [
+        -1.2652,
+        0.7291,
+        -1.4024
+      ],
+      "size": [
+        0.3882,
+        0.0518,
+        0.2394
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_39"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_11",
+      "category": "plate",
+      "label": "plate",
+      "desc": "Three nested matte black ceramic plates with smooth concentric design",
+      "pos": [
+        -1.1939,
+        0.7291,
+        -0.9223
+      ],
+      "size": [
+        0.237,
+        0.0318,
+        0.2371
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_39"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_12",
+      "category": "aromatherapy diffuser",
+      "label": "aromatherapy diffuser",
+      "desc": "White spherical diffuser with natural reed sticks",
+      "pos": [
+        0.6555,
+        0.9202,
+        -2.337
+      ],
+      "size": [
+        0.1199,
+        0.341,
+        0.1199
+      ],
+      "rot": [
+        0.0,
+        -0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_2"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_13",
+      "category": "small desktop electronic device",
+      "label": "small desktop electronic device",
+      "desc": "Gray rectangular digital alarm clock with LED display showing time, humidity, and temperature",
+      "pos": [
+        0.6242,
+        0.9202,
+        -1.3682
+      ],
+      "size": [
+        0.15,
+        0.07,
+        0.045
+      ],
+      "rot": [
+        0.0,
+        -0.361881,
+        0.0,
+        0.932224
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_2"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_14",
+      "category": "plate",
+      "label": "plate",
+      "desc": "A stack of five white ceramic plates with visible ridged edges",
+      "pos": [
+        0.3712,
+        1.5691,
+        -3.3383
+      ],
+      "size": [
+        0.2005,
+        0.0687,
+        0.2005
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_42"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_15",
+      "category": "kitchen utensil",
+      "label": "kitchen utensil",
+      "desc": "A wooden pepper mill with white ceramic top and tapered body",
+      "pos": [
+        0.6487,
+        1.5691,
+        -3.3896
+      ],
+      "size": [
+        0.0429,
+        0.169,
+        0.0429
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_42"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_16",
+      "category": "kitchen utensil",
+      "label": "kitchen utensil",
+      "desc": "A wooden pepper mill with dark gray cap and tapered body",
+      "pos": [
+        0.5756,
+        1.5691,
+        -3.3977
+      ],
+      "size": [
+        0.0429,
+        0.169,
+        0.0429
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_42"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_17",
+      "category": "teapot",
+      "label": "teapot",
+      "desc": "A simple white ceramic teapot with rounded body and curved spout",
+      "pos": [
+        -0.976,
+        0.7291,
+        -1.5463
+      ],
+      "size": [
+        0.1848,
+        0.1502,
+        0.3078
+      ],
+      "rot": [
+        0.0,
+        0.898554,
+        0.0,
+        -0.438863
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_39"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_18",
+      "category": "calendar",
+      "label": "calendar",
+      "desc": "A spiral-bound wall calendar showing April 1976 with underwater scene artwork",
+      "pos": [
+        -0.1613,
+        1.3786,
+        -3.7482
+      ],
+      "size": [
+        0.3,
+        0.5329,
+        0.0495
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_19",
+      "category": "children toy",
+      "label": "children toy",
+      "desc": "A knitted nutcracker soldier figurine with red coat, white beard, and golden crown",
+      "pos": [
+        -0.6819,
+        1.1711,
+        -3.4568
+      ],
+      "size": [
+        0.1431,
+        0.4266,
+        0.1298
+      ],
+      "rot": [
+        0.000891,
+        0.134363,
+        0.006576,
+        0.99091
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_43"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_20",
+      "category": "cable",
+      "label": "cable",
+      "desc": "A coiled gray cable with dark plastic connectors at both ends",
+      "pos": [
+        0.7508,
+        0.9202,
+        -1.9856
+      ],
+      "size": [
+        0.4766,
+        0.073,
+        0.3281
+      ],
+      "rot": [
+        0.0,
+        -0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_2"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_21",
+      "category": "fruit basket",
+      "label": "fruit basket",
+      "desc": "White perforated ceramic fruit bowl filled with assorted fresh fruits",
+      "pos": [
+        -1.1216,
+        0.7172,
+        -1.7865
+      ],
+      "size": [
+        0.2406,
+        0.1299,
+        0.2285
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_39"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_22",
+      "category": "tea set",
+      "label": "tea set",
+      "desc": "White porcelain tea set with grey floral pattern on wooden tray",
+      "pos": [
+        -0.9699,
+        0.7291,
+        -0.623
+      ],
+      "size": [
+        0.4676,
+        0.179,
+        0.2718
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_39"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_23",
+      "category": "portable air conditioner",
+      "label": "portable air conditioner",
+      "desc": "A white portable air conditioner with top ventilation slot and front control panel",
+      "pos": [
+        0.4737,
+        0.0,
+        -0.4941
+      ],
+      "size": [
+        0.4424,
+        0.7871,
+        0.394
+      ],
+      "rot": [
+        0.0,
+        0.913102,
+        -0.0,
+        -0.407732
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_24",
+      "category": "gaming speaker",
+      "label": "gaming speaker",
+      "desc": "A dark gray speaker with white dual-cone drivers and front control panel",
+      "pos": [
+        0.6635,
+        0.9202,
+        -1.6123
+      ],
+      "size": [
+        0.1397,
+        0.2396,
+        0.1779
+      ],
+      "rot": [
+        0.0,
+        -0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_2"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_25",
+      "category": "carpet",
+      "label": "carpet",
+      "desc": "A rectangular woven carpet in natural brown tones with textured fabric surface",
+      "pos": [
+        -0.7805,
+        0.0,
+        -1.5174
+      ],
+      "size": [
+        2.8201,
+        0.01,
+        2.2117
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_26",
+      "category": "snack",
+      "label": "snack",
+      "desc": "Brown paper coffee bag with gray label reading 'Coffee Pod Hot Chocolate'",
+      "pos": [
+        0.7286,
+        1.1645,
+        -3.3363
+      ],
+      "size": [
+        0.2361,
+        0.347,
+        0.1095
+      ],
+      "rot": [
+        0.0,
+        -0.551588,
+        -0.0,
+        0.834117
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_42"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_27",
+      "category": "wine bottle",
+      "label": "wine bottle",
+      "desc": "A green frosted beer bottle with white label design",
+      "pos": [
+        0.5487,
+        1.1645,
+        -3.353
+      ],
+      "size": [
+        0.0528,
+        0.1795,
+        0.053
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_42"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_28",
+      "category": "bottled milk",
+      "label": "bottled milk",
+      "desc": "Tall glass bottle with beige liquid and blue-bordered label",
+      "pos": [
+        0.4622,
+        1.1645,
+        -3.3688
+      ],
+      "size": [
+        0.0509,
+        0.2025,
+        0.051
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_42"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_29",
+      "category": "beverage",
+      "label": "beverage",
+      "desc": "Gray beverage can with wooden lid and guitar graphic design",
+      "pos": [
+        0.3732,
+        1.1645,
+        -3.3748
+      ],
+      "size": [
+        0.0491,
+        0.1266,
+        0.0491
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_42"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_30",
+      "category": "packaging waste",
+      "label": "packaging waste",
+      "desc": "A coral red aluminum soda can with white vertical text",
+      "pos": [
+        0.2877,
+        1.1645,
+        -3.2806
+      ],
+      "size": [
+        0.0491,
+        0.0872,
+        0.0491
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_42"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_31",
+      "category": "fruit",
+      "label": "fruit",
+      "desc": "White bowl filled with fresh apricots",
+      "pos": [
+        -0.8931,
+        0.7172,
+        -0.9794
+      ],
+      "size": [
+        0.2536,
+        0.1464,
+        0.2527
+      ],
+      "rot": [
+        -0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_39"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_32",
+      "category": "bar stool",
+      "label": "bar stool",
+      "desc": "Gray upholstered bar stool with vertical channel tufting and metal legs",
+      "pos": [
+        -1.7665,
+        0.0,
+        -1.798
+      ],
+      "size": [
+        0.493,
+        0.9107,
+        0.4647
+      ],
+      "rot": [
+        0.0,
+        0.489063,
+        -0.0,
+        0.872248
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_33",
+      "category": "bar stool",
+      "label": "bar stool",
+      "desc": "Gray upholstered bar stool with vertical channel tufting and metal legs",
+      "pos": [
+        -1.7501,
+        0.0,
+        -0.6463
+      ],
+      "size": [
+        0.493,
+        0.9107,
+        0.4647
+      ],
+      "rot": [
+        0.0,
+        0.962991,
+        -0.0,
+        0.269533
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_34",
+      "category": "bar stool",
+      "label": "bar stool",
+      "desc": "Gray upholstered bar stool with vertical channel tufting and metal legs",
+      "pos": [
+        -0.2768,
+        0.0,
+        -0.8997
+      ],
+      "size": [
+        0.493,
+        0.9107,
+        0.4647
+      ],
+      "rot": [
+        -0.0,
+        -0.714338,
+        0.0,
+        0.699801
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_35",
+      "category": "bar stool",
+      "label": "bar stool",
+      "desc": "Gray upholstered bar stool with vertical channel tufting and metal legs",
+      "pos": [
+        -1.0719,
+        0.0,
+        -0.0193
+      ],
+      "size": [
+        0.493,
+        0.9107,
+        0.4647
+      ],
+      "rot": [
+        0.0,
+        0.996188,
+        -0.0,
+        0.087235
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_36",
+      "category": "bar stool",
+      "label": "bar stool",
+      "desc": "Gray upholstered bar stool with vertical channel tufting and metal legs",
+      "pos": [
+        -0.9773,
+        0.0,
+        -2.3689
+      ],
+      "size": [
+        0.493,
+        0.9107,
+        0.4647
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_37",
+      "category": "large potted plant",
+      "label": "large potted plant",
+      "desc": "Tall fiddle leaf fig plant in terracotta cylindrical pot",
+      "pos": [
+        -1.1368,
+        0.0,
+        -3.4405
+      ],
+      "size": [
+        0.5319,
+        1.1325,
+        0.5713
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_38",
+      "category": "wall mounted lcd tv",
+      "label": "wall mounted lcd tv",
+      "desc": "A large flat-screen black LCD TV with slim profile",
+      "pos": [
+        0.8891,
+        1.2034,
+        -1.7424
+      ],
+      "size": [
+        1.5886,
+        0.9195,
+        0.1396
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_39",
+      "category": "conference table",
+      "label": "conference table",
+      "desc": "Dark walnut tabletop with black fluted metal pedestal legs",
+      "pos": [
+        -1.016,
+        0.0,
+        -1.2975
+      ],
+      "size": [
+        1.6995,
+        0.729,
+        0.787
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_40",
+      "category": "chandelier",
+      "label": "chandelier",
+      "desc": "Black metal cage pendant light with cylindrical cage design",
+      "pos": [
+        -1.5455,
+        2.3677,
+        -2.3934
+      ],
+      "size": [
+        0.183,
+        0.8807,
+        0.1831
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_41",
+      "category": "chandelier",
+      "label": "chandelier",
+      "desc": "Black metal cage pendant light with cylindrical cage design",
+      "pos": [
+        0.2875,
+        2.3387,
+        -0.905
+      ],
+      "size": [
+        0.183,
+        0.8807,
+        0.1831
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_42",
+      "category": "storage locker",
+      "label": "storage locker",
+      "desc": "Gray tall storage cabinet with three open shelves and louvered door compartment",
+      "pos": [
+        0.542,
+        0.0,
+        -3.401
+      ],
+      "size": [
+        0.8339,
+        2.0533,
+        0.55
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_43",
+      "category": "storage locker",
+      "label": "storage locker",
+      "desc": "Dark-framed wooden storage cabinet with geometric patterned lower panels and brass square knobs",
+      "pos": [
+        -0.365,
+        0.0,
+        -3.513
+      ],
+      "size": [
+        0.9802,
+        0.9049,
+        0.4151
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_44",
+      "category": "floor lamp",
+      "label": "floor lamp",
+      "desc": "A modern tripod floor lamp with gray fabric drum shade and brown wooden legs",
+      "pos": [
+        0.5819,
+        0.0,
+        0.1139
+      ],
+      "size": [
+        0.7,
+        1.8475,
+        0.7
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    }
+  ],
+  "scene_complexity": "S2_medium"
+}

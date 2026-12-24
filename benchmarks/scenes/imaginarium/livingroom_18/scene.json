@@ -1,0 +1,820 @@
+{
+  "room_type": "living_room",
+  "room_id": "imaginarium_livingroom_18",
+  "layout_mode": "single_room",
+  "source": "imaginarium",
+  "room_envelope": {
+    "bounds_bottom": [
+      [
+        -3.1927,
+        0.0,
+        2.7569
+      ],
+      [
+        3.5655,
+        0.0,
+        2.7569
+      ],
+      [
+        3.5655,
+        0.0,
+        -1.146
+      ],
+      [
+        -3.1927,
+        0.0,
+        -1.146
+      ]
+    ],
+    "bounds_top": [
+      [
+        -3.1927,
+        3.95,
+        2.7569
+      ],
+      [
+        3.5655,
+        3.95,
+        2.7569
+      ],
+      [
+        3.5655,
+        3.95,
+        -1.146
+      ],
+      [
+        -3.1927,
+        3.95,
+        -1.146
+      ]
+    ]
+  },
+  "floor": {
+    "id": "floor",
+    "polygon": [
+      [
+        -3.1927,
+        0.0,
+        2.7569
+      ],
+      [
+        3.5655,
+        0.0,
+        2.7569
+      ],
+      [
+        3.5655,
+        0.0,
+        -1.146
+      ],
+      [
+        -3.1927,
+        0.0,
+        -1.146
+      ]
+    ]
+  },
+  "walls": [
+    {
+      "id": "imaginarium_livingroom_18_north",
+      "room_id": "imaginarium_livingroom_18",
+      "direction": "north",
+      "segment": [
+        [
+          -3.1927,
+          2.7569
+        ],
+        [
+          3.5655,
+          2.7569
+        ]
+      ],
+      "polygon": [
+        [
+          -3.1927,
+          0.0,
+          2.7569
+        ],
+        [
+          -3.1927,
+          3.95,
+          2.7569
+        ],
+        [
+          3.5655,
+          3.95,
+          2.7569
+        ],
+        [
+          3.5655,
+          0.0,
+          2.7569
+        ]
+      ],
+      "width": 6.7582,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_livingroom_18_east",
+      "room_id": "imaginarium_livingroom_18",
+      "direction": "east",
+      "segment": [
+        [
+          3.5655,
+          2.7569
+        ],
+        [
+          3.5655,
+          -1.146
+        ]
+      ],
+      "polygon": [
+        [
+          3.5655,
+          0.0,
+          2.7569
+        ],
+        [
+          3.5655,
+          3.95,
+          2.7569
+        ],
+        [
+          3.5655,
+          3.95,
+          -1.146
+        ],
+        [
+          3.5655,
+          0.0,
+          -1.146
+        ]
+      ],
+      "width": 3.9028,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_livingroom_18_south",
+      "room_id": "imaginarium_livingroom_18",
+      "direction": "south",
+      "segment": [
+        [
+          3.5655,
+          -1.146
+        ],
+        [
+          -3.1927,
+          -1.146
+        ]
+      ],
+      "polygon": [
+        [
+          3.5655,
+          0.0,
+          -1.146
+        ],
+        [
+          3.5655,
+          3.95,
+          -1.146
+        ],
+        [
+          -3.1927,
+          3.95,
+          -1.146
+        ],
+        [
+          -3.1927,
+          0.0,
+          -1.146
+        ]
+      ],
+      "width": 6.7582,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        0.0,
+        -1.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    },
+    {
+      "id": "imaginarium_livingroom_18_west",
+      "room_id": "imaginarium_livingroom_18",
+      "direction": "west",
+      "segment": [
+        [
+          -3.1927,
+          -1.146
+        ],
+        [
+          -3.1927,
+          2.7569
+        ]
+      ],
+      "polygon": [
+        [
+          -3.1927,
+          0.0,
+          -1.146
+        ],
+        [
+          -3.1927,
+          3.95,
+          -1.146
+        ],
+        [
+          -3.1927,
+          3.95,
+          2.7569
+        ],
+        [
+          -3.1927,
+          0.0,
+          2.7569
+        ]
+      ],
+      "width": 3.9028,
+      "height": 3.95,
+      "thickness": 0.08,
+      "outward_normal": [
+        -1.0,
+        0.0
+      ],
+      "is_exterior": true,
+      "openings": []
+    }
+  ],
+  "objects": [
+    {
+      "uid": "obj_1",
+      "category": "bar booth",
+      "label": "bar booth",
+      "desc": "Cognac leather tufted-back booth chair with dark wooden legs",
+      "pos": [
+        1.2341,
+        0.0,
+        1.4911
+      ],
+      "size": [
+        0.7653,
+        1.2624,
+        0.771
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_2",
+      "category": "bar booth",
+      "label": "bar booth",
+      "desc": "Cognac leather tufted-back booth chair with dark wooden legs",
+      "pos": [
+        0.2993,
+        0.0,
+        1.4911
+      ],
+      "size": [
+        0.7653,
+        1.2624,
+        0.771
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_3",
+      "category": "bar booth",
+      "label": "bar booth",
+      "desc": "Cognac leather tufted-back booth chair with dark wooden legs",
+      "pos": [
+        -0.734,
+        0.0,
+        1.4911
+      ],
+      "size": [
+        0.7653,
+        1.2624,
+        0.771
+      ],
+      "rot": [
+        -0.0,
+        0.996217,
+        0.0,
+        0.086905
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_4",
+      "category": "bar booth",
+      "label": "bar booth",
+      "desc": "Cognac leather tufted-back booth chair with dark wooden legs",
+      "pos": [
+        2.1499,
+        0.0,
+        -0.0642
+      ],
+      "size": [
+        0.7653,
+        1.2624,
+        0.771
+      ],
+      "rot": [
+        -0.0,
+        -0.707107,
+        -0.0,
+        0.707107
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_5",
+      "category": "bar booth",
+      "label": "bar booth",
+      "desc": "Cognac leather tufted-back booth chair with dark wooden legs",
+      "pos": [
+        -1.1338,
+        0.0,
+        -0.0642
+      ],
+      "size": [
+        0.7653,
+        1.2624,
+        0.771
+      ],
+      "rot": [
+        -0.0,
+        0.789,
+        0.0,
+        0.614393
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_6",
+      "category": "coffee table",
+      "label": "coffee table",
+      "desc": "Round mahogany coffee table with carved pedestal base and curved cross feet",
+      "pos": [
+        0.4226,
+        0.0293,
+        0.1417
+      ],
+      "size": [
+        1.3066,
+        0.5488,
+        1.3078
+      ],
+      "rot": [
+        -5.5e-05,
+        0.999932,
+        -0.011689,
+        -1e-06
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_13"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_7",
+      "category": "handbag",
+      "label": "handbag",
+      "desc": "Two-tone handbag with taupe leather top and white bottom compartment",
+      "pos": [
+        1.2188,
+        0.5378,
+        1.4996
+      ],
+      "size": [
+        0.3587,
+        0.3372,
+        0.1694
+      ],
+      "rot": [
+        -0.0,
+        0.999989,
+        -0.004593,
+        -0.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_1"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_8",
+      "category": "handbag",
+      "label": "handbag",
+      "desc": "Brown leather and beige monogram canvas crossbody bag with gold horsebit detail",
+      "pos": [
+        -1.137,
+        0.5378,
+        -0.0731
+      ],
+      "size": [
+        0.3731,
+        0.2533,
+        0.222
+      ],
+      "rot": [
+        0.002822,
+        0.788992,
+        -0.003624,
+        0.614386
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_5"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_9",
+      "category": "kettle",
+      "label": "kettle",
+      "desc": "A white minimalist electric kettle with wooden handle and lid knob on square base",
+      "pos": [
+        0.0725,
+        0.5784,
+        0.1537
+      ],
+      "size": [
+        0.231,
+        0.1617,
+        0.1401
+      ],
+      "rot": [
+        -5.2e-05,
+        0.999939,
+        -0.011055,
+        -1e-06
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_6"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_10",
+      "category": "magazine",
+      "label": "magazine",
+      "desc": "Stack of white glossy magazines with interior design cover photo",
+      "pos": [
+        0.8712,
+        0.5796,
+        0.2049
+      ],
+      "size": [
+        0.2502,
+        0.0386,
+        0.3238
+      ],
+      "rot": [
+        0.006569,
+        0.801445,
+        -0.008892,
+        0.597967
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_6"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_11",
+      "category": "teapot",
+      "label": "teapot",
+      "desc": "A white porcelain teapot with flame-shaped finial and dual handles",
+      "pos": [
+        0.5429,
+        0.5688,
+        -0.2818
+      ],
+      "size": [
+        0.1809,
+        0.1736,
+        0.1375
+      ],
+      "rot": [
+        -5.2e-05,
+        0.999939,
+        -0.011055,
+        -1e-06
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_6"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_12",
+      "category": "discarded cloth bag",
+      "label": "discarded cloth bag",
+      "desc": "Weathered brown leather tool bag with worn texture and metal buckles",
+      "pos": [
+        2.5585,
+        2.1226,
+        2.2949
+      ],
+      "size": [
+        0.7539,
+        0.3551,
+        0.3045
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_20"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_13",
+      "category": "carpet",
+      "label": "carpet",
+      "desc": "A dark brown rectangular carpet with geometric border pattern and central medallion design",
+      "pos": [
+        0.3473,
+        0.0,
+        0.3142
+      ],
+      "size": [
+        3.019,
+        0.0704,
+        2.0203
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_14",
+      "category": "curtain",
+      "label": "curtain",
+      "desc": "A taupe linen tab-top curtain panel with wooden rod and finials",
+      "pos": [
+        -1.8251,
+        0.2476,
+        2.6953
+      ],
+      "size": [
+        1.8352,
+        2.4336,
+        0.1042
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_15",
+      "category": "small potted plant",
+      "label": "small potted plant",
+      "desc": "Lush green leafy plant in white cylindrical pot",
+      "pos": [
+        0.4219,
+        0.5791,
+        0.1855
+      ],
+      "size": [
+        0.2294,
+        0.2241,
+        0.1774
+      ],
+      "rot": [
+        -5.2e-05,
+        0.999939,
+        -0.011055,
+        -1e-06
+      ],
+      "placement": {
+        "mode": "on_top_surface",
+        "support_uid": "obj_6"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_16",
+      "category": "bulletin board",
+      "label": "bulletin board",
+      "desc": "Cork bulletin board with white frame, pinned documents and yellow sticky note",
+      "pos": [
+        1.0867,
+        1.315,
+        2.7415
+      ],
+      "size": [
+        1.0583,
+        0.7351,
+        0.0261
+      ],
+      "rot": [
+        -0.0,
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_17",
+      "category": "large potted plant",
+      "label": "large potted plant",
+      "desc": "Large tropical plant with broad dark green leaves in terracotta pot",
+      "pos": [
+        -1.7642,
+        0.0,
+        2.1103
+      ],
+      "size": [
+        0.7065,
+        1.1447,
+        0.8399
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_18",
+      "category": "floor lamp",
+      "label": "floor lamp",
+      "desc": "A vintage bronze floor lamp with curved gooseneck arm and bell-shaped shade",
+      "pos": [
+        1.8907,
+        0.0,
+        1.6746
+      ],
+      "size": [
+        0.5492,
+        1.9355,
+        0.4099
+      ],
+      "rot": [
+        -0.0,
+        -0.20819,
+        -0.0,
+        0.978088
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_19",
+      "category": "wall mounted picture frame",
+      "label": "wall mounted picture frame",
+      "desc": "Rectangular canvas print featuring a geometric low-poly cat portrait in brown and gray tones",
+      "pos": [
+        -0.2219,
+        1.1811,
+        2.7416
+      ],
+      "size": [
+        1.045,
+        1.54,
+        0.02
+      ],
+      "rot": [
+        -0.0,
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "placement": {
+        "mode": "mount_on_wall"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_20",
+      "category": "wardrobe",
+      "label": "wardrobe",
+      "desc": "A tall dark brown wooden armoire with double doors and bottom drawer",
+      "pos": [
+        2.4813,
+        0.0,
+        2.3974
+      ],
+      "size": [
+        1.2684,
+        2.1226,
+        0.6371
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    },
+    {
+      "uid": "obj_21",
+      "category": "chandelier",
+      "label": "chandelier",
+      "desc": "A pendant lamp with layered wooden petal shade in warm tones",
+      "pos": [
+        0.6192,
+        3.0726,
+        0.153
+      ],
+      "size": [
+        0.3902,
+        0.8703,
+        0.3922
+      ],
+      "rot": [
+        0.0,
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "placement": {
+        "mode": "floor"
+      },
+      "editable": true
+    }
+  ],
+  "scene_complexity": "S1_simple"
+}

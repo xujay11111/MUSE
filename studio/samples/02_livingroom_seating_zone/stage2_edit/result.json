@@ -1,0 +1,662 @@
+{
+  "case": "02_livingroom_seating_zone",
+  "stage": "stage2_edit",
+  "mode": "offline_sample",
+  "result": {
+    "user_request": "Add a potted indoor plant in the back-right corner while preserving the sofa and coffee table.",
+    "design_brief": {
+      "original_request": "Add a potted indoor plant in the back-right corner while preserving the sofa and coffee table.",
+      "room_type": "livingroom",
+      "requirements": [
+        {
+          "id": "req_1",
+          "type": "hard",
+          "text": "preserve sofa and coffee table",
+          "priority": 0
+        },
+        {
+          "id": "req_2",
+          "type": "hard",
+          "text": "add potted indoor plant in back-right corner",
+          "priority": 1
+        }
+      ]
+    },
+    "initial_scene": {
+      "room_type": "livingroom",
+      "room_envelope": {
+        "bounds_bottom": [
+          [
+            3.2,
+            0.0,
+            2.8
+          ],
+          [
+            3.2,
+            0.0,
+            -2.8
+          ],
+          [
+            -3.2,
+            0.0,
+            -2.8
+          ],
+          [
+            -3.2,
+            0.0,
+            2.8
+          ]
+        ],
+        "bounds_top": [
+          [
+            3.2,
+            2.8,
+            2.8
+          ],
+          [
+            3.2,
+            2.8,
+            -2.8
+          ],
+          [
+            -3.2,
+            2.8,
+            -2.8
+          ],
+          [
+            -3.2,
+            2.8,
+            2.8
+          ]
+        ]
+      },
+      "objects": [
+        {
+          "uid": "sofa_1",
+          "desc": "modern 3-seat sofa",
+          "size": [
+            2.2,
+            0.88,
+            0.95
+          ],
+          "pos": [
+            0.0,
+            0.0,
+            -1.35
+          ],
+          "rot": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "uid": "coffee_table_1",
+          "desc": "walnut coffee table",
+          "size": [
+            1.2,
+            0.42,
+            0.65
+          ],
+          "pos": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rot": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "uid": "armchair_1",
+          "desc": "accent lounge armchair",
+          "size": [
+            0.85,
+            0.82,
+            0.85
+          ],
+          "pos": [
+            -1.65,
+            0.0,
+            0.25
+          ],
+          "rot": [
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    "final_scene": {
+      "room_type": "livingroom",
+      "room_envelope": {
+        "bounds_bottom": [
+          [
+            3.2,
+            0.0,
+            2.8
+          ],
+          [
+            3.2,
+            0.0,
+            -2.8
+          ],
+          [
+            -3.2,
+            0.0,
+            -2.8
+          ],
+          [
+            -3.2,
+            0.0,
+            2.8
+          ]
+        ],
+        "bounds_top": [
+          [
+            3.2,
+            2.8,
+            2.8
+          ],
+          [
+            3.2,
+            2.8,
+            -2.8
+          ],
+          [
+            -3.2,
+            2.8,
+            -2.8
+          ],
+          [
+            -3.2,
+            2.8,
+            2.8
+          ]
+        ]
+      },
+      "objects": [
+        {
+          "uid": "sofa_1",
+          "desc": "modern 3-seat sofa",
+          "size": [
+            2.2,
+            0.88,
+            0.95
+          ],
+          "pos": [
+            0.0,
+            0.0,
+            -1.35
+          ],
+          "rot": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "uid": "coffee_table_1",
+          "desc": "walnut coffee table",
+          "size": [
+            1.2,
+            0.42,
+            0.65
+          ],
+          "pos": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rot": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "uid": "armchair_1",
+          "desc": "accent lounge armchair",
+          "size": [
+            0.85,
+            0.82,
+            0.85
+          ],
+          "pos": [
+            -1.65,
+            0.0,
+            0.25
+          ],
+          "rot": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "uid": "plant_1",
+          "desc": "potted indoor plant",
+          "size": [
+            0.55,
+            1.35,
+            0.55
+          ],
+          "pos": [
+            2.35,
+            0.0,
+            -1.85
+          ],
+          "rot": [
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    "turns": [
+      {
+        "turn_index": 1,
+        "planner_tool_calls": [
+          {
+            "tool": "add_object",
+            "arguments": {
+              "desc": "potted indoor plant",
+              "pos": [
+                2.35,
+                0.0,
+                -1.85
+              ],
+              "size": [
+                0.55,
+                1.35,
+                0.55
+              ]
+            }
+          }
+        ],
+        "executor_run_result": {
+          "resolved_scene": {
+            "room_type": "livingroom",
+            "room_envelope": {
+              "bounds_bottom": [
+                [
+                  3.2,
+                  0.0,
+                  2.8
+                ],
+                [
+                  3.2,
+                  0.0,
+                  -2.8
+                ],
+                [
+                  -3.2,
+                  0.0,
+                  -2.8
+                ],
+                [
+                  -3.2,
+                  0.0,
+                  2.8
+                ]
+              ],
+              "bounds_top": [
+                [
+                  3.2,
+                  2.8,
+                  2.8
+                ],
+                [
+                  3.2,
+                  2.8,
+                  -2.8
+                ],
+                [
+                  -3.2,
+                  2.8,
+                  -2.8
+                ],
+                [
+                  -3.2,
+                  2.8,
+                  2.8
+                ]
+              ]
+            },
+            "objects": [
+              {
+                "uid": "sofa_1",
+                "desc": "modern 3-seat sofa",
+                "size": [
+                  2.2,
+                  0.88,
+                  0.95
+                ],
+                "pos": [
+                  0.0,
+                  0.0,
+                  -1.35
+                ],
+                "rot": [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              },
+              {
+                "uid": "coffee_table_1",
+                "desc": "walnut coffee table",
+                "size": [
+                  1.2,
+                  0.42,
+                  0.65
+                ],
+                "pos": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rot": [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              },
+              {
+                "uid": "armchair_1",
+                "desc": "accent lounge armchair",
+                "size": [
+                  0.85,
+                  0.82,
+                  0.85
+                ],
+                "pos": [
+                  -1.65,
+                  0.0,
+                  0.25
+                ],
+                "rot": [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              },
+              {
+                "uid": "plant_1",
+                "desc": "potted indoor plant",
+                "size": [
+                  0.55,
+                  1.35,
+                  0.55
+                ],
+                "pos": [
+                  2.35,
+                  0.0,
+                  -1.85
+                ],
+                "rot": [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              }
+            ]
+          },
+          "changed_ids": [
+            "plant_1"
+          ],
+          "status": "success"
+        },
+        "feedback": {
+          "requirement_status": [
+            {
+              "id": "req_1",
+              "status": "satisfied",
+              "reason": "verified by hard requirement verifier"
+            },
+            {
+              "id": "req_2",
+              "status": "satisfied",
+              "reason": "verified by hard requirement verifier"
+            }
+          ],
+          "issues": [],
+          "suggested_next_focus_requirement_id": "",
+          "should_terminate": true,
+          "terminate_reason": "All primary requirements are satisfied."
+        },
+        "working_memory_before": {
+          "turn_index": 0,
+          "current_focus_requirement_id": "req_2",
+          "completed_requirement_ids": [
+            "req_1"
+          ],
+          "pending_requirement_ids": [
+            "req_2"
+          ],
+          "protected_ids": [
+            "sofa_1",
+            "coffee_table_1"
+          ],
+          "transform_protected_ids": [
+            "sofa_1",
+            "coffee_table_1"
+          ],
+          "target_ids": [],
+          "recent_actions": [],
+          "scene_summary": {
+            "anchor_objects": [
+              "sofa_1",
+              "coffee_table_1"
+            ],
+            "summary": [
+              "sofa_1 protected in working memory",
+              "coffee_table_1 protected in working memory"
+            ]
+          },
+          "active_issues": [
+            {
+              "id": "issue_req_2",
+              "category": "count",
+              "severity": "high",
+              "requirement_id": "req_2",
+              "message": "potted plant is missing"
+            }
+          ]
+        },
+        "working_memory_after": {
+          "turn_index": 1,
+          "current_focus_requirement_id": "",
+          "completed_requirement_ids": [
+            "req_1",
+            "req_2"
+          ],
+          "pending_requirement_ids": [],
+          "protected_ids": [
+            "sofa_1",
+            "coffee_table_1"
+          ],
+          "transform_protected_ids": [
+            "sofa_1",
+            "coffee_table_1"
+          ],
+          "target_ids": [
+            "plant_1"
+          ],
+          "recent_actions": [
+            {
+              "turn_index": 1,
+              "action": "add_object x1 (plant_1)",
+              "changed_ids": [
+                "plant_1"
+              ],
+              "result": "success",
+              "tool_names": [
+                "add_object"
+              ],
+              "focus_requirement_id": "req_2",
+              "focus_status_after": "satisfied"
+            }
+          ],
+          "scene_summary": {
+            "anchor_objects": [
+              "sofa_1",
+              "coffee_table_1",
+              "plant_1"
+            ],
+            "summary": [
+              "Added plant_1 in corner with zero drift on preserved seating."
+            ]
+          },
+          "active_issues": []
+        }
+      }
+    ],
+    "status": "completed",
+    "stop_reason": "All primary requirements are satisfied.",
+    "initial_feedback": {
+      "requirement_status": [
+        {
+          "id": "req_1",
+          "status": "satisfied",
+          "reason": "already satisfied in initial scene"
+        },
+        {
+          "id": "req_2",
+          "status": "unsatisfied",
+          "reason": "pending execution"
+        }
+      ],
+      "issues": [
+        {
+          "id": "issue_req_2",
+          "category": "count",
+          "severity": "high",
+          "requirement_id": "req_2",
+          "message": "potted plant is missing"
+        }
+      ],
+      "suggested_next_focus_requirement_id": "req_2",
+      "should_terminate": false,
+      "terminate_reason": ""
+    },
+    "final_feedback": {
+      "requirement_status": [
+        {
+          "id": "req_1",
+          "status": "satisfied",
+          "reason": "verified by hard requirement verifier"
+        },
+        {
+          "id": "req_2",
+          "status": "satisfied",
+          "reason": "verified by hard requirement verifier"
+        }
+      ],
+      "issues": [],
+      "suggested_next_focus_requirement_id": "",
+      "should_terminate": true,
+      "terminate_reason": "All primary requirements are satisfied."
+    },
+    "initial_working_memory": {
+      "turn_index": 0,
+      "current_focus_requirement_id": "req_2",
+      "completed_requirement_ids": [
+        "req_1"
+      ],
+      "pending_requirement_ids": [
+        "req_2"
+      ],
+      "protected_ids": [
+        "sofa_1",
+        "coffee_table_1"
+      ],
+      "transform_protected_ids": [
+        "sofa_1",
+        "coffee_table_1"
+      ],
+      "target_ids": [],
+      "recent_actions": [],
+      "scene_summary": {
+        "anchor_objects": [
+          "sofa_1",
+          "coffee_table_1"
+        ],
+        "summary": [
+          "sofa_1 protected in working memory",
+          "coffee_table_1 protected in working memory"
+        ]
+      },
+      "active_issues": [
+        {
+          "id": "issue_req_2",
+          "category": "count",
+          "severity": "high",
+          "requirement_id": "req_2",
+          "message": "potted plant is missing"
+        }
+      ]
+    },
+    "final_working_memory": {
+      "turn_index": 1,
+      "current_focus_requirement_id": "",
+      "completed_requirement_ids": [
+        "req_1",
+        "req_2"
+      ],
+      "pending_requirement_ids": [],
+      "protected_ids": [
+        "sofa_1",
+        "coffee_table_1"
+      ],
+      "transform_protected_ids": [
+        "sofa_1",
+        "coffee_table_1"
+      ],
+      "target_ids": [
+        "plant_1"
+      ],
+      "recent_actions": [
+        {
+          "turn_index": 1,
+          "action": "add_object x1 (plant_1)",
+          "changed_ids": [
+            "plant_1"
+          ],
+          "result": "success",
+          "tool_names": [
+            "add_object"
+          ],
+          "focus_requirement_id": "req_2",
+          "focus_status_after": "satisfied"
+        }
+      ],
+      "scene_summary": {
+        "anchor_objects": [
+          "sofa_1",
+          "coffee_table_1",
+          "plant_1"
+        ],
+        "summary": [
+          "Added plant_1 in corner with zero drift on preserved seating."
+        ]
+      },
+      "active_issues": []
+    }
+  }
+}
